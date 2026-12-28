@@ -1,0 +1,7 @@
+name: morning
+description: ''
+steps:
+- do: ask
+  prompt: weather
+- do: ask
+  prompt: todo_list

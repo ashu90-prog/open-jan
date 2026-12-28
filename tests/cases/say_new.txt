@@ -1,0 +1,31 @@
+# Written after the word lists, without looking at them, to see how it does on wordings it was not tuned for.
+remind_me | give me a shout at half past four | mujhe raat ko dawai lena yaad dila dena | set an alarm for 6:30 am | i have to leave at 5, warn me before that | दस मिनट बाद बताना
+add_event | my cousin's wedding is on 20 february | exam hai 3 march ko, note karlo | block sunday evening for football | parent teacher meet is next thursday 11am | शुक्रवार को डॉक्टर के पास जाना है
+list_events coming_up_for_me daily_brief | do i have anything this weekend | parso ka kya plan hai | when is my next exam | what am i doing on monday | इस हफ्ते क्या है
+todo_add remember | need to buy a geometry box | homework likh lo: maths ex 4.2 | add call the plumber to things to do | jot down return library book | नोट कर लो किताब लौटानी है
+todo_list my_priorities_now | which tasks are pending | kaunse kaam bache hai | what should i do next | give me my task list | क्या क्या बाकी है
+where_is thing_where vault_search find_file | where did i put my passport | mera charger kaha rakha tha | i can't find my id card | what did i say about the wifi | मेरी चाबी कहाँ है
+find_file | get me the ppt i made on forests | english wali assignment kidhar save hui | i downloaded a form yesterday, where is it | locate resume.docx | बजट वाली शीट खोजो
+volume media | i can't hear anything | thoda dheere bajao | full volume karo | make it quieter | आवाज़ बंद करो
+media | next one please, i don't like this song | gaana roko | resume playing | stop the music | गाना चलाओ
+see_screen read_screen_text | what does this popup mean | ye kya likha hua hai screen pe | can you see this question | help me with the thing on my screen | स्क्रीन पढ़ो
+weather weather_week | should i carry a jacket | kya aaj baarish hogi | what's the temperature in pune | is it sunny this weekend | आज कितनी गर्मी है
+translate | say good night in japanese | iska english kya hoga: mujhe neend aa rahi hai | what does bonjour mean | hindi mein translate karo ye line | नमस्ते को अंग्रेजी में क्या कहते हैं
+calculate percent_of percentage discount_price | 999 minus 20 percent | 1500 ka 12% nikalo | what is 17 x 23 | add 450, 320 and 89 | 144 का वर्गमूल
+convert_units | how tall is 5 foot 8 in cm | 70 kg to pounds | 2 lakh sq ft in acres | 1 litre me kitne ml | 10 मील कितने किलोमीटर
+log_expense | paid 60 for an auto | aaj 500 ka petrol dalwaya | bought a book for 350 rupees | put down 90 for snacks | मैंने 40 रुपये की चाय पी
+spending_chart spend_from_budget budgets_left | total spending this week | paise kaha ja rahe hai | am i spending too much | how much money went on food | मेरा खर्चा दिखाओ
+quiz_me practice_questions quiz_from_text flashcards | ask me ten questions about cells | mera test lo history ka | i want to practise trigonometry | check if i know the periodic table | मुझसे गणित के सवाल करो
+summarise read_page summarise_document file_summary | make this shorter for me | is pdf me kya hai short me | what is this article saying | sum up my notes | इस फाइल का सारांश दो
+solve_equation solve_quadratic simultaneous_equations | 7x - 3 = 25, x? | find the roots of x^2 - 9 | x aur y nikalo: x+y=10, x-y=2 | solve for y: 2y+4=0 | x का मान निकालो 5x = 45
+what_is_slow memory_hogs cpu_top system_health | everything is lagging | mera pc itna garam kyu ho raha | the fan is really loud | why does chrome take forever | कंप्यूटर अटक रहा है
+disk_space disk_report storage_hogs junk_report home_space | my drive is almost full | storage khali karna hai | free up some space | which folder is huge | डिस्क भर गई है
+network_check why_no_internet wifi_networks speed_test | pages won't load | net bahut slow hai | wifi disconnect ho jata hai baar baar | which wifi am i on | वाईफाई नहीं चल रहा
+merge_pdfs | put these two pdfs together | sab pdf ek me kar do | stitch chapter1.pdf and chapter2.pdf | i need a single pdf from these files | दोनों पीडीएफ मिला दो
+image_under_size resize_image image_fit | my photo is too big for the website | photo 200kb se kam chahiye | reduce the size of selfie.jpg | make signature.png 20kb | तस्वीर छोटी करो
+draft_email email_template leave_application | write to the principal about my absence | tuition wale sir ko message likhna hai ki kal nahi aaunga | need a formal mail for internship | reply politely to this client email | छुट्टी की अर्जी लिखो
+schedule_shutdown | turn the laptop off at midnight | 1 ghante baad pc off kar dena | power off after this download | shut the computer down in 5 | लैपटॉप बंद कर देना रात को
+undo_change file_moves_undo undo_rename | oh no, put it back how it was | galti ho gayi, wapas karo | i didn't want that, undo | bring back the old version | पहले जैसा कर दो
+record_debt who_owes_whom | i lent neha 300 | aman ne mujhse 150 liye | neha paid me back | who hasn't returned my money | मैंने अमन से 100 रुपये उधार लिए
+record_mark marks_report | science me 34/40 | scored 88 in the english test | what's my average in maths | bio ka result 71 aaya | अंग्रेजी में 80 नंबर आए
+bar_chart chart_line chart_pie | show these numbers visually | sales ka graph | turn this table into a chart | pie of my day: sleep 8, school 6 | ग्राफ बनाओ

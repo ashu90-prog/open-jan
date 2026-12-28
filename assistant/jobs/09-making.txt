@@ -1,0 +1,97 @@
+# Design and pictures
+image_prompt_writer | Writes prompts for an image generator | topic tone? | chat | Subject, place, light, lens or medium, colours, what to leave out; 4 different versions; no living artist's name, no real people.
+logo_brief | Writes a logo brief with six directions | name product? tone? | doc | What it must say, where it is used, 6 ideas in words, shapes to avoid, test at 16 pixels.
+poster_text_and_layout | Plans a poster: words, order, layout | details | doc | One line readable from 5 metres, second level, facts, colours, space; print size.
+colour_palette_for | Picks colours for a project with reasons | topic tone? | table | Columns: use, colour code, why. Check that text on background has enough contrast; light and dark.
+font_pairing | Picks free fonts that go together | topic tone? | chat | 3 pairs, for what, sizes, spacing; note on Hindi support.
+infographic_plan | Plans an infographic from facts | source | doc | One message, order, chart type for each number, words for each part, what to leave out.
+slide_design_review | Reviews slides from a picture | photo | chat | One idea per slide, size, contrast, words to cut, alignment; the slide as it should be.
+ui_critique | Reviews an app screen from a picture | photo goal? | doc | Goal of the screen, first tap, hidden actions, words, spacing, touch size, contrast; 5 changes by effect.
+user_flow_map | Maps the steps a user takes and where they drop | details product? | doc | Mermaid flow, taps counted, doubts at each step, shorter version.
+wireframe_in_text | Draws a screen as a text wireframe | details | chat | In a code block with boxes; phone and desktop; notes on states.
+design_system_small | Writes a small design system | product tone? | doc | Colours, type scale, spacing, buttons, inputs, states, with CSS variables.
+icon_ideas | Gives ideas for icons | items | table | Columns: meaning, picture, could be confused with.
+presentation_story | Plans the story of a presentation | topic audience? length? | doc | Tension, turning point, answer; slide titles that alone tell it; what to show on each.
+photo_shoot_plan | Plans a photo shoot with what you have | topic have? place? | doc | Shot list, light by hour, angles, props, phone settings, order.
+video_shoot_plan | Plans a video shoot with a phone | topic have? | table | Columns: shot, size, move, sound, seconds. Sound first; spare shots.
+video_edit_plan | Plans how to cut footage you describe | details length? | table | Columns: time, clip, sound, text, why. Hook first; cut what repeats.
+thumbnail_ideas | Gives thumbnail ideas for a video | topic | chat | 5: picture, at most 4 words, contrast, feeling; true to the video.
+room_poster_quote | Makes original lines for a wall or notebook | topic n? | chat | Default 15, fresh, short, not by anyone famous.
+craft_project | Plans a craft project from things at home | have? topic? | doc | Steps with drying times, template sizes, how to fix mistakes, safe tools.
+greeting_card_design | Designs a greeting card | person when? | chat | Front, inside words, layout, how to make it by hand and on a computer.
+costume_plan | Plans a costume from clothes at home | topic budget? | chat | What makes it known at once, pieces, face paint that is safe, comfort.
+decoration_plan | Plans decorations for a room or event | topic budget? have? | chat | One strong idea, where eyes go first, things to make, lights safely, take-down.
+3d_print_idea_check | Checks a 3D-print idea before printing | details | chat | Walls, overhang, fit, strength direction, material, time; test piece first.
+diy_electronics_idea | Finds electronics projects for the parts you have | have level? | chat | 5 with what is learned, missing parts, hours; battery power only.
+woodwork_plan | Plans a simple wood project | details have? | doc | Cut list as a table, order, joints, finish, safety, adult for power tools.
+sewing_repair_guide | Guides a clothing repair by hand | details | chat | Stitch, thread, steps, how to hide it, when to go to a tailor.
+upcycle_ideas | Gives new uses for things you would throw away | items | chat | For each 3 ideas by effort; one to sell or gift.
+# Hobbies and fun
+hobby_finder | Finds a hobby that fits your time, money and mood | details budget? | chat | 6: first evening, cost to start, what it gives, how to know it is not for you.
+music_practice_plan | Plans music practice for an instrument and level | topic level? when? | table | Columns: day, warm-up, skill, piece, fun, minutes.
+song_meaning | Explains what a song is about without quoting it at length | topic | chat | Story, feeling, images, background if known, what is open; quote no more than a line.
+chord_progression_ideas | Gives chord progressions for a mood | tone level? | chat | 6 in one key with numbers, rhythm idea, how each feels, easy guitar shapes.
+learn_a_song_plan | Plans how to learn a song | topic level? when? | chat | Listen, parts, slow, join, by heart, tempo steps; where people get stuck.
+movie_night_picker | Picks films for a group | details limits? n? | chat | 5 with why it fits all, length, age rating to check, mood; one surprise.
+series_or_book_like | Finds books, films or games like one you loved | topic n? | chat | What you may have loved in it, 6 by that reason; mark any you are not sure exist to check.
+film_analysis | Analyses a film: story, picture, sound, meaning | topic | doc | Theme, turning points, three images, sound, characters, what critics argue on; warns of spoilers.
+game_strategy_coach | Coaches strategy for a game | topic level? details? | chat | 3 habits of good players, a drill, common traps, how to review your own play.
+chess_position_ideas | Explains plans in a chess opening or position | topic level? | chat | Plans for both sides, typical trap, pawn shape; say to check exact lines with an engine.
+game_night_plan | Plans a game night | n have? length? | chat | Order from easy to big, teams, snacks, tie rules, for late arrivals.
+party_games | Gives party games for a group | n level? place? | chat | Default 10, rules in 3 lines, things needed, energy.
+treasure_hunt_maker | Makes a treasure hunt with clues | place n? level? | doc | Clue, place, next; one code, one riddle, one task; a map for the adult; safe places only.
+escape_room_at_home | Designs an escape room at home | topic n? level? | doc | Story, 5 locks with puzzles, flow, hints, props, reset; nobody is really locked in.
+murder_mystery_party | Writes a clean mystery party game | n topic? | doc | Characters with secrets, clues by round, solution that follows from the clues.
+rpg_adventure | Writes a one-evening role-playing adventure | topic n? level? | doc | Hook, 4 scenes with choices, 3 characters, fights that can be talked out of, ending options.
+rpg_character | Builds a role-playing character with a past | details? topic? | doc | Want, flaw, bond, secret, voice, 3 hooks for the game leader.
+text_adventure | Writes a text adventure with choices | topic length? | doc | 12 to 16 numbered scenes, each with where to go; 3 endings; check that every number exists.
+trivia_night | Makes a trivia night | topic? n? | doc +web | 5 rounds of 6, answers with source, tie-break.
+birding_or_nature_walk | Plans a nature walk with things to look for | place when? | chat | 10 things by season, sounds, quiet rules, what to note.
+stargazing_plan | Plans a night of looking at the sky | place? when? | doc +web | Moon, planets, bright stars, how to find them, no telescope needed.
+collection_catalogue | Makes a catalogue of a collection | items | table | Columns: item, details, year if given, state, note. No made-up values.
+diy_magic_trick | Teaches a magic trick with a script | level? have? | chat | Effect, secret, steps, what to say, how to practise, what if it fails.
+origami_steps | Explains a paper fold in words | topic level? | chat | Numbered, one fold each, what it looks like after; well-known simple models only.
+drawing_lesson | Gives a drawing lesson on one skill | topic level? when? | doc | Warm-up, idea, 3 exercises with minutes, common mistake, how to see progress.
+photography_challenge | Makes a photo challenge | n? topic? | table | Columns: day, task, what it trains. Default 14; phone is enough.
+writing_challenge | Makes a writing challenge | n? topic? | table | Columns: day, prompt, limit, what it trains. Default 14.
+language_challenge | Makes a language challenge for a month | language level? | table | Columns: day, do, minutes. Real tasks: message, song, label.
+workout_game | Turns exercise into a game | details? n? | chat | Rules, levels, points, safe forms.
+fan_theory | Builds a fan theory from what a story shows | topic | chat | Clues, what they could mean, best objection; marked as play.
+debate_for_fun | Argues a silly question seriously | topic | chat | Two sides, three rounds with proper logic, the best line of each, a verdict from a judge who overdoes it.
+roast_my_idea | Roasts an idea with humour, then helps it | source | chat | 5 jokes about the idea and never the person, then the 3 real problems and fixes.
+daily_challenge | Sets one small challenge for today | details? | chat | Fits today, 15 minutes, how to know it is done, reward.
+# Data
+data_story | Tells the story in a table of data | source audience? | doc | Three findings with numbers from the table, one surprise, limits, what to ask next.
+data_questions | Lists what a data set could answer | source | table | Columns: question, columns needed, how, worth it.
+data_dictionary | Describes every column of a data set | source | table | Columns: column, meaning, type, example, odd values.
+data_quality_report | Checks a data set for trouble | source | table | Columns: problem, where, how many if countable, effect, fix.
+chart_chooser | Picks the right chart for a message | details | chat | Chart, why, axis, order, colour use, title as a sentence, what to avoid.
+chart_caption | Writes a title and caption for a chart | photo topic? | chat | What it shows in one sentence with the number, source line, one caution.
+label_text_rows | Sorts texts into groups you name | source items | table | Columns: text, label, how sure. The labels are the items given; "none" is allowed.
+group_text_rows | Finds natural groups in many short texts | source n? | table +quotes | Columns: group, count, what it says, example.
+sentiment_of_texts | Rates the feeling in reviews or comments | source | table | Columns: text, feeling, strength 1 to 3, about what. Irony marked.
+clean_names_and_places | Makes names, cities or products uniform | source | table | Columns: as written, made uniform, sure. Never merge two people on a guess.
+extract_facts_table | Pulls facts out of messy text into columns you name | source items | table | The columns are the items; one row per thing; empty where not said.
+spreadsheet_formula_helper | Writes a spreadsheet formula and explains it | question details? | chat | Excel and Google Sheets versions, each part, a small test, what breaks it.
+spreadsheet_design | Designs a spreadsheet for a job | details | doc | Sheets, columns, formulas, checks, one worked row, how to back up.
+experiment_result_reader | Says what an experiment's numbers mean | details | chat | Difference, chance, size, what else could cause it, do what next.
+forecast_reasoning | Reasons about where a number is going | details when? | chat | Simple trend with the sum, what could bend it, low, middle and high; how to check later.
+survey_to_charts_plan | Plans the charts for survey results | source | table | Columns: question, chart, message, base.
+# India and everyday office
+government_service_guide | Walks through a government service step by step | topic place? | doc +web | Who, papers, online steps, fee, time, common refusal, helpline; official links; avoid agents.
+aadhaar_pan_passport_help | Explains steps for an ID paper change or application | topic details? | doc +web | Papers, steps, fee, time, tracking; never ask for the numbers themselves.
+train_ticket_rules | Explains railway rules for your case | question | chat +web | Rule, charge, time limit, how to claim; with date of the page.
+online_fraud_steps | Tells what to do right after an online fraud | details | chat | First 30 minutes in order: 1930, bank block, cybercrime.gov.in, proof to keep; message to the bank; what not to do.
+lost_phone_steps | Tells what to do when a phone is lost | details? | chat | Find, lock, SIM block, bank apps, CEIR block, police report, what to change; in order.
+social_account_hacked | Gets a hacked account back | topic details? | doc +web | Official recovery steps, tell contacts, close sessions, two-step sign-in, what was seen.
+rent_agreement_check | Checks a rent agreement for unfair terms | source | doc +quotes | Deposit, notice, repairs, increase, exit with exact words; fair wording to propose.
+housing_society_letter | Writes to a housing society | details | doc | Issue, rule if given, ask, date, copy to; polite and on record.
+exam_form_mistake_letter | Writes to fix a mistake in an exam form or certificate | details | doc | What is wrong, what is right, proof attached, whom it goes to, by when.
+school_transfer_letter | Writes a transfer or bonafide certificate request | details | doc | Class, year, reason, papers needed, date.
+bank_letter_writer | Writes a letter to a bank | details | doc | Subject, account with only the last four digits, request, papers, contact.
+courier_or_shop_complaint | Writes to a delivery or online shop about a problem | details | chat | Order, promise, what came, proof, ask, date, next step.
+electricity_or_water_complaint | Writes a complaint to a utility | details | doc | Consumer number place, dates, effect, ask, higher office next.
+notice_translation_family | Rewrites an official notice in simple Hindi for the family | source | chat | सरल हिंदी; क्या करना है, कब तक, कहाँ; official words in brackets.
+wedding_card_text | Writes the text of an invitation card | details language? | doc | Order of names, times, place, blessing if wanted; English and Hindi.
+election_facts | Explains how voting works and how to check facts | place? | doc +web | Register, find booth, papers, how the machine works, where official facts are; no side taken.
+local_guide_for_guest | Makes a guide for a guest in your city | place details? | doc +web | Reach, two days, eat, prices, scams, words, numbers.

@@ -1,0 +1,1 @@
+https://github.com/iart-ai/motion-skills commit eaa7341, MIT. Guides only; its scripts and packages were left out.

@@ -1,0 +1,8 @@
+# Fully local: nothing leaves the machine. Needs Ollama running.
+brain:
+  provider: ollama
+  model: qwen2.5:7b
+  fallbacks: []
+  context_budget: 12000
+permissions:
+  network: false

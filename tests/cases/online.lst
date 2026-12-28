@@ -1,0 +1,99 @@
+# ability ; good input ; good input ... ;; input it should refuse or find nothing for      (~ between several values)
+weather_hourly;Pune;Delhi~6;Tokyo;New York~24;;Zzqqxx
+best_time_outside;Mumbai;London;Jaipur;Sydney;;Zzqqxx
+uv_today;Chennai;Paris;Cairo;Oslo;;Zzqqxx
+weather_on_date;Pune~tomorrow;Delhi~2026-12-26;London~friday;Pune~15 Aug 2025;;Pune~5 Mar 2031
+compare_weather;Pune, Delhi;London, Paris, Rome;Goa, Manali;Tokyo, Seoul;;Zzqqxx, Yyqq
+sea_conditions;Goa;Mumbai;Chennai;Honolulu;;Zzqqxx
+place_details;Pune;Paris;Varanasi;Reykjavik;;Zzqqxx
+elevation_at;18.52~73.85;27.98~86.92;0~0;-33.9~151.2;;200~500
+recent_earthquakes;5~3;6~5;4.5~20;;
+earthquakes_near;Delhi~500;Tokyo;Kathmandu~400;Santiago~500;;Zzqqxx
+space_station_now;
+next_launches;3;1;10
+space_news;3;6;1
+currency_now;100~USD~INR;1~EUR~USD;5000~INR~GBP;0.5~JPY~INR;;10~XXQ~INR
+currency_history;USD~INR;EUR~INR~90;GBP~USD~7;INR~JPY;;QQQ~INR
+crypto_price;bitcoin;ethereum~usd;solana;dogecoin;;notacoinzz
+public_holidays;IN;india;US~2027;GB;JP~2026;;ZZ
+country_figure;India~population;Japan~gdp;Brazil~area;France~life expectancy;;Narnia~population
+find_books;dune;ncert physics;the alchemist~3;premchand;;zzqqxxyyww
+book_by_isbn;9780140328721;0451526538;978-0-306-40615-7;9780262033848;;123
+paper_by_doi;10.1038/nature12373;10.1145/3292500.3330701;https://doi.org/10.1126/science.169.3946.635;10.1371/journal.pone.0000308;;10.0/none
+rhyming_words;light;cat;moon;day;;zzqqx
+similar_words;happy;fast;brave;angry;;zzqqx
+opposite_words;hot;happy;big;early;;zzqqx
+describing_words;ocean;dog;night;city;;zzqqx
+word_from_meaning;fear of heights;someone who studies stars;a baby cat;person who writes books;;zzqqx
+sound_alike_words;their;sea;write;knight;;zzqqxx
+pronounce;colonel;queue;recipe;yacht;;zzqqx
+github_repo;python/cpython;https://github.com/pallets/flask;microsoft/vscode;psf/black;;nobody-zz/none-zz
+find_repos;todo app;pdf reader~3~python;voice assistant;chess engine~4~rust;;zzqqxxyywwvv
+latest_release;psf/black;pallets/flask;microsoft/vscode;astral-sh/uv;;nobody-zz/none-zz
+repo_languages;pallets/flask;psf/black;microsoft/vscode;python/cpython;;nobody-zz/none-zz
+beginner_issues;pandas-dev/pandas;scikit-learn/scikit-learn;psf/black;pallets/flask;;nobody-zz/none-zz
+github_user;torvalds;gvanrossum;octocat;antirez;;zz-nobody-zz-qq-11
+python_package;requests;numpy;flask;httpx;;zzqq-not-real-11
+package_vulnerabilities;requests~2.19.0;django~3.0;flask~3.0.0;pillow~8.0.0;;zzqq-not-real-11~1.0
+npm_package;react;express;lodash;@types/node;;zzqq-not-real-11
+find_npm_packages;date picker;markdown;csv parser~3;chess;;zzqqxxyywwvv
+end_of_life;python;ubuntu;node;windows 10;;zzqqxx
+programming_answers;reverse a list python;center a div;git undo commit;segmentation fault c~2;;zzqqxxyywwvv
+find_icons;home;arrow~5;cat;user;;zzqqxxyyww
+hugging_face_models;whisper;bert hindi;llama~3;ocr;;zzqqxxyyww
+hacker_news;3;8;1
+hacker_news_search;rust;india startup;sqlite~3;privacy;;zzqqxxyywwvv
+show_hn;notes;game~3;calendar;ai;;zzqqxxyywwvv
+dev_articles;python;css~3;react;beginners;;zzqqxxyyww
+news_on;india;cricket~4;artificial intelligence;pune;;zzqqxxyywwvv
+search_suggestions;how to learn;best laptop;pune weather;icse;;zzqqxxyywwvvqq
+tv_show;Breaking Bad;Sacred Games;Friends;Dark;;zzqqxxyyww
+tv_episodes;Friends~2;Dark~1;Sherlock~3;The Office~1;;zzqqxxyyww
+find_song;tum hi ho;bohemian rhapsody;believer;kesariya~2;;zzqqxxyywwvv
+find_podcasts;startup;science;history~3;hindi;;zzqqxxyywwvv
+steam_game;Portal 2;Hades;Stardew Valley;Celeste;;zzqqxxyywwvv
+free_games_now;
+game_deals;Portal 2;Hades;Celeste;Terraria;;zzqqxxyywwvv
+chess_ratings;hikaru;magnuscarlsen;gothamchess;viditchess;;zzqqxxyyww11vv
+chess_puzzle;
+coding_contests;
+trivia;3;5~hard;2~medium;1
+tell_joke;
+random_advice;
+random_fact;
+cat_fact;
+find_recipe;pasta;chicken curry;pancakes;dal;;zzqqxx
+recipes_with;chicken;rice;egg;potato;;zzqqxx
+food_from_barcode;3017620422003;5449000000996;7622210449283;737628064502;;1
+find_universities;India~delhi;Japan;Germany~berlin;Canada;;Narnia
+find_poem;daffodils;the road not taken;raven;tyger;;zzqqxx
+bible_verse;John 3:16;Psalm 23:1;Genesis 1:1;Romans 8:28;;Zz 99:99
+domain_age;google.com;wikipedia.org;github.com;https://www.python.org/;;zzqqxxyywwvv-none.com
+domain_available;google.com;zzqqxxyywwvv-none.com;python.org;example.org;;not a domain
+is_site_up;google.com;https://wikipedia.org;github.com;example.com;;zzqqxxyywwvv-none.com
+certificate_expiry;google.com;github.com;wikipedia.org;https://example.com/;;zzqqxxyywwvv-none.com
+dns_records;google.com;github.com;example.com;wikipedia.org;;zzqqxxyywwvv-none.com
+email_protection;google.com;github.com;example.com;microsoft.com;;zzqqxxyywwvv-none.com
+certificate_check;github.com;google.com;python.org;example.com;;zzqqxxyywwvv-none.com
+domain_expiry;github.com;google.com;wikipedia.org;python.org;;zzqqxxyywwvv-none.com
+domain_free;zzqqkites;google;python;sunflowerlabzz;;bad name!
+page_speed;https://example.com;wikipedia.org;https://www.python.org;https://github.com;;zzqqxxyywwvv-none.com
+seo_check_live;https://example.com;https://www.python.org;https://github.com;https://en.wikipedia.org/wiki/Pune;;zzqqxxyywwvv-none.com
+accessibility_check;https://example.com;https://www.python.org;https://github.com;https://en.wikipedia.org/wiki/Pune;;zzqqxxyywwvv-none.com
+redirect_path;http://github.com;http://google.com;https://example.com;http://python.org;;zzqqxxyywwvv-none.com
+security_headers_live;https://github.com;https://example.com;https://www.python.org;https://google.com;;zzqqxxyywwvv-none.com
+site_technology;https://github.com;https://example.com;https://www.python.org;https://wordpress.org;;zzqqxxyywwvv-none.com
+crawler_access;https://github.com;https://example.com;https://www.python.org;https://www.wikipedia.org;;zzqqxxyywwvv-none.com
+sitemap_check;https://www.python.org;https://wordpress.org;https://example.com;https://github.com;;zzqqxxyywwvv-none.com
+share_preview;https://github.com;https://example.com;https://www.python.org;https://en.wikipedia.org/wiki/Pune;;zzqqxxyywwvv-none.com
+page_has_words;https://example.com~Example Domain;https://www.python.org~Python;https://en.wikipedia.org/wiki/Pune~Maharashtra;https://example.com~unicorn;;zzqqxxyywwvv-none.com~a
+structured_data_check;https://www.python.org;https://example.com;https://en.wikipedia.org/wiki/Pune;https://github.com;;zzqqxxyywwvv-none.com
+ifsc_lookup;SBIN0000300;HDFC0000001;ICIC0000001;PUNB0000100;;ABCD
+page_tables;https://en.wikipedia.org/wiki/Pune~true;https://en.wikipedia.org/wiki/List_of_Indian_states_and_union_territories_by_area~true;https://example.com~true;https://en.wikipedia.org/wiki/ISO_4217~true;;zzqqxxyywwvv-none.com
+page_to_markdown;https://example.com~true;https://en.wikipedia.org/wiki/Mango~true;https://www.python.org~true;https://docs.python.org/3/library/re.html~true;;zzqqxxyywwvv-none.com
+feed_discover;https://www.theverge.com;https://hnrss.org/frontpage;https://blog.python.org;https://github.blog;;zzqqxxyywwvv-none.com
+site_dnssec;cloudflare.com;google.com;example.com;github.com;;zzqqxxyywwvv-none.com
+site_hosting;github.com;example.com;python.org;wikipedia.org;;zzqqxxyywwvv-none.com
+site_security_contact;github.com;google.com;example.com;cloudflare.com;;zzqqxxyywwvv-none.com
+site_weight;https://example.com;https://www.python.org;https://github.com;https://www.wikipedia.org;;zzqqxxyywwvv-none.com
+command_examples;tar;git commit;ffmpeg;curl;;zzqqxxyy

@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="utf-8"><title>Ask</title>
+<style>
+  :root{--bg:#1e1b25;--line:#363041;--text:#efecf4;--muted:#a79fb6;--accent:#f4b740}
+  *{box-sizing:border-box}
+  html,body{margin:0;height:100%;background:var(--bg);overflow:hidden;color:var(--text);
+    font:15px/1.45 "Segoe UI Variable Text","Segoe UI","Nirmala UI",system-ui,sans-serif}
+  body{display:flex;flex-direction:column;border:1px solid var(--line)}
+  #bar{height:56px;flex:0 0 auto;display:flex;align-items:center;gap:10px;padding:0 16px}
+  #dot{width:8px;height:8px;border-radius:50%;background:var(--accent);flex:0 0 auto}
+  #dot.busy{background:#7db7ff}
+  input{flex:1;min-width:0;background:transparent;border:0;color:var(--text);font:inherit}
+  input:focus{outline:0}
+  input::placeholder,#hint{color:var(--muted)}
+  #hint{font-size:12px;flex:0 0 auto}
+  #out{display:none;border-top:1px solid var(--line);padding:12px 16px;font-size:14px;overflow:auto;
+    white-space:pre-wrap;overflow-wrap:anywhere;transition:opacity .4s}
+  #out.going{opacity:0}
+  @media (prefers-reduced-motion:reduce){#out{transition:none}}
+</style></head>
+<body>
+<div id="bar">
+  <span id="dot"></span>
+  <input id="q" placeholder="Ask, or type a command…" autofocus autocomplete="off" aria-label="Ask Jan">
+  <span id="hint">Enter · Esc</span>
+</div>
+<div id="out" role="status"></div>
+<script>
+  // One answer at a time. It leaves by itself once there has been time to read it;
+  // resting the mouse on it or typing keeps it. The whole chat stays in the main window.
+  const q = document.getElementById('q'), out = document.getElementById('out'), dot = document.getElementById('dot');
+  const BAR = 58; let timer = 0, over = false, turn = 0, asking = 0;
+  const api = () => window.pywebview.api;
+  function show(t) {
+    clearTimeout(timer); out.classList.remove('going'); out.textContent = t; out.scrollTop = 0;
+    out.style.display = t ? 'block' : 'none';
+    const h = t ? Math.min(420, BAR + out.scrollHeight + 2) : BAR;
+    out.style.maxHeight = (h - BAR) + 'px'; api().size_bar(h);
+  }
+  const reading = (t) => Math.min(30000, 5000 + t.length * 55);
+  function leave(ms) {
+    clearTimeout(timer);
+    timer = setTimeout(() => {
+      if (over || q.value || asking) return leave(3000);
+      out.classList.add('going'); setTimeout(() => { if (out.classList.contains('going')) { show(''); api().hide_bar(); } }, 420);
+    }, ms);
+  }
+  function fresh() { if (!asking) show(''); q.focus(); }
+  function more(t) { if (!asking && out.textContent) { show(out.textContent + '\n\n' + t); leave(reading(out.textContent)); } }      // "Should I ...?"
+  function later(t) { if (!asking) { show(t); leave(reading(t)); } }      // the thought-out answer
+  async function ask(text) {
+    const mine = ++turn; asking++; q.value = ''; show('Working'); dot.className = 'busy';
+    let r; try { r = await api().ask(text) || '(no reply)'; } catch (e) { r = 'error: ' + e; }
+    asking--; if (mine !== turn) return;            // a newer question owns the bar now
+    dot.className = ''; show(r); leave(reading(r));
+  }
+  q.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape') { turn++; dot.className = ''; show(''); q.value = ''; api().hide_bar(); }
+    else if (e.key === 'Enter' && q.value.trim()) ask(q.value.trim());
+  });
+  out.addEventListener('mouseenter', () => { over = true; out.classList.remove('going'); });
+  out.addEventListener('mouseleave', () => { over = false; });
+  window.addEventListener('focus', () => q.focus());
+  q.focus();
+</script>
+</body></html>

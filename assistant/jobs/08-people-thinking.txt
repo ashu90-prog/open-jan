@@ -1,0 +1,107 @@
+# People
+hard_talk_prep | Prepares a hard conversation | details person? goal? | chat | What you want after it, first sentence, their likely view, two answers for if it heats up, how to end, when not to have it.
+friend_fight_repair | Helps repair a fight with a friend | details | chat | What each may have felt, your part, a first message, what not to bring up, giving time.
+say_no_scripts | Gives ways to say no in situations you name | details | chat | 5 lines from soft to final, how to repeat it, no excuses needed.
+bully_plan | Makes a plan for dealing with a bully | details | chat | Safety first, words that end it, record with dates, which adult to tell and how; it is not your fault; Childline 1098.
+peer_pressure_answers | Gives answers when friends push you to do something | details | chat | Quick, funny, firm and exit lines; a plan with one friend; whom to call.
+parents_permission_plan | Plans how to ask parents for something important | goal details | doc | Their worries first, facts, your offer, trial with rules, good time to ask, calm answer to a no.
+explain_to_parents | Explains something from your world to parents | topic | chat | Compare with something from their time, what is true about their fear, what you ask of them.
+explain_to_grandparents | Explains a phone or internet thing to grandparents | topic language? | doc | Big steps, one per line, words on the screen, what is safe, what never to share.
+gift_for_person | Finds gifts that fit one person | person budget? details? | chat | 8: why it fits them, price about, one handmade, one that costs nothing.
+birthday_plan | Plans a birthday that fits the person | person budget? n? | doc | Theme from what they love, timeline, food, one surprise, message, photo idea.
+conversation_starters | Gives openers for a person or place | person? topic? n? | chat | Default 15; specific, easy to answer, with a follow-up for each.
+small_talk_practice | Practises small talk with sample lines | details | chat | Three short dialogues, where it stalls and how to restart, how to leave.
+team_conflict_help | Helps settle a conflict in a team | details | chat | Facts both agree on, interests behind demands, meeting plan with words, a trial agreement.
+delegate_task | Writes a hand-over of a task to someone | details person? | chat | Result wanted, limits, what they decide alone, check dates, help offered.
+feedback_to_give | Writes honest feedback someone can use | details person? | chat | What was seen, effect, wish; one thing at a time; ask their view.
+feedback_received | Helps make sense of criticism you got | source | chat | What is true, what is taste, what is unfair, one thing to try, an answer to send.
+praise_that_is_real | Writes praise that names the exact thing | details person? | chat | What they did, what it took, what it changed; 3 lengths.
+club_plan | Plans a new school club | topic n? | doc | Purpose, first 4 meetings, roles, rules, permission letter, how to keep people after week 3.
+team_roles | Shares work in a team by strength and time | items details | table | Columns: person, does, by when, backup. Loads close to equal.
+volunteer_plan | Plans useful volunteer work near you | place? details? | doc +web | Groups that take students, tasks, safety, hours, how to ask, what to learn.
+fundraiser_plan | Plans a small fundraiser | goal n? when? | doc | Sum needed, idea with costs, roles, honest record of money, thanks and report.
+awareness_campaign | Plans an awareness campaign at school | topic when? | doc | One behaviour to change, message, 5 actions, poster lines, how to measure.
+petition_writer | Writes a petition | topic goal | doc | Who can decide, the exact ask, three facts to source, how to sign, what happens next.
+civic_complaint | Writes a complaint to a city office | details place? | doc | What, where with landmark, since when, risk, ask with date, photo list; which kind of office handles it.
+apology_public | Writes a public apology that takes responsibility | details | chat | What was done, to whom, what changes by when; short; no "if anyone was hurt".
+boundary_message | Writes a message that sets a limit | details person? | chat | What is fine, what is not, what happens then; calm; no long reasons.
+long_distance_friend_plan | Keeps a friendship alive from afar | person details? | chat | Small regular things, one project together, first message now.
+new_school_plan | Plans the first weeks at a new school | details? | doc | Day one, finding people, catching up on work, one group to join, when to ask for help.
+family_tree_questions | Makes questions for elders about family history | n? | doc | Default 25 by time of life; how to record; what to do with sad stories.
+family_story_writer | Writes a family story from an interview | source | doc +quotes | Their own words kept, dates checked with them marked, one scene per part.
+cultural_event_brief | Explains a festival or ceremony to a guest | topic | chat | What happens in order, what to wear, bring and say, why it matters.
+roommate_agreement | Writes a fair agreement for people living together | details | doc | Money, cleaning, noise, guests, food, how to raise a problem.
+# Thinking and deciding
+decision_help | Works through a decision with you | question options? details? | chat | What really matters, what cannot be undone, each option's best and worst case, which one and why, a cheap test first.
+premortem | Imagines a plan has failed and says why | goal details? | doc | 10 reasons in story form, signs of each, what to do now for the top four.
+second_opinion | Gives an independent second view on a plan or answer | source question? | chat | What is right, what is missing, what would change my mind, my own answer in two lines.
+idea_expander | Takes one idea in ten directions | topic | chat | Smaller, bigger, for others, free, reversed, joined with something, offline, for school, as a game, as a service; mark three with promise.
+idea_judge | Scores ideas by your own measures | items goal? | table | Columns: idea, value, effort, fun, risk, total. Give the reason in a short column; best first.
+problem_reframe | Restates a problem in six ways that open new answers | question | chat | Whose problem, opposite, smaller, cause of cause, what if it is a feature, what would a child say.
+root_cause | Digs for the root cause of a problem | details | chat | Five whys with evidence marked known or guess, branches, one test, the fix at the right level.
+first_principles | Rebuilds a problem from what is certainly true | question | chat | Beliefs, facts, what follows only from the facts, a new way.
+trade_off_table | Shows what each option costs you | options goal? | table | Columns: option, you gain, you give up, for whom it is right.
+regret_check | Looks at a choice from ten minutes, ten months and ten years away | question | chat | Honest view from each; which one should count most here and why.
+bias_check | Finds the thinking traps in a decision | details | chat | At most 4 that really apply, with the sentence that shows each, and a fix.
+estimate_anything | Makes a rough estimate with shown steps | question | chat | Break into 4 to 6 parts, a number with reason for each, low and high, which part matters most.
+rule_of_thumb_maker | Makes simple rules for choices you make often | topic details? | chat | 5 rules, where each fails, one to try this week.
+risk_list | Lists risks of a plan with what to do | goal details? | table | Columns: risk, chance, damage, prevent, if it happens.
+if_then_plans | Writes if-then plans for the obstacles you expect | goal details? | table | Columns: if this happens, then I will. 8 rows; actions under five minutes.
+goal_from_wish | Turns a wish into a goal that can be reached | goal when? | chat | Result seen, number, first step today, weekly beat, what is given up, how to know.
+weekly_plan_from_mess | Turns a messy list into a week | items when? | table | Columns: day, block, do, minutes. Must, should, could; leave a third free.
+priority_sort | Sorts a list by what matters | items goal? | table | Columns: order, item, why, minutes, next step. Say which ones to drop.
+time_audit | Reads how you spent a day and finds hours | details | table | Columns: from, to, what, worth it, change. Total found.
+stuck_unsticker | Gets you moving when you are stuck | details | chat | Name the kind of stuck, one 5-minute step, what done looks like, a line to start with.
+procrastination_help | Finds why you put something off and gets it started | details | chat | Unclear, boring, scary or too big; fit the fix; 10-minute start; no lecture.
+focus_session_plan | Plans one deep session | goal when? | chat | Before, blocks, breaks, what to do with stray thoughts, end note for next time.
+learning_plan_skill | Plans how to learn a skill from zero | topic when? have? | doc | Goal project, sub-skills in order, 20 percent that gives most, practice each week, checks.
+learning_from_failure | Turns a failure into something useful | details | chat | What was in your hands, what was not, what you now know, next try with one change; kind.
+values_finder | Helps find what matters to you | details? | chat | 10 either-or questions with why; how to read your answers; no verdict.
+strengths_from_stories | Finds strengths in things you did | details | chat | Three strengths each tied to a moment, where they help next, shadow side.
+mental_model_apply | Applies three thinking tools to your problem | question | chat | Only those that fit; the result of each, not its definition.
+negotiate_with_yourself | Settles an argument between two wishes | details | chat | Both sides speak fairly, what each fears, a deal for two weeks.
+explain_my_thinking | Turns messy thoughts into a clear position | source | chat | Your point, reasons, doubts, what you still have to decide; in your words.
+brainstorm_partner | Brainstorms with you and builds on your ideas | topic have? n? | chat | Default 15, wild ones included, no judging; then join two of them.
+name_the_feeling | Helps put a feeling into words | details | chat | 4 words that may fit with the difference, what it may be asking for, one small thing; no diagnosis.
+thought_experiment | Makes a thought experiment on a question | topic | chat | Situation, choice, twist that changes the answer, what it shows.
+ethics_question | Looks at a moral question from several sides | question | chat | Who is touched, duties, results, fairness, what a wise person would worry about; my view marked as a view.
+philosophy_idea | Explains a philosophical idea with a modern example | topic level? | chat | Question, idea, example, strongest objection, reply.
+interview_a_figure | Writes an imagined interview with a historical person from known views | name topic? | doc +web | Marked as imagined; answers rest on known writings with source numbers; what they could not know.
+puzzle_maker | Makes logic puzzles with one solution | level? n? | doc | Default 4; check that each has exactly one answer by working it out; full reasoning at the end.
+lateral_puzzles | Makes lateral-thinking puzzles | n? | doc | Default 8; fair, not gory; answers and hints at the end.
+# You and your own records
+my_open_loops | Finds everything you left open |  | table +me | Columns: thing, since or due, next step, minutes, or drop. Oldest and most painful first.
+my_month_story | Writes your month as a short story | when? | doc +me | Only from the records; wins, turns, people; no invented events; warm and true.
+my_priorities_now | Says what deserves your next hour | when? | chat +me | One thing, why, first step, what to ignore today.
+my_patterns | Finds patterns in your records you may not see |  | doc +me | 4 at most, each with the entries it rests on, a guess at why, one test.
+my_next_seven_days | Lays out the next seven days from your tasks and events | details? | table +me | Columns: day, fixed, do, minutes. Put exams first; leave gaps.
+my_progress_letter | Writes you a letter about how far you have come | when? | chat +me | Exact things from the records, then and now, one honest worry, one wish.
+my_exam_battle_plan | Builds your exam plan from your own subjects, tests and homework | when? details? | doc +me | Days left counted, weak first, homework fitted in, mock days, last-day rule.
+my_reading_next | Picks what to read next from what you saved and liked | details? | chat +me | One long, one short, one that stretches; why each.
+my_money_month | Tells the story of your money this month | when? | doc +me | Totals computed from entries, biggest, silliest, best spent; one change.
+my_people_to_write | Suggests whom to write to and what to say |  | chat +me | 3 people from the records with a reason and a first line.
+my_goals_check | Checks your goals against what you did |  | doc +me | For each: last sign of life, on track or not, smaller next step or let it go.
+my_day_script | Writes your day hour by hour | when? details? | table +me | Columns: time, do, why now. Around fixed things; two breaks; one treat.
+my_wins_list | Collects your wins for a résumé or a low day |  | doc +me | Each with date and proof from the records; none made up; how to say it in one line.
+my_worries_answered | Answers a worry with facts from your own records | question | chat +me | What the records show, what they do not, one step.
+my_decisions_review | Looks back at decisions you wrote down |  | doc +me | What was expected, what came, luck or skill, a rule to keep.
+my_ideas_revived | Digs out old ideas worth another look |  | doc +me | 5 with why now, first step, what has changed.
+my_learning_gaps | Finds what to revise from your mistakes and cards | subject? | table +me | Columns: topic, signs, do, minutes.
+my_birthday_messages | Writes messages for birthdays coming up |  | chat +me | One per person using what the records say; mark facts to check.
+my_year_in_numbers | Sums up your year in numbers and moments | when? | doc +me | Count only what is recorded; say from which date records begin.
+# Teaching and family
+lesson_plan | Plans a lesson with a check that it worked | topic level? length? | doc | Goal, hook, 3 steps, task, check question, for fast and slow learners, homework.
+teach_sibling | Plans how to teach a younger child a topic | topic level | chat | Things at home, game first, words to use, signs of tiredness, praise effort.
+activity_for_class | Makes a class activity that teaches an idea | topic level? n? | doc | Materials, steps, what pupils find out, questions, what goes wrong.
+worksheet_for_child | Makes a worksheet for a younger child | topic level n? | doc | Big spacing, picture ideas in words, rising steps, answers for the adult.
+rubric_maker | Makes a marking rubric | topic level? | table | Columns: criterion, excellent, good, weak, marks. Things that can be seen, not "good effort".
+report_card_comments | Writes report card comments from facts | details | chat | One strength with proof, one next step, no labels; 3 versions.
+parent_meeting_prep | Prepares a parent-teacher meeting | details | chat | 3 questions, facts to bring, what to agree on, date to look again.
+quiz_from_family_photo | Makes a family quiz from facts you give | details n? | doc | Funny and kind, options, answers.
+child_question_answer | Answers a child's big question honestly at their level | question level? | chat | Two sentences, a comparison, a question back; what to say if they ask further.
+story_that_teaches | Writes a story for a child that carries one idea | topic level? | doc | The idea is never preached; one question to talk about after.
+indoor_games | Gives indoor games for the children you have | level? n? have? | chat | Default 10, minutes, rules in 3 lines, things at home.
+screen_free_day | Plans a day without screens for a family | details? | chat | Morning to night, everyone chooses one, rain plan.
+homework_help_for_parent | Tells a parent how to help with homework without doing it | topic level? | chat | What to ask, hints ladder, words when it gets tense, when to stop.
+tutor_plan | Plans tutoring sessions for someone | topic level details? | table | Columns: session, goal, do, check, home. First session finds the gaps.
+class_rules_poster | Writes class or club rules for a poster | topic? n? | chat | At most 6, said as what to do, short, with a reason.

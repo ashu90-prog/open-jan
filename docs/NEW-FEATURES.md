@@ -1,0 +1,1883 @@
+# Everything added to Jan on 23 December 2026
+
+## Study jobs (10)
+
+- **study pack**: Turn a chapter, PDF, web page or recorded lecture into a whole study pack: revision notes as a PDF, memory cards added to the card deck, and a quiz page to practise on.
+- **quiz page**: Make a multiple-choice quiz from any material as a page that opens in the browser, marks itself, explains each answer and repeats the ones you missed. Works offline and can be sent to friends.
+- **mind map**: Draw a mind map picture of a chapter, article or idea: the main topic, its branches and their key points.
+- **test paper**: Write an exam-style question paper from a chapter or topic, with marks for each question, as a PDF, and the answers with a marking scheme as a second PDF. Then mark_answers can mark what you write.
+- **mark answers**: Mark written answers against a paper made by test_paper, or against a question you give. Answers can be photos of handwriting, a PDF or typed text. Gives marks for each question, what was missing, and saves the score.
+- **exam pattern**: Read a folder of past papers and work out which topics come up most, how many marks they carry, and which look due, so you know what to study first.
+- **study plan from**: Make a day-by-day study plan from a syllabus or list of chapters up to an exam date, with more time for the harder ones and the last days for revision and timed papers.
+- **solve photo**: Help with a question in a photo or on the screen now. how is hints (a nudge, not the answer), steps (full working) or check (find the mistake in your own working).
+- **handwriting to notes**: Turn photos or scans of handwritten pages into tidy typed notes, with tables, formulas and headings kept. Words it is unsure of are marked.
+- **essay feedback**: Feedback on an essay, letter or story: a mark with reasons, what works, the three changes that would help most shown on your own sentences, and language slips. It does not rewrite it for you.
+
+## Windows on screen (31)
+
+- **window details**: Everything about one window: program, file, process id, size, place, monitor, memory, whether it is on top. No name means the one in front.
+- **window hide**: Hide a window completely (not even on the taskbar) while its program keeps running. window_unhide brings it back.
+- **window unhide**: Bring back windows that window_hide put away.
+- **window roll up**: Roll a window up to just its title bar, or back down again.
+- **window to back**: Send a window behind all the others.
+- **window click through**: Make a window let clicks through to what is behind it (state on or off). Good with a see-through video or note.
+- **window off taskbar**: Keep a window open but off the taskbar and out of Alt+Tab (state on or off).
+- **window exact size**: Give a window an exact size, for example for a screen recording or testing a website at phone size. Size like 1280x720, or phone, tablet, 720p, 1080p, square.
+- **window place**: Put a window in one of nine places on its screen without changing its size: top left, top, top right, left, centre, right, bottom left, bottom, bottom right.
+- **window to monitor**: Move a window to another monitor (a number, or next), keeping its size and place in proportion.
+- **window rename**: Rename a window's title, to tell several windows of one program apart.
+- **window borderless**: Take away (or give back) a window's title bar and border: state on for borderless, off to undo. Borderless games and videos fill the screen.
+- **windows on top**: Which windows are set to stay on top of the others.
+- **minimise others**: Minimise every window except one (the front one if you name none).
+- **close others**: Ask every window except one to close. Programs with unsaved work still ask before closing.
+- **windows layout**: Arrange windows on one screen. layout: grid, columns, rows, main-left (one big, the rest stacked beside it), main-top, centre-focus (one in the middle, others at the sides). Name windows separated by commas or leave empty for all that are open there.
+- **windows side by side**: Put two windows side by side, first on the left. share is how much of the screen the left one gets, in percent.
+- **windows cascade**: Stack all windows on a screen in a staircase so every title bar can be seen.
+- **windows rescue**: Bring back windows that ended up outside the screens, for example after a monitor was unplugged.
+- **monitors swap**: Swap what is on two monitors: all windows of one move to the other and back.
+- **windows not answering**: Which windows have stopped answering, and which program each belongs to.
+- **windows by monitor**: A list of open windows grouped by monitor, front one first.
+- **window picture**: A picture of one window only, even when other windows cover it.
+- **window text**: All the text inside a window that Windows can read (menus, buttons, fields, lists), to copy or search.
+- **workspace save**: Save the whole desk under a name: which programs are open and where each window sits, so workspace_open can bring it all back later.
+- **workspace list**: The desks you have saved with workspace_save, and what is in each.
+- **workspace open**: Open a saved desk: starts what is not running and puts every window back in its place.
+- **workspace delete**: Delete a saved desk.
+- **windows restore all**: Restore (un-minimise) every window of one program, or of all programs.
+- **next window same app**: Show the next window of the same program as the one in front (like Alt+` on a Mac).
+- **dim other windows**: Make every other window see-through while you work in one (dim others). state off makes them solid again.
+
+## Files and folders (42)
+
+- **wrong extensions**: Files whose ending does not match what is really inside, such as a .jpg that is a program or a .png that is a WebP. fix=true renames them (undoable).
+- **broken files**: Files that are damaged and will not open: pictures, PDFs, zips, Office files, sound and video.
+- **same music**: The same song saved twice under different names or formats, matched by the tags inside and the length.
+- **similar videos**: Videos that look the same though the files differ (other size, format or name). Compares pictures taken through each video.
+- **duplicate folders**: Whole folders that hold exactly the same files, so one of them can go.
+- **junk report**: How much space junk takes: temp files, browser, app and developer caches, crash dumps, update downloads. Only looks; junk_clean clears.
+- **junk clean**: Clear one kind of junk from junk_report by its name (such as 'temp files' or 'pip cache'). Only files older than the days given; files in use are left.
+- **dev junk**: Rebuildable developer folders (node_modules, virtual environments, build output) under a folder, with size and when the project was last worked on.
+- **dev junk clean**: Move rebuildable developer folders of projects untouched for some days to the recycle bin. Code is never touched.
+- **old versions**: Old versions of the same document lying side by side, such as report, report (1), report final, report v2. Shows the newest of each.
+- **long paths**: Files and folders whose full path is too long for some Windows programs, longest first.
+- **folder remember**: Remember what a folder looks like now, under a name, so folder_changed_since can tell what was added, changed or removed later.
+- **folder changed since**: What was added, changed or removed in a folder since folder_remember.
+- **tidy rule add**: Add a tidying rule for a folder: files matching a pattern (*.pdf, *invoice*) that are older than some days go to another folder. {year} {month} {kind} work in the target. Run them with tidy_rules_run.
+- **tidy rules**: The tidying rules you have set.
+- **tidy rule remove**: Remove a tidying rule by its number.
+- **tidy rules run**: Run the tidying rules. preview=true (the default) only shows what would move. Undo with file_moves_undo.
+- **file moves undo**: Undo the last bulk move or rename made by the tidying tools.
+- **copy verified**: Copy a file or folder and then read both sides back to prove every byte arrived. Carries on past files already copied.
+- **checksums make**: Write a checksum list for a folder, so checksums_check can later prove nothing has rotted or changed.
+- **checksums check**: Check a folder against its checksum list: which files changed, are missing or are new.
+- **zip take**: Take one file out of a zip without unpacking the rest.
+- **zip add**: Add files to an existing zip.
+- **zip drop**: Remove files from a zip by name or pattern. The old zip goes to the recycle bin.
+- **zip compare**: Compare a zip with a folder: is everything safely inside, and what differs. Good before deleting the folder.
+- **tar open**: Open a .tar, .tar.gz, .tgz, .tar.xz or .gz file into a folder.
+- **folder template save**: Save a folder's structure and starter files as a template you can stamp out again.
+- **folder from template**: Make a new folder from a saved template. {name}, {date} and {year} are filled in inside file names and text.
+- **file index build**: Build a quick index of file names on this PC so file_index_find answers at once. Leave folders empty for your home folder; it takes up to the seconds given.
+- **file index find**: Find files and folders by name from the index, in well under a second. Words in any order; add ext:pdf, bigger:10mb, newer:7d or in:Downloads to narrow it.
+- **snapshot make**: Back up a folder as a dated snapshot. Every version is kept, but unchanged files take no extra room. where is the backup folder (a USB drive is best); default Jan Backups in your home.
+- **snapshot list**: The snapshots in the backup folder, with how many files each holds.
+- **snapshot versions**: Every saved version of one file across all snapshots, with date and size.
+- **snapshot restore**: Bring files back from a snapshot (latest if you name none) into a new folder; nothing of yours is overwritten. Give a name to bring back only matching files.
+- **snapshot compare**: What changed between two snapshots (default: the last two).
+- **snapshot check**: Prove a backup is sound by reading every stored piece back.
+- **snapshot prune**: Forget old snapshots, keeping the newest few of each folder, and free the space only they used.
+- **rename by pattern**: Rename many files at once with a pattern: {n} number, {name} old name, {date} date taken or changed, {ext}. Undo with file_moves_undo. preview shows without doing.
+- **files worked on**: What you worked on, from files saved on one day (today, yesterday or a date), by folder.
+- **folder split**: Split a folder with too many files into numbered subfolders of so many files each. Undo with file_moves_undo.
+- **file story**: A picture of a file's life: when it was made, changed and opened, where it was downloaded from, whether other copies are nearby, and its fingerprint.
+- **drive honesty test**: Is a drive or USB stick real and healthy? Writes test data in free space, reads it back and removes it, which catches fake-size sticks.
+
+## PDF (37)
+
+- **pdf to pictures**: Turn PDF pages into pictures (png or jpg), all or some pages.
+- **pdf remove blank pages**: Remove the blank pages of a PDF, as scanners leave behind.
+- **pdf night colours**: White text on black for reading a PDF at night, or a softer sepia (look=dark or sepia).
+- **pdf grey**: Black and white copy of a PDF, which saves colour ink and room.
+- **pdf scanned look**: Make a PDF look like it was printed and scanned: slightly tilted, grainy and grey.
+- **pdf split at words**: Split a PDF wherever a page starts with some words, such as Chapter or Invoice. Each part is named after its first line.
+- **pdf split at bookmarks**: Split a PDF at its bookmarks (chapters), one file each.
+- **pdf split at blanks**: Split a scanned stack at its blank pages, one PDF for each document between them.
+- **pdf name it**: Give a PDF a proper file name from its title, date and sender inside. rename=true does it; otherwise it only suggests.
+- **pdf flatten**: Make a PDF's forms and notes a fixed part of the page, so they cannot be edited.
+- **pdf repair**: Rescue a damaged PDF that will not open: reads whatever pages can still be read and writes a clean file.
+- **pdf safety check**: Is a PDF safe to open? Looks for scripts, programs it starts, files hidden inside and form data sent away.
+- **pdf make safe**: Make a PDF safe: drops scripts, auto-actions, hidden files and personal details from its properties.
+- **pdf files inside**: Files hidden inside a PDF, saved out if you give a folder.
+- **pdf attach file**: Put a file inside a PDF, such as the spreadsheet behind a report.
+- **pdf without pictures**: Remove all pictures from a PDF, for quick printing of only the words.
+- **pdf trim margins**: Cut the empty margins off every page so the text is bigger on a phone or tablet.
+- **pdf paper size**: Make every page one paper size (A4, A5, A3, letter, legal), scaled to fit.
+- **pdf compare**: What changed between two versions of a PDF, line by line with the page.
+- **pdf black out**: Black out words in a PDF for good: the page becomes a picture with the words covered, so nothing can be copied from underneath. Separate words with commas; 'emails' and 'phones' work too.
+- **pdf highlight**: Highlight words wherever they appear in a PDF, in yellow or any colour.
+- **pdf notes read**: Notes, comments and highlights people left in a PDF, with the page and author.
+- **pdf note add**: Stick a note on a PDF page, at a place given in percent from the left and top.
+- **pdf stamp**: Stamp a word on a PDF page such as PAID, APPROVED or RECEIVED with today's date, in a coloured box.
+- **pdf booklet**: Put pages in booklet order, two to a sheet: print both sides (flip on short edge), fold in the middle.
+- **pdf split spreads**: Cut double-page book scans into single pages, left then right.
+- **pdf scan to text**: Read a scanned PDF: the words on each page, using the text reader built into Windows. Nothing is uploaded.
+- **pdf make searchable**: Make a scanned PDF searchable: lays unseen text over the picture so Ctrl+F and copy work.
+- **pdf fix rotation**: Turn pages that were scanned sideways or upside down the right way up, by trying which way reads best.
+- **pdf signatures**: Who signed a PDF digitally, when, and whether the file was changed after signing. It does not prove the signer's identity.
+- **pdf on letterhead**: Lay a PDF on letterhead or a background PDF: its first page goes under every page.
+- **pdf tables**: Tables inside a PDF as CSV, read by where the words stand on the page. Saved beside the PDF, or shown if show=true.
+- **pdf to word**: The text of a PDF as a Word document you can edit, with headings guessed. Pictures and exact layout are not kept.
+- **pdf add bookmarks**: Add a clickable contents list (bookmarks) to a PDF, from lines like 'Light = 1; Sound = 3' or found from chapter headings if you give none.
+- **pdf pages about**: Pull out all the pages of a PDF that mention some words, into a new PDF.
+- **pdf as long picture**: One long picture of a whole PDF, pages one under the other, for sending in chat.
+- **pdf merge folder**: Merge every PDF and picture in a folder into one PDF, in name order.
+
+## Cleaning up Windows (29)
+
+- **classic right click menu**: Right-click menu like Windows 10 (all items at once, no 'Show more options'): turn it on or off, or see how it is set.
+- **mouse acceleration**: Mouse acceleration (pointer precision): turn it on or off, or see how it is set. Off suits games.
+- **menu speed**: How fast menus open: give milliseconds (0 is at once, 400 is normal), or nothing to see it.
+- **privacy report**: Which private things Windows is set to collect or show you, in one list, with the switch that turns each off.
+- **privacy tighten**: Turn off every private-data and advert setting that privacy_report lists, and note what was changed so privacy_undo can put it back.
+- **privacy undo**: Put back what privacy_tighten changed last.
+- **programs by size**: Installed programs by size, biggest first, with the day each was installed.
+- **programs new**: Programs installed in the last days, newest first. Good for finding what broke the PC.
+- **program uninstall**: Open a program's own uninstaller. It asks you to confirm in its own window.
+- **uninstall leftovers**: Folders left behind by programs that are gone: in Program Files, ProgramData and AppData, with size and age. Only a guess; look before deleting.
+- **store apps**: Apps that came with Windows or the Store and can be removed, with size-free names to use in store_app_remove.
+- **store app remove**: Remove a Store or built-in app for this user. It can be installed again from the Microsoft Store.
+- **programs unused**: Programs you have not opened for a long time, from Windows' own start records.
+- **startup add**: Make a program or script start when you sign in.
+- **startup remove**: Stop a program from starting when you sign in (only entries of your own user).
+- **services not windows**: Background services that do not belong to Windows, with their state and the company behind them.
+- **tasks not windows**: Scheduled tasks that do not belong to Windows: what each runs, when it last ran and whether it failed.
+- **right click items**: Extra items that programs added to the right-click menu of files and folders, so you can see who put them there.
+- **right click add**: Add your own item to the right-click menu of files, folders or empty space: a name and the command to run, with %1 for the thing clicked.
+- **right click remove**: Remove a right-click item that was added with right_click_add.
+- **browser extensions**: Every extension in your browsers with what it is allowed to do, riskiest first (those that can read all sites).
+- **path cleanup**: Dead entries in your PATH: folders that no longer exist or are listed twice. fix=true removes them from your own PATH and keeps a copy.
+- **reg file explain**: Read a .reg file in plain words before you run it: what it adds, changes and deletes, and which lines are risky.
+- **registry backup**: Save a branch of the registry to a .reg file before changing it. Double-click that file to undo.
+- **environment backup**: Save all your environment variables to a file, or compare them with a saved file (compare_with) to see what changed.
+- **boot times**: How long Windows took to start on recent days, and what it says slowed it down.
+- **pc timeline**: What happened on this PC around a time (such as 15:30 or 2026-12-23 15:30): errors, installs, sleep, sign-ins, crashes, in order.
+- **usb history**: USB sticks and drives that have ever been plugged into this PC.
+- **battery wear**: How a battery has worn since new, from Windows' own report: design size, size now, and how long it lasts on a charge lately.
+
+## Web pages, links and feeds (33)
+
+- **link save**: Save a link with its title and description fetched for you, plus tags. Say later=true to put it on the read-later pile.
+- **link find**: Find saved links by words in the title, description, note, address or tag. #tag for only that tag; nothing for the newest.
+- **links to read**: Your read-later pile, oldest first, or mark one as read with done.
+- **link tags**: Change the tags of a saved link, or see all tags with their counts if you name no link.
+- **link delete**: Delete a saved link.
+- **links dead**: Which saved links no longer work.
+- **links export**: Write all saved links to a file your browser can import (HTML), or as Markdown (kind=md) or CSV.
+- **history search**: Search what you visited before in every browser on this PC (Chrome, Edge, Brave, Vivaldi, Opera) by words in the title or address.
+- **history top sites**: The sites you open most, over some days, across all browsers.
+- **history on day**: Everything you opened in your browsers on one day, by hour.
+- **browser bookmarks**: Search the bookmarks saved in all your browsers.
+- **bookmarks repeated**: The same page bookmarked more than once, with the folders it is in.
+- **bookmarks dead**: Bookmarks in your browsers that lead nowhere any more.
+- **bookmarks to links**: Bring your browser bookmarks into Jan's saved links, keeping folder names as tags.
+- **page save offline**: Save a web page as one file that opens offline, with its pictures and styles inside. Good for pages that may vanish.
+- **page to markdown**: The article on a web page as clean Markdown, without menus and adverts. Saved to a file, or shown with show=true.
+- **page to pdf**: Save a web page as a PDF, the way the browser would print it.
+- **page picture**: A picture of a web page as seen on a computer, phone or tablet, without opening it on screen. tall gives how much of the page to take, in pixels.
+- **page tables**: Every table on a web page as CSV files, or shown if show=true.
+- **page pictures**: Download every picture on a web page that is bigger than a small icon.
+- **highlight add**: Keep a passage worth remembering from a page, book or video, with where it came from.
+- **highlights review**: Find kept passages by words or source; with nothing, gives a few to look at again, oldest seen first.
+- **feed discover**: Find the feeds a website offers, so you can follow it. Works for blogs, news, YouTube channels, GitHub and Reddit.
+- **feed follow**: Follow a feed. A website address works too; its feed is found for you.
+- **feeds new**: New posts from every feed you follow since you last looked, newest first. mark=false leaves them as new.
+- **feeds followed**: The feeds you follow, or stop following one with stop.
+- **feeds search**: Search the posts now in all your feeds for words.
+- **feeds opml**: Move feeds between readers: write your list as an OPML file, or bring one in with bring_in.
+- **site watch**: Add a website or address to keep an eye on. It should answer, and may have to contain some words. sites_check tests them all.
+- **sites check**: Test every watched site now: up or down, how fast, and whether the words are there. Each result is remembered.
+- **sites report**: How reliable your watched sites have been: percent up, usual speed, and when each was last down.
+- **site unwatch**: Stop watching a site.
+- **site pages**: Collect everything linked from one page of a site as a reading list or archive: titles and addresses of its own pages.
+
+## Website checks (15)
+
+- **site cookies**: Cookies a site sets before you agree to anything, and whether each is safe (Secure, HttpOnly, SameSite) and how long it lasts.
+- **site trackers**: Trackers and outside companies a web page loads: analytics, adverts, session recorders, fonts and more.
+- **site dnssec**: Is a domain signed with DNSSEC, so its addresses cannot be forged?
+- **site certificate rules**: Which companies may issue certificates for a domain (CAA records).
+- **site security contact**: How to report a security problem to a site (its security.txt).
+- **site subdomains**: Other names under a domain that are public in certificate logs, such as mail, shop or dev. Use it to find forgotten sites of your own.
+- **site hosting**: Where a site is hosted: address, company, city and country.
+- **site past**: How a site looked in the past: first and last copy in the Wayback Machine, copies by year, and links to open them.
+- **site blocked by**: Is a site on well-known block lists for adverts, malware or adult content? Asks several filtering DNS services.
+- **site tls**: Which TLS versions a site accepts. Old ones (1.0, 1.1) are unsafe.
+- **site insecure parts**: Insecure parts on a secure page: pictures, scripts and links still loaded over plain http.
+- **site weight**: How heavy a page is and roughly how much CO2 one visit makes, with the heaviest files.
+- **site look**: The fonts and colours a website uses, to copy its look or check your own brand.
+- **site exposed files**: Files a site should never show the public (.env, .git, backups, phpinfo). Only for a site you own: it asks for each address once.
+- **site full report**: One full check-up of a website: certificate, speed, safety headers, cookies, trackers, DNSSEC, hosting, search and sharing tags, with what to fix first.
+
+## Video, sound and pictures (38)
+
+- **video cut quick**: Cut part of a video in seconds, with no loss of quality. The start moves back to the nearest key frame; use video_trim for an exact cut.
+- **video change container**: Change a video's container without re-encoding, such as MKV or MOV to MP4, in seconds.
+- **video tracks**: The tracks inside a video: pictures, every sound language, every subtitle, with the numbers used by the track tools.
+- **video keep tracks**: Keep only some tracks of a video (numbers from video_tracks), for example to drop extra languages. Nothing is re-encoded.
+- **video split every**: Cut a video into equal pieces of so many minutes (0.5 is 30 seconds), without re-encoding. Good for WhatsApp status.
+- **video chapters**: Chapters in a video, or add chapters from lines like '0:00 Start' (a new copy, nothing re-encoded).
+- **media quiet parts**: The quiet stretches of a video or recording, with times: where to cut.
+- **media loud moments**: The loudest moments of a video or stream, where the cheering or laughter is: good for picking clips.
+- **video black parts**: Black or frozen stretches in a video, with times.
+- **video make subtitles**: Make subtitles for a video or recording from what is said in it (.srt), on this PC. Timing follows the pauses.
+- **video backwards**: Play a video backwards (up to 60 seconds; the sound is left out).
+- **video loop**: Repeat a short video several times in one file.
+- **video side by side**: Put two videos next to each other in one picture, for comparing or reactions. The first one's sound is kept.
+- **video in corner**: Put a small video (a face camera) in the corner of a big one.
+- **video blur area**: Blur one area of a video all the way through, such as a face, number plate or password. Percent of width and height.
+- **video under size**: Make a video fit under a size in MB, such as 16 for WhatsApp or 25 for email, picking the quality for you.
+- **video timelapse**: Turn a long video into a time-lapse of so many seconds.
+- **video frames**: Save a picture from a video every so many seconds, into a folder.
+- **video to slides**: Pull the slides out of a lecture or meeting video: one picture each time the slide changes, as a PDF.
+- **scrolling picture**: Capture a long page or list that does not fit on the screen: scrolls the window under the mouse and joins the pictures. Put the mouse over it first.
+- **join screenshots**: Join screenshots of one page taken while scrolling into a single long picture. It finds the overlap itself.
+- **screenshots timed**: Take a screenshot after some seconds (to open a menu first), or one every few seconds for a while.
+- **screen measure**: Measure something on the screen: how wide and high the box of one colour or panel around the mouse (or a point) is, in pixels.
+- **record gif**: Record the screen as a GIF for a few seconds, for showing a bug or a how-to in chat.
+- **photos name by date**: Rename photos by the day and time they were taken, such as 2026-03-04 10.20.30.jpg. Undo with file_moves_undo.
+- **photos by place**: Where photos were taken: groups a folder of pictures by place, with a map link for each.
+- **photo set details**: Set when a photo was taken (and the camera or a caption), for scans or wrongly set cameras. Makes a copy.
+- **photos shift time**: Shift the time on a whole folder of photos, for a camera whose clock was wrong. Hours can be like -5.5. Makes copies in a new folder.
+- **photos clean details**: Remove place, camera and other hidden details from every picture in a folder before sharing. Copies go to a new folder.
+- **picture find**: Find where a small picture appears inside a bigger one or on the screen (leave big empty), such as an icon to click.
+- **picture to svg**: Trace a logo or drawing into an SVG that stays sharp at any size. Best with few flat colours.
+- **program icon**: Pull the icon out of a program or file as a PNG.
+- **music tags**: The tags inside a music file: title, artist, album, year and so on.
+- **music set tags**: Set a music file's title, artist, album, year or track without touching the sound. Makes a copy.
+- **music tidy**: Tidy a music folder: files become Artist/Album/03 Title.mp3 from their tags. preview shows first. Undo with file_moves_undo.
+- **music playlist**: Make a playlist file (M3U) of all music in a folder, shuffled if you like.
+- **record microphone**: Record the microphone for some seconds to a WAV file.
+- **media to text**: Write out what is said in any video or sound file (mp4, mp3, m4a, wav ...), on this PC. Saves the text beside it if it is long.
+
+## Coding (44)
+
+- **command fix**: Fix a command that failed: give the command and, if you have it, the error. Answers with the command you probably meant.
+- **command examples**: Short real examples of any command-line tool, from the tldr pages.
+- **command benchmark**: Time how long commands take, run several times each, and say which is faster. Separate commands with a line break. Runs them.
+- **project how to run**: What a project is, how to install, start and test it, which port it uses and what it needs, worked out from its files.
+- **code outline**: An outline of a code project: every file with the classes and functions in it. Good for getting to know a codebase.
+- **code uses**: Everywhere a function, class or variable is used in a project, with the line, telling the definition apart from the uses.
+- **code rename**: Rename a function, class or variable across a whole project, as a whole word only. preview=true shows first; needs a clean git state so it can be undone with git.
+- **code routes**: Pages and API addresses a web project answers, with the file and line: Express, Flask, FastAPI, Next.js, Django and others.
+- **code settings used**: Every setting (environment variable) the code reads, whether your .env has it, and settings in .env that nothing reads.
+- **code unused packages**: Packages a project lists but never uses, and packages it uses but never lists (JavaScript and Python).
+- **code copies**: Code that was copied and pasted: blocks that appear in more than one place.
+- **code never used**: Functions and exports nothing else in the project mentions. Check before deleting: frameworks can call them by name.
+- **code import circles**: Files that import each other in a circle, which causes odd start-up bugs.
+- **code risks**: Risky code in a project: commands built from text, SQL joins, switched-off certificate checks, hidden errors and more, each with why it matters.
+- **code unused css**: CSS classes that no page or component uses any more.
+- **code todos by age**: Notes left in the code (TODO, FIXME, HACK) with who wrote each and how old it is, oldest first.
+- **code licences**: The licence of every installed package in a project, and any that force you to share your own code.
+- **project to one file**: Put a whole project into one text file for giving to an AI, with a file tree and a token count. Leaves out secrets, pictures and installed packages.
+- **code untested**: Look for the tests that go with a file you changed, and files that have no tests at all.
+- **git undo commit**: Take back the last commit but keep all its changes ready to commit again. Refuses if it was already pushed.
+- **git fix last commit**: Add the changes you just made to the last commit, or reword it with message. Refuses if it was already pushed.
+- **git join commits**: Join the last few commits into one with a new message. Refuses if any was already pushed.
+- **git next version**: The next version number for a project from its commit messages (feat, fix, breaking), and why.
+- **git write changelog**: Write or refresh CHANGELOG.md from the commits since the last version, sorted into added, fixed and changed.
+- **git guard**: Add a safety check that runs before every commit or push: no-secrets, no-big-files, good-messages or no-main-push. Name none to see which are on.
+- **git who knows**: Who knows which part of a project best, and parts only one person has ever touched.
+- **git second folder**: Work on two branches at once: opens a branch in its own folder beside the project (a worktree), without touching your current work. No branch lists them; remove=true takes one away.
+- **git find breaker**: Find the commit that broke something: runs your test command on commits between a good one and now, halving each time. Works in a separate copy, so your files are not touched. Runs the command.
+- **git update fork**: Bring a fork up to date with the original project it came from.
+- **git draft pr**: A pull request description from the commits and files on this branch, ready to paste.
+- **sqlite plan**: The full plan of a SQLite database: tables, columns, links between them and row counts, as text and a Mermaid diagram.
+- **sqlite checkup**: Is a SQLite database healthy? Checks for damage, broken links between tables, missing indexes and wasted room.
+- **sqlite compare**: What differs between two SQLite databases: tables, columns and how many rows were added, changed or removed.
+- **sqlite to csv**: Every table of a SQLite database as CSV files in a folder.
+- **api save**: Save an API request under a name, with what the answer should be, so it can be run again. expect is lines like: status 200, json ok = true, contains hello, under 500 ms. Use {{NAME}} for keys kept in environment variables.
+- **api run**: Run one saved API request, or all of them, and check each answer against what was expected.
+- **api saved**: The API requests you have saved, or delete one.
+- **api load test**: How an API or page of yours holds up when many people use it at once: speed at each step and where errors start. Only for servers you own; at most 20 at once.
+- **pretend api**: Start a pretend API from a JSON file or text, for building an app before the real server exists: GET, POST, PUT and DELETE on each list. Runs on this PC only. stop=true ends it.
+- **catch requests**: Catch a webhook or any request on this PC to see exactly what is sent. Start it, point the sender at it, then call again with show=true. stop=true ends it.
+- **har read**: Read a HAR file saved from the browser's network tab: slowest and heaviest requests, errors, and calls to other companies.
+- **openapi read**: What an API offers, read from its OpenAPI or Swagger file or address: every call, what it needs and an example curl.
+- **json pick**: Pick values out of JSON (a file or text) with a path like users[*].name or items[0].price; [*] means every one and ..name finds a key anywhere.
+- **log patterns**: Follow what a log file says over time: errors by hour, new kinds of error since a time ago, and the most common messages with numbers left out.
+
+## Clipboard and typing (19)
+
+- **clip plain**: Strip colours, fonts and links from what you copied, so it pastes as plain text. paste=true pastes it at the cursor at once.
+- **clip to markdown**: Turn what you copied from a web page or Word into Markdown, keeping headings, links, lists and tables.
+- **clip markdown to rich**: Turn Markdown on the clipboard into real formatting that pastes properly into Word, Docs or an email.
+- **clip to json**: Turn copied table cells, CSV or key: value lines into JSON on the clipboard.
+- **clip picture to text**: Read the words in a copied picture or screenshot and put them on the clipboard as text.
+- **clip to file**: Save what you copied as a file: text as .txt or .md, tables as .csv, code as its own kind, pictures as .png. The name and kind are worked out for you.
+- **clip change**: Do one job on the copied text and put it back: upper, lower, title, sentence, trim (tidy spaces), one-line, sort, unique, reverse, number, quote, bullets, snake_case, camelCase, no-emoji, no-links.
+- **clip shelf**: Keep the clipboard under a name for later, or put a kept one back. With no name, shows what is kept.
+- **clip collect**: Collect several copies into one: call it after each copy to add to the pile, then with finish=true to put the whole pile on the clipboard.
+- **clip what**: What is on the clipboard now: what kind, how long, and a safe look at it; tells you what can be done with it.
+- **clip file**: Copy a file's contents, its full path, or the file itself (so it can be pasted into a chat or folder). what is text, path or file.
+- **clip picture file**: Copy a picture file to the clipboard as a picture, ready to paste into a chat or document.
+- **clip open**: Fetch what you copied: open a copied address, search the web for copied words, or open a copied folder or file.
+- **phrase save**: Save a piece of text you type often under a short word, with blanks: {date}, {date:+7}, {time}, {day}, {clipboard}, {random:Hi|Hello} and your own like {name}.
+- **phrase use**: Write out a saved phrase with its blanks filled (blanks like name=Ada; city=Delhi) and copy it, or type it at the cursor with paste=true.
+- **phrases list**: The phrases you have saved, or delete one.
+- **symbol find**: Find a symbol or emoji by what it is called (arrow, rupee, degree, alpha, tick, heart ...) and copy the first.
+- **accents**: Letters with accents for a language, or every accented form of one letter, to copy.
+- **form details**: Keep details you fill into forms (name, school, address), then fill one into the box your cursor is in, or see them. Not for passwords.
+
+## Your documents (17)
+
+- **document to pdf**: Make a PDF from a document you already have: Markdown, text, Word, Excel, CSV, web page, e-book, notebook or e-mail. Tables and headings are laid out properly.
+- **anything to markdown**: Turn any document into clean Markdown: Word, PowerPoint, Excel, PDF, web page, ebook, email, notebook, or a picture of text. Saved beside it, or shown with show=true.
+- **folder to markdown**: Turn every document in a folder into Markdown in a new folder, for notes or for giving to an AI.
+- **library add**: Read a folder of your documents (PDF, Word, slides, sheets, notes, ebooks, web pages) into your library under a name, so library_search can answer from them. Run it again to pick up changes.
+- **library search**: Find the passages in your own documents that answer a question, best first, each with its file and page or heading. Use this before answering from general knowledge when the owner asks about their notes or files.
+- **library shelves**: What is in your library: each shelf with its documents, or everything on one shelf.
+- **library remove**: Take a shelf out of the library. Your files are not touched.
+- **library similar**: Documents most like this one: same subject, other versions, or related notes.
+- **paper file**: File an important paper (bill, warranty, certificate, ticket): reads it, works out its kind, date, amount and due date, and keeps a searchable record. Works on PDFs, Word files and photos.
+- **papers find**: Find a filed paper by any words in it, its kind (bill, warranty ...) or tag.
+- **papers ending**: Filed papers that end, expire or fall due soon.
+- **papers totals**: Total of the amounts on filed papers, by kind or by month.
+- **book to chapters**: Split a book or long document into one file per chapter.
+- **ai chats import**: Read your exported ChatGPT or Claude chats (conversations.json) into separate Markdown files you can search, or find words in them.
+- **glossary from**: Build a glossary from a document: words it defines, with the sentence that explains each.
+- **split for ai**: Split a long text file into pieces small enough for an AI chat, cut at paragraph ends, each saved as its own file.
+- **notes repeated**: Notes that say the same thing twice across a folder: near-identical paragraphs, so you can merge them.
+
+## PC and network (18)
+
+- **memory by program**: Memory used by each program with all its helper processes added up (a browser is many processes), biggest first.
+- **program watch**: Watch one program for some seconds: processor, memory, disk and whether its memory keeps growing (a leak).
+- **program pause**: Freeze a program without closing it (it keeps its memory but stops using the processor), or wake it with resume=true.
+- **program eco**: Make a background program take less power and processor (Windows efficiency mode), or give it back full speed with off=true.
+- **port free**: Stop whatever program is holding a network port, for 'address already in use'. Names it first; do_it=true stops it.
+- **internet talkers**: Every program talking to the internet now, with where: company and country of each server.
+- **busy now**: How much each program reads, writes and uses the processor over a few seconds: what is making the PC busy right now.
+- **network devices**: Who is on your wifi: every device on the home network with address, name, maker's number, and what it seems to be (router, printer, phone, TV, camera). Remembers them, and points out ones not seen before.
+- **device ports**: Which doors (ports) are open on one device of your own network, and what each is for.
+- **internet quality**: Is the slowness at home or with the internet company? Pings your router, a nearby server and a far one over some seconds.
+- **internet drops**: Watch the internet for a while and note every drop with its time, as proof for the internet company.
+- **pc note**: Note how the PC is now (free disk, memory, battery wear, programs, start-up items) so pc_trend can show what is getting worse.
+- **pc trend**: How this PC has changed over your notes: free disk space, memory, number of programs, and when the disk will be full at this rate.
+- **pc speed score**: How fast this PC is: processor, memory and disk in a few seconds, compared with your own earlier results.
+- **pc comings and goings**: What woke, slept, locked or restarted this PC lately, so you can see if someone used it while you were away.
+- **program open files**: Files a running program has open, and the folder it works in.
+- **program story**: The whole story of a running program: who started it, when, from which file, whether it is signed, what it talks to and what it started. For finding out if something strange is safe.
+- **wait until done**: Wait until a program closes, a download finishes or the processor goes quiet, then say so (up to 25 minutes). what is program, file or quiet.
+
+## Phone (4)
+
+- **phone to pc**: Get photos, files or text from a phone: shows a code to scan, the phone picks files, and they land in Downloads\From phone. No app or cable needed.
+- **pc to phone**: Send files from the PC to a phone: shows a code to scan and the phone downloads them.
+- **text to phone**: Put some text, a link or a password-free note on a phone's screen, ready to copy there.
+- **phone link status**: What has arrived from or gone to the phone so far, or end the link with stop=true.
+
+## Daily life and school records (34)
+
+- **vehicle fuel**: Log a fuel fill for a scooter, bike or car: odometer, litres and price. Works out the mileage since the last full tank.
+- **vehicle report**: Mileage and running cost of a vehicle over time, and whether it is getting worse.
+- **vehicle service**: Log a service or repair on a vehicle, with when the next one is due (km or months).
+- **vehicle due**: What service is due on your vehicles, by distance and date.
+- **thing put**: Remember where something is kept, with its price, serial number or a photo if you like.
+- **thing where**: Where did I keep it? Finds a thing, or lists everything in one place.
+- **things list**: Everything you own on record with its value, as a list for insurance; can be saved as CSV.
+- **account set**: Add an account, wallet, cash or debt with its balance now (a debt as a minus). Same name again updates it.
+- **net worth**: What you own minus what you owe, and how it has moved.
+- **money move**: Move money between two of your accounts.
+- **spending rule**: Teach Jan which spending words belong to which kind, such as 'swiggy, zomato = food'. Used by spending_sort.
+- **spending sort**: Sort a bank or UPI statement (CSV) into kinds of spending by month, using your rules and common Indian shops, and list what it could not place.
+- **work start**: Start timing a piece of work (a project or subject). Starting another one stops the last.
+- **work stop**: Stop the running work timer and see how long it took.
+- **work report**: Hours worked by project or subject, by day, over some days; can be saved as a CSV timesheet.
+- **board add**: Add a card to a project board. Columns are to do, doing, waiting and done.
+- **board show**: A project board as columns, showing what is late and what is held up by other cards.
+- **board move**: Move a card to another column, or delete it.
+- **checklist**: A checklist you use again and again (packing, exam bag, release steps). Save it once with steps; opening it by name gives a fresh copy to tick.
+- **recipe keep**: Save a recipe from its web page: only the ingredients and steps, without the story and adverts. Or save your own with ingredients and steps.
+- **recipe open**: What to cook: show a kept recipe, or find recipes by name or by an ingredient you have.
+- **meals week**: Plan meals: write 'Mon: Dal, Rice; Tue: ...' to save the week, or see it. The shopping list adds up the ingredients of your kept recipes.
+- **measure log**: Log any body or life number (weight, sleep hours, water, steps, screen time) and see its average and direction.
+- **measures compare**: How two things you log go together, such as sleep and mood, or screen time and marks.
+- **journal**: Write today's journal entry, or read back a day, or entries with some words. One more line is added if today has one already.
+- **journal look back**: What you wrote on this day a week, a month and a year ago.
+- **class timetable**: Save your class timetable: a line for each day like 'Mon: 8:00 Physics, 8:45 Maths'. Then ask class_now.
+- **class now**: Which class is on now and next, and which books to pack for tomorrow, from your saved timetable.
+- **paper done**: Log a past or mock paper you did: subject, year, marks and which topics lost marks.
+- **papers report**: Your past papers by subject: how marks are moving, and which topics cost you the most, so you know what to study next.
+- **doubt keep**: Keep a doubt to ask your teacher or look up, or mark it solved with what you found.
+- **question add**: Build your own question bank: add a question with its answer, topic and marks.
+- **question paper**: Make a test paper from your question bank adding up to some marks, spread over topics, preferring questions you get wrong. The answers are saved apart.
+- **week in review**: Everything you did in a week from your records: work hours, cards finished, papers, journal days, money and measures, in one page.
+## Windows on/off switches (51)
+
+- **web results in start**: Web results in Start search: turn it on or off, or see how it is set.
+- **lock screen tips**: Tips and adverts on the lock screen: turn it on or off, or see how it is set.
+- **suggested apps**: Windows installing suggested apps: turn it on or off, or see how it is set.
+- **settings suggestions**: Suggestions inside Settings: turn it on or off, or see how it is set.
+- **advertising id**: Advertising ID: turn it on or off, or see how it is set.
+- **tailored experiences**: Tips based on your diagnostic data: turn it on or off, or see how it is set.
+- **taskbar end task**: End task in the taskbar right-click menu: turn it on or off, or see how it is set.
+- **taskbar last active click**: Clicking a taskbar icon opens its last used window: turn it on or off, or see how it is set.
+- **taskbar labels**: Taskbar buttons with names, never grouped: turn it on or off, or see how it is set.
+- **taskbar small buttons**: Smaller taskbar buttons: turn it on or off, or see how it is set.
+- **taskbar badges**: Unread counts on taskbar icons: turn it on or off, or see how it is set.
+- **taskbar flashing**: Taskbar icons flash for attention: turn it on or off, or see how it is set.
+- **taskbar accent colour**: Accent colour on the taskbar and Start: turn it on or off, or see how it is set.
+- **taskbar battery percent**: Battery percentage in the corner of the taskbar: turn it on or off, or see how it is set.
+- **show desktop corner**: Far corner of the taskbar shows the desktop: turn it on or off, or see how it is set.
+- **explorer recent files**: Recent files in File Explorer: turn it on or off, or see how it is set.
+- **explorer frequent folders**: Often used folders in File Explorer: turn it on or off, or see how it is set.
+- **explorer cloud files**: Office.com files in File Explorer: turn it on or off, or see how it is set.
+- **explorer full path**: Full folder path in the title of File Explorer: turn it on or off, or see how it is set.
+- **explorer status bar**: Status bar at the bottom of File Explorer: turn it on or off, or see how it is set.
+- **explorer separate process**: Each folder window in its own process, so one crash does not close all: turn it on or off, or see how it is set.
+- **explorer coloured files**: Compressed and encrypted files in colour: turn it on or off, or see how it is set.
+- **explorer sync ads**: OneDrive adverts in File Explorer: turn it on or off, or see how it is set.
+- **explorer folder sizes in tips**: Folder size when pointing at a folder: turn it on or off, or see how it is set.
+- **explorer opens to current folder**: Folder list on the left follows the open folder: turn it on or off, or see how it is set.
+- **explorer system files**: Protected system files in File Explorer: turn it on or off, or see how it is set.
+- **explorer preview handlers**: Preview pane handlers in File Explorer: turn it on or off, or see how it is set.
+- **desktop icons**: Icons on the desktop: turn it on or off, or see how it is set.
+- **snap flyout**: Snap layouts when pointing at the maximise button: turn it on or off, or see how it is set.
+- **snap groups**: Snap groups in Alt+Tab and the taskbar: turn it on or off, or see how it is set.
+- **snap bar**: Snap layouts at the top when dragging a window: turn it on or off, or see how it is set.
+- **alt tab browser tabs**: Browser tabs in Alt+Tab: turn it on or off, or see how it is set.
+- **app launch tracking**: Windows keeps track of the apps you start: turn it on or off, or see how it is set.
+- **start account notices**: Microsoft account notices in Start: turn it on or off, or see how it is set.
+- **startup delay off**: Start-up apps start at once instead of waiting: turn it on or off, or see how it is set.
+- **scrollbars always**: Scroll bars always visible: turn it on or off, or see how it is set.
+- **autoplay**: AutoPlay when a disk or phone is plugged in: turn it on or off, or see how it is set.
+- **online speech recognition**: Voice data sent to Microsoft for speech recognition: turn it on or off, or see how it is set.
+- **typing personalisation**: Windows learns from what you type and write: turn it on or off, or see how it is set.
+- **feedback requests**: Windows asks for feedback: turn it on or off, or see how it is set.
+- **search highlights**: Pictures and trends in the search box: turn it on or off, or see how it is set.
+- **search history device**: Search history kept on this device: turn it on or off, or see how it is set.
+- **search cloud content**: Cloud content in Windows search: turn it on or off, or see how it is set.
+- **welcome after updates**: Welcome screen after Windows updates: turn it on or off, or see how it is set.
+- **apps installed silently**: Suggested apps installed without asking: turn it on or off, or see how it is set.
+- **finish setup nags**: 'Finish setting up your PC' reminders: turn it on or off, or see how it is set.
+- **wallpaper full quality**: Wallpaper kept at full quality instead of squeezed: turn it on or off, or see how it is set.
+- **game recording**: Background recording of games: turn it on or off, or see how it is set.
+- **reopen apps after restart**: Windows opens your last apps after a restart: turn it on or off, or see how it is set.
+- **default printer by windows**: Windows changes the default printer by itself: turn it on or off, or see how it is set.
+- **colour filter**: Colour filter for the whole screen (greyscale by default): turn it on or off, or see how it is set.
+
+## Skills written for Jan (1002)
+
+- **accessibility-windows**: Make Windows easier to see, hear or use.
+- **account-hacked**: Recover a hacked account.
+- **accounts-final**: Prepare a trading, profit and loss account and balance sheet.
+- **accounts-journal**: Write journal entries.
+- **active-recall**: Turn passive reading into self testing.
+- **ad-copy-variants**: Write several ads from different angles.
+- **ad-first-campaign**: Run a first small ad campaign.
+- **adb-basics**: Control an Android phone from the PC.
+- **admin-dashboard**: Build an admin page.
+- **age-under-18-founder**: Handle contracts, payments and accounts as a minor.
+- **agent-design**: Design an agent with tools.
+- **ai-honesty-school**: Use AI for schoolwork honestly.
+- **ai-news-filter**: Follow AI news without drowning.
+- **ai-video-prompt**: Write prompts for AI video.
+- **ai-voice-scam**: Handle fake voice or video calls.
+- **ai-wrapper-value**: Make an AI product more than a wrapper.
+- **algorithms-learn**: Learn algorithms by pattern.
+- **allergy-care**: Cook and eat around an allergy.
+- **analytics-privacy**: Add simple private analytics.
+- **anchor-event**: Script an event host.
+- **android-app-start**: Begin an Android app.
+- **anime-movie-pick**: Pick something to watch.
+- **answer-sheet-neat**: Lay out an answer sheet.
+- **api-call-failing**: Debug a failing API request.
+- **api-client-build**: Write a client for an API.
+- **api-docs-try**: Document an API.
+- **api-product-idea**: Judge an idea for a developer tool.
+- **apology-write**: Apologise properly.
+- **app-block-focus**: Block distracting phone apps.
+- **app-flow-map**: Map an app's screens.
+- **app-for-school**: Build a small app the school would use.
+- **app-permissions-audit**: Check what apps may see.
+- **app-store-listing**: Write a Play Store or App Store listing.
+- **app-uninstall-clean**: Remove an app fully.
+- **app-wont-open**: Fix an app that will not start.
+- **application-letter**: Write applications and requests.
+- **archive-year**: Archive last year's files.
+- **arduino-start**: Build with Arduino.
+- **argue-both**: See both sides of an issue.
+- **astronomy-start**: Start watching the sky.
+- **attendance-sheet**: Track attendance for a class or club.
+- **audio-clean-voice**: Clean a voice recording.
+- **audiobook-from-text**: Turn text into an audio file to listen to.
+- **auth-choose**: Add login safely.
+- **automation-browser**: Automate a site you own or may use.
+- **award-application**: Write an award or fellowship application.
+- **b2b-pilot**: Run a paid pilot with a company.
+- **back-neck-pain**: Fix sitting pain.
+- **background-jobs**: Run work in the background.
+- **background-remove**: Remove or change a picture's background.
+- **backlog-clear**: Clear a pile of unfinished chapters.
+- **backup-code**: Back up code and settings.
+- **backup-three-copies**: Set up backup that survives anything.
+- **baking-fix**: Find why a bake failed.
+- **bank-account-minor**: Open and use a bank account under 18.
+- **bargain-buying**: Buy at a good price.
+- **bash-script**: Write a shell script.
+- **batch-rename-plan**: Rename many files at once.
+- **battery-life**: Make the battery last longer.
+- **battery-pack-safe**: Choose batteries for a project.
+- **bias-check**: Check thinking for common traps.
+- **big-file-hunt**: Find what fills the drive.
+- **bill-dispute**: Question a wrong bill.
+- **binary-number-systems**: Number system conversions and logic gates.
+- **biology-diagrams**: Draw biology diagrams that earn full marks.
+- **biology-difference-tables**: Write difference-between answers in proper points.
+- **biology-terms**: Learn biology vocabulary by word roots.
+- **birthday-wish**: Write a wish that is not generic.
+- **blog-article-outline**: Outline a blog article that answers the search.
+- **blog-build**: Build a blog that is simple to keep.
+- **blog-tech**: Write a technical blog post.
+- **bluetooth-fix**: Repair Bluetooth connections.
+- **board-game-night**: Run a game night.
+- **board-week-plan**: Plan the gaps between board papers.
+- **book-suggest**: Suggest a book.
+- **booking-site**: Add booking to a site.
+- **brain-learning-science**: Explain how memory and learning work.
+- **brainstorm-wide**: Produce many ideas before judging.
+- **brand-colours-type**: Choose colours and fonts for a brand.
+- **brand-search-own**: Own the search results for a brand.
+- **brand-voice**: Define how a brand sounds.
+- **break-even-plan**: Find how much must be sold to stop losing money.
+- **browser-extension-build**: Build a browser extension.
+- **browser-hardening**: Make the browser safer and cleaner.
+- **browser-slow**: Speed up a slow browser.
+- **budget-start**: Make a first monthly budget.
+- **bug-bisect**: Find which change broke something.
+- **bug-reproduce**: Make a bug happen on demand.
+- **build-failed**: Fix a failing build or CI run.
+- **business-model-pick**: Compare ways a product can earn.
+- **business-studies-answer**: Write commerce theory answers.
+- **buying-shoes-clothes**: Choose size and clothes.
+- **c-programming**: Learn and fix C programs.
+- **caching-plan**: Add caching where it helps.
+- **cad-start**: Start 3D design.
+- **cafe-menu-price**: Price a menu.
+- **calendar-from-table**: Turn a timetable into a calendar.
+- **camera-fix**: Fix a webcam.
+- **cap-table-basics**: Model founder shares, investors and an option pool.
+- **caption-alt**: Write captions and alt text.
+- **career-explore**: Explore careers without choosing yet.
+- **case-study-write**: Turn a customer result into a case study.
+- **certificate-worth**: Judge if a certificate is worth it.
+- **chapter-first-read**: Read a new chapter the first time.
+- **chart-on-web**: Show a chart on a web page.
+- **chat-export-analyse**: Look at a chat export.
+- **chemistry-distinguish**: Give a test that tells two chemicals apart.
+- **chemistry-equation-writing**: Write and balance chemical equations from words.
+- **chemistry-lab-safety**: Check a home or school chemistry experiment for danger before it is tried.
+- **chemistry-memory**: Memorise formulae, colours and valencies by active recall.
+- **chemistry-observations**: Write observations, not conclusions, for chemistry experiments.
+- **chess-improve**: Get better at chess.
+- **chores-share**: Share house chores fairly.
+- **chrome-devtools-use**: Use browser developer tools.
+- **churn-email**: Ask people why they left.
+- **ci-setup**: Set up automatic checks.
+- **class-11-bridge**: Prepare for Class 11 in the gap after boards.
+- **clean-room-fast**: Clean a room without drama.
+- **cli-tool-build**: Build a command line tool.
+- **client-scope**: Agree on work before starting for a client.
+- **climate-understand**: Explain climate change with evidence.
+- **clipboard-power**: Work with many copied items.
+- **cloudflare-tunnel**: Show a home server to the internet safely.
+- **club-start**: Start a school club.
+- **code-comment-good**: Write useful comments.
+- **code-explain-file**: Explain a code file to someone new.
+- **code-review-give**: Review someone's code.
+- **code-science-sim**: Simulate something with a little code.
+- **coding-interview**: Practise coding interviews.
+- **cofounder-fit**: Decide on and set up a co-founder relationship.
+- **collect-hobby**: Start or organise a collection.
+- **college-essay**: Write a personal essay for college.
+- **colour-pick-help**: Choose colours that work together.
+- **command-line-basics**: Learn the terminal calmly.
+- **community-build**: Start a community around a product.
+- **company-registration-india**: Understand company forms and registration in India.
+- **compare-options-table**: Compare options side by side.
+- **competition-find**: Find competitions worth entering.
+- **competitive-exam-plan**: Plan for JEE, NEET, SAT or similar tests.
+- **competitor-ads**: Study competitors' ads.
+- **competitor-teardown-quick**: Take apart one competitor's product.
+- **complaint-letter**: Write a firm complaint.
+- **computer-network-learn**: Learn networking.
+- **concept-map-make**: Draw a concept map.
+- **condolence**: Write a condolence message.
+- **constraint-find**: Find what is really holding things up.
+- **consumer-rights**: Know rights as a buyer.
+- **contacts-clean**: Clean a contact list.
+- **content-calendar**: Plan a month of posts that can be kept up.
+- **content-from-experience**: Turn daily work into posts.
+- **content-refresh**: Update old posts that lost traffic.
+- **context-switch**: Return to work after a break.
+- **contract-read**: Read a contract in plain words.
+- **convince-parents**: Make a fair case to parents.
+- **cook-first-meals**: Learn first simple meals.
+- **cookies-consent**: Decide if cookie notice is needed.
+- **copy-before-after**: Rewrite weak website copy.
+- **cors-fix**: Solve CORS errors.
+- **costume-prop**: Make a costume or prop.
+- **countdown-event**: Count down and prepare for a day.
+- **cover-letter-write**: Write a cover letter.
+- **cpp-learn**: Learn modern C++.
+- **creative-prompt**: Get past a blank page.
+- **credit-card-basics**: Explain credit cards without the marketing.
+- **cricket-explain**: Explain cricket rules, stats and tactics.
+- **crisis-public**: Respond when something goes wrong in public.
+- **crush-talk**: Give kind, sensible advice about a crush.
+- **crypto-learn**: Learn encryption ideas.
+- **crypto-understand**: Explain crypto and its risks.
+- **css-animation-smooth**: Animate without stutter.
+- **css-centre-anything**: Centre or align things in CSS.
+- **css-dark-theme**: Add a dark theme properly.
+- **css-grid-layout**: Lay out cards and dashboards with grid.
+- **css-overflow-hunt**: Find what causes sideways scrolling.
+- **css-responsive**: Make a page work from phone to desktop.
+- **css-specificity**: Work out why a CSS rule does not apply.
+- **csv-script**: Write a script to process CSV files.
+- **ctf-start**: Start with security puzzles legally.
+- **custom-domain**: Connect a domain to a site.
+- **customer-list**: Keep a simple customer record.
+- **customer-support-replies**: Answer customer complaints.
+- **cycling-commute**: Ride a cycle safely.
+- **data-analysis-school**: Analyse data from an experiment.
+- **data-breach-response**: Respond when a site leaks data.
+- **data-delete-request**: Ask a company to delete your data.
+- **data-from-photo**: Turn a photographed table into a sheet.
+- **data-privacy-share**: Share data without exposing people.
+- **data-structures-learn**: Learn data structures.
+- **data-to-chart**: Choose and make the right chart.
+- **data-viz-honest**: Make honest charts.
+- **database-slow**: Speed up a slow query.
+- **dataset-clean**: Prepare data for training or analysis.
+- **day-plan-real**: Plan a day that can really be done.
+- **day-trip**: Plan a day out.
+- **db-migration-safe**: Change a live database safely.
+- **debate-prep**: Prepare for a debate or extempore.
+- **debate-rebuttal**: Prepare quick answers in a debate.
+- **debt-out**: Get out of debt in order.
+- **decide-eat-out**: Pick a place to eat.
+- **decision-big**: Think through a big decision.
+- **decision-small-fast**: Stop dithering over small choices.
+- **deep-clean-digital**: Tidy the digital life once.
+- **default-app-change**: Set which app opens a file type.
+- **delegate-ai-agent**: Hand a coding job to an agent well.
+- **delivery-local**: Plan local delivery.
+- **demo-day-prep**: Prepare a live demo that does not fail.
+- **dependency-update**: Update dependencies without breaking things.
+- **design-from-reference**: Learn from a design you like.
+- **desktop-app-python**: Make a desktop app from Python.
+- **difficult-talk**: Prepare for a hard conversation.
+- **digital-arrest-scam**: Recognise the fake police or courier call.
+- **digital-goodbye**: Leave a group or job on good terms.
+- **dns-change**: Change DNS servers for speed or filtering.
+- **docker-first**: Put an app into Docker.
+- **docs-site**: Make a documentation site.
+- **docs-write**: Write documentation people use.
+- **doctor-visit-prepare**: Get more from a doctor's visit.
+- **document-translate**: Translate a document and keep its layout.
+- **donate-wisely**: Give money or time well.
+- **download-safe**: Download software without getting junk.
+- **downloads-clean**: Empty the Downloads folder sensibly.
+- **drawing-learn**: Learn to draw.
+- **driver-update-safe**: Update or roll back a driver.
+- **drone-basics**: Work out drone parts and first flights.
+- **duplicate-clean**: Remove duplicate files safely.
+- **earn-as-teen**: Find honest ways to earn as a teenager.
+- **earthquake-weather-explain**: Explain natural events.
+- **eat-better**: Eat better without a diet.
+- **ebook-notes**: Read an ebook and keep notes.
+- **ecommerce-start**: Start a small online shop.
+- **economics-plain**: Explain economic news simply.
+- **economics-school**: Answer school economics with diagrams.
+- **edit-proofread**: Proofread carefully.
+- **edit-tighten**: Cut a text by a third.
+- **elder-help**: Help an older person with daily tech and papers.
+- **elections-understand**: Explain elections and government.
+- **electricity-save**: Lower the electricity bill.
+- **electronics-basics**: Work out simple electronic circuits for a hobby build.
+- **electronics-debug**: Find a fault in a circuit.
+- **email-clear**: Write an email that gets an answer.
+- **email-deliverability**: Stop mail from landing in spam.
+- **email-follow-up**: Follow up without annoying.
+- **email-html-build**: Make an HTML email that survives Outlook.
+- **email-newsletter**: Write a newsletter people open.
+- **empty-error-states**: Write good empty and error screens.
+- **encrypt-files**: Protect private files.
+- **end-procrastination**: Find out why something is being avoided.
+- **energy-manage**: Plan by energy, not only time.
+- **engineering-estimate**: Size a part or build roughly.
+- **english-composition**: Plan and write the ICSE composition.
+- **english-comprehension**: Answer comprehension and summary questions.
+- **english-grammar-transform**: Sentence transformation questions, ICSE English Paper 1.
+- **english-letter**: Formal and informal letters in ICSE format.
+- **english-notice-email**: Notice and email writing for Paper 1.
+- **english-prepositions**: Fill in prepositions and phrasal verbs.
+- **english-verb-passage**: Fill verbs correctly in a passage.
+- **env-config**: Manage settings and secrets of a project.
+- **env-path-fix**: Fix "command not recognised".
+- **error-first-read**: Read any error message properly.
+- **esp32-iot**: Make an ESP32 or ESP8266 connected device.
+- **essay-argument**: Write a persuasive essay.
+- **essay-structure**: Build an essay from a question.
+- **estimate-anything**: Make a sensible estimate.
+- **estimate-software**: Estimate programming work.
+- **event-birthday**: Plan a birthday or small party.
+- **event-list-manage**: Manage a guest or participant list.
+- **event-promo**: Fill seats for an event.
+- **event-school**: Run a school event.
+- **event-stall**: Run a stall at a fair.
+- **exam-anxiety**: Calm nerves and get working before or during a test.
+- **exam-choice-questions**: Pick which optional questions to do.
+- **exam-food**: Eat well in exam time.
+- **exam-hall-tactics**: How to work through a paper in the hall.
+- **excel-automation-python**: Automate Excel with Python.
+- **excel-clean-data**: Clean a messy sheet.
+- **excel-compare-sheets**: Find differences between two sheets.
+- **excel-dashboard**: Build a one-page dashboard in Excel.
+- **excel-formula-help**: Write or repair an Excel formula.
+- **excel-slow-file**: Speed up a slow workbook.
+- **expense-review**: Look through spending and find leaks.
+- **explain-any**: Explain any topic at the right level.
+- **export-small**: Sell small goods abroad.
+- **express-api**: Build an Express API.
+- **eye-strain**: Rest tired eyes.
+- **family-calendar**: Keep a family calendar.
+- **family-history**: Record a family's stories.
+- **faq-build**: Write a FAQ from real questions.
+- **fastapi-service**: Build a small FastAPI service.
+- **feature-request-handling**: Handle feature requests without building all of them.
+- **feedback-give**: Give useful feedback.
+- **feedback-take**: Take criticism well.
+- **festival-prepare**: Prepare for a festival at home.
+- **fever-cold-care**: Look after a cold or fever.
+- **feynman-check**: Explain a topic simply to find what is not understood.
+- **file-convert**: Convert a file to another format.
+- **file-recover**: Get back a deleted or overwritten file.
+- **file-share-home**: Share files between devices at home.
+- **file-upload-feature**: Add file uploads to an app.
+- **file-wont-delete**: Delete a file that is in use or refused.
+- **file-wont-open**: Open an unknown or broken file.
+- **finetune-decide**: Decide if fine-tuning is worth it.
+- **first-aid-steps**: Give first aid steps clearly.
+- **first-principles**: Rebuild a problem from basics.
+- **first-ten-users**: Get the first ten users by hand.
+- **fitness-sport-skill**: Practise a sport skill.
+- **fitness-start**: Start exercising at home.
+- **flaky-tests**: Fix tests that pass and fail at random.
+- **flask-small-app**: Build a small Flask app.
+- **flight-journey**: Prepare for a flight.
+- **focus-measure**: Find when and where study goes best.
+- **folder-automation**: Do something to each new file in a folder.
+- **folder-structure**: Design folders that stay tidy.
+- **fonts-manage**: Install and tidy fonts.
+- **fonts-web**: Use web fonts well.
+- **food-safety-home**: Know if food is still safe.
+- **form-pdf-fill**: Fill a PDF form.
+- **form-spam-stop**: Stop spam from a form.
+- **form-ux**: Build forms people finish.
+- **formula-sheet-make**: Build a formula sheet that helps.
+- **founder-decision-log**: Keep a record of big decisions.
+- **founder-energy**: Notice and prevent founder burnout.
+- **founder-story-honest**: Tell a founder story without puffing.
+- **founder-weekly-metrics**: Pick and review the few numbers that matter each week.
+- **franchise-check**: Judge a franchise or business offer.
+- **freelance-earnings**: Track freelance income and what to keep aside.
+- **friend-fight**: Repair a quarrel with a friend.
+- **fundraise-decide**: Decide whether to raise money at all.
+- **gadget-compare**: Compare gadgets.
+- **game-design-idea**: Design a small game.
+- **game-fps**: Make games run smoother.
+- **game-loop-python**: Build a small game with pygame.
+- **gardening-start**: Grow something at home.
+- **geography-diagram-answers**: Use sketches to earn geography marks.
+- **gift-choose**: Choose a thoughtful gift.
+- **git-conflict-solve**: Resolve merge conflicts.
+- **git-secret-leaked**: Handle a key pushed to GitHub.
+- **git-undo**: Undo the right thing in git.
+- **github-profile-good**: Make a GitHub profile that shows skill.
+- **go-start**: Write Go services.
+- **goals-year**: Set yearly goals.
+- **gold-buying**: Buy gold without surprises.
+- **government-service**: Use a government service online.
+- **graphql-use**: Use a GraphQL API.
+- **grocery-save**: Spend less on groceries.
+- **group-lead**: Lead a group project.
+- **growth-experiments**: Run small growth tests one at a time.
+- **gst-basics-business**: Know when GST matters for small work.
+- **guitar-keyboard**: Practise an instrument.
+- **habit-break**: Break a bad habit.
+- **habit-build**: Build a habit that lasts.
+- **hackathon-win**: Do well at a hackathon.
+- **haiku-short-form**: Write haiku and short forms.
+- **handwriting-speed**: Write faster and clearer in exams.
+- **hashtag-sense**: Choose hashtags sensibly.
+- **heartbreak**: Help someone after a rejection or break-up.
+- **heat-cold-safety**: Stay safe in extreme weather.
+- **hindi-help**: Hindi essays, letters and grammar for ICSE.
+- **hindi-literature**: Hindi stories and poems with reference to context.
+- **hinglish-write**: Write in natural Hinglish.
+- **hire-first-person**: Hire a first helper or intern.
+- **history-source-reading**: Read a historical source or picture carefully.
+- **history-story**: Tell history as a true story.
+- **history-timeline**: Build a timeline from a chapter and learn it.
+- **home-automation**: Automate things at home.
+- **home-emergency-kit**: Prepare for home emergencies.
+- **home-experiment**: Do a safe experiment at home.
+- **home-network-map**: See what is connected at home.
+- **homework-tonight**: Get tonight's homework done in order.
+- **hook-writing**: Write opening lines that hold attention.
+- **how-made**: Explain how something is made.
+- **howto-guide-shots**: Make a step-by-step guide with pictures.
+- **html-semantic-page**: Build a page skeleton with proper HTML.
+- **humour-write**: Make writing funny.
+- **hypothesis-test-pick**: Choose the right statistical test.
+- **i18n-hindi**: Offer a site in Hindi and English.
+- **icon-pick**: Choose and use icons.
+- **icon-set**: Make app icons and favicons.
+- **icse-acids-bases-salts**: Preparation of salts, tests and definitions for acids and bases.
+- **icse-agriculture**: Crop conditions and farming types.
+- **icse-ammonia**: Ammonia preparation, Haber process and reactions.
+- **icse-analytical-chemistry**: Identify cations using sodium hydroxide and ammonium hydroxide.
+- **icse-ap-gp**: Arithmetic and geometric progression.
+- **icse-banking**: Recurring deposit problems in either direction.
+- **icse-bonding**: Electron dot structures and properties of ionic and covalent compounds.
+- **icse-calorimetry**: Heat numericals with mixtures and change of state.
+- **icse-cell-division**: Mitosis, meiosis and cell cycle questions with diagrams.
+- **icse-circles**: Circle theorems, tangents and cyclic quadrilaterals.
+- **icse-circuits**: Find current, resistance and terminal voltage in circuits.
+- **icse-circular-motion**: Explain uniform circular motion and centripetal against centrifugal force the way ICSE marks it.
+- **icse-circulation**: Heart, blood vessels, cardiac cycle and blood.
+- **icse-civics**: Civics answers on Parliament, President, Cabinet and courts.
+- **icse-climate-india**: Monsoon, seasons and climate reasoning for India.
+- **icse-constructions**: Ruler and compass constructions.
+- **icse-coordinate**: Reflection, section formula and straight line equations.
+- **icse-electric-power**: Household electricity, power rating and energy bills.
+- **icse-electrolysis**: Electrolysis products, electrode reactions and uses.
+- **icse-electromagnetism**: Magnetic effect, motors, generators and transformers.
+- **icse-endocrine**: Hormones, glands and disorders.
+- **icse-excretion**: Kidney structure and urine formation.
+- **icse-eye-ear**: Sense organ structure, defects and function.
+- **icse-force-moments**: Solve ICSE questions on moment of force, couples and equilibrium.
+- **icse-genetics**: Monohybrid, dihybrid and sex-linked crosses.
+- **icse-gst**: GST questions through a chain of sellers.
+- **icse-history-answers**: Write ICSE history answers in marked points.
+- **icse-hydrogen-chloride**: Laboratory preparation and properties of HCl.
+- **icse-industry-resources**: Minerals, power, industry and transport answers.
+- **icse-inequations**: Solve linear inequations and show them on a number line.
+- **icse-lens-numericals**: Lens formula questions with the ICSE sign convention.
+- **icse-machines**: Pulleys, levers and machine efficiency questions.
+- **icse-map-work**: Practise India map marking for geography.
+- **icse-matrices**: Matrix order, products and equations.
+- **icse-mensuration**: Cylinders, cones, spheres and melted or combined solids.
+- **icse-metallurgy**: Extraction of metals, aluminium in detail, and alloys.
+- **icse-mole-concept**: Mole, gas volume and stoichiometry numericals.
+- **icse-national-movement**: Revise the Indian national movement as a chain of events.
+- **icse-nervous-system**: Brain, reflex arc and nerve impulse.
+- **icse-nitric-sulphuric**: Nitric and sulphuric acid manufacture and properties.
+- **icse-organic**: Name, draw and convert organic compounds.
+- **icse-periodic-trends**: Explain periodic trends and pick the right element in comparison questions.
+- **icse-photosynthesis**: Photosynthesis phases and starch test experiments.
+- **icse-plant-water**: Osmosis, root pressure, transpiration and their experiments.
+- **icse-pollution-evolution**: Human evolution and pollution answers.
+- **icse-probability**: Probability with cards, dice and coins.
+- **icse-quadratics**: Quadratic equations and their word problems.
+- **icse-radioactivity**: Alpha, beta, gamma and nuclear equations.
+- **icse-ratio-proportion**: Ratio, continued proportion, componendo and dividendo.
+- **icse-ray-diagrams**: Draw and check ray diagrams for lenses, prisms and slabs.
+- **icse-refraction-glass**: Refraction through slabs, prisms and water.
+- **icse-remainder-theorem**: Remainder and factor theorem, full factorisation.
+- **icse-reproduction**: Human reproduction and population topics at school level.
+- **icse-shares**: Shares and dividends without mixing face and market value.
+- **icse-similarity**: Similar triangles, area ratios and scale models.
+- **icse-sound-echo**: Echoes, resonance, forced and damped vibration.
+- **icse-spectrum**: Dispersion, electromagnetic spectrum and scattering.
+- **icse-statistics**: Mean, median, mode, ogives and histograms.
+- **icse-total-internal-reflection**: Critical angle and total internal reflection reasoning.
+- **icse-trigonometry**: Trig identities and heights and distances.
+- **icse-work-energy**: Numericals and reasons on work, energy and power.
+- **icse-world-wars**: Causes and results of the world wars, and the UN.
+- **idea-combine**: Create by joining two fields.
+- **idea-kill-test**: Try to kill a startup idea in one day.
+- **identity-documents**: Handle Aadhaar, PAN and IDs safely.
+- **image-model-prompt**: Write prompts for image generators.
+- **images-web**: Prepare images for the web.
+- **important-papers**: Organise important family documents.
+- **inbox-zero-calm**: Clear the email inbox.
+- **incident-handle**: Handle a live outage.
+- **indian-law-basics**: Explain a law in simple words.
+- **infinite-loop**: Diagnose a program that hangs.
+- **inflation-effect**: Show what rising prices do to money.
+- **influencer-outreach**: Work with small creators.
+- **infographic-plan**: Plan a one-page infographic.
+- **instagram-reel-plan**: Script a short reel.
+- **instructions-clear**: Write instructions anyone can follow.
+- **insurance-basics**: Understand insurance choices.
+- **internal-assessment**: Handle ICSE internal assessment work.
+- **internet-down**: Find where the connection breaks.
+- **internship-find**: Find a first internship.
+- **interruptions-handle**: Deal with interruptions.
+- **interview-notes-synthesis**: Turn user interviews into decisions.
+- **interview-someone**: Interview a person for a project or article.
+- **inventory-sheet**: Keep stock of things.
+- **investor-email**: Write a short email to an investor or mentor.
+- **investor-questions**: Practise hard investor questions.
+- **invoice-chase**: Get an unpaid invoice paid.
+- **invoice-correct**: Make a proper invoice.
+- **jan-compare-prices**: Compare prices for one item.
+- **jan-control-app**: Work an app on the owner's behalf.
+- **jan-explain-screen**: Explain what is on the screen.
+- **jan-faster**: Make Jan answer faster.
+- **jan-file-find**: Find a file from a vague memory.
+- **jan-fix-itself**: Find out why Jan did something wrong.
+- **jan-handoff-human**: Know when a person is needed.
+- **jan-learn-me**: Let Jan learn preferences.
+- **jan-multi-step**: Run a long job safely.
+- **jan-news-brief**: Give a short news brief.
+- **jan-privacy**: Explain what Jan sends out.
+- **jan-project-status**: Report where a code project stands.
+- **jan-remind-smart**: Set reminders that work.
+- **jan-research-deep**: Research a question with sources.
+- **jan-routine-make**: Turn a repeated request into one Jan runs itself.
+- **jan-skill-write**: Write a new skill for Jan from an example.
+- **jan-voice-setup**: Improve voice listening.
+- **jan-watch-something**: Have Jan watch for a change.
+- **jan-weather-decide**: Turn weather into a decision.
+- **jan-web-errand**: Do an errand on a website.
+- **java-arrays**: Array programs: search, sort, matrix.
+- **java-icse-programs**: Write ICSE Java programs with the required layout.
+- **java-loops-patterns**: Series, patterns and nested loops.
+- **java-oop-theory**: Theory of objects, constructors and overloading.
+- **java-output-questions**: Predict the output of Java snippets.
+- **java-spring**: Start with Spring Boot.
+- **java-strings**: String handling programs.
+- **jee-complex-numbers**: Complex numbers with pictures.
+- **jee-conics**: Circles, parabola, ellipse, hyperbola.
+- **jee-current-magnetism**: Circuits, magnetic force and induction.
+- **jee-electrostatics**: Charge, field, potential and capacitors.
+- **jee-gravitation**: Orbits, escape speed and field.
+- **jee-inorganic**: Remember inorganic chemistry with reasons.
+- **jee-integration**: Integrate by choosing the method.
+- **jee-kinematics**: Class 11 motion with calculus and graphs.
+- **jee-laws-of-motion**: Free body diagrams, friction and connected bodies.
+- **jee-limits-derivatives**: Limits, continuity and derivatives.
+- **jee-matrices-determinants**: Matrices and linear systems.
+- **jee-modern-physics**: Photoelectric effect, atoms and nuclei.
+- **jee-organic-mechanism**: Organic reactions by mechanism.
+- **jee-permutation-probability**: Counting and probability.
+- **jee-physical-chem**: Equilibrium, kinetics and electrochemistry.
+- **jee-rotation**: Torque, moment of inertia and rolling.
+- **jee-shm-waves**: Oscillations and waves.
+- **jee-thermodynamics**: Gas laws, processes and engines.
+- **jee-vectors-3d**: Vectors and 3D geometry.
+- **job-scam-check**: Check a job or task offer.
+- **journal-write**: Keep a journal that helps.
+- **js-async-bugs**: Fix promises and ordering bugs.
+- **js-events-debug**: Fix clicks and events that do nothing.
+- **js-fetch-data**: Load data from an API in the browser.
+- **json-work**: Read and change JSON.
+- **kaggle-workflow**: Work through a Kaggle task.
+- **keyboard-mouse-fix**: Fix keys, touchpad or mouse faults.
+- **keyboard-shortcuts-learn**: Learn the shortcuts that save most time.
+- **kid-safe-setup**: Set up a device for a younger child.
+- **kitchen-stock**: Keep track of the kitchen.
+- **kotlin-swift**: Mobile language basics.
+- **kpi-from-goal**: Turn a vague goal into numbers.
+- **label-print**: Print labels, badges or cards.
+- **landing-smoke-test**: Test demand with a landing page before building.
+- **language-game**: Play word games.
+- **large-data**: Handle data too big for memory.
+- **last-night-exam**: Plan the night before an exam.
+- **launch-soft**: Do a quiet first release.
+- **laundry-first**: Do laundry without ruining clothes.
+- **learn-from-failure**: Learn from something that went wrong.
+- **learn-in-public**: Share what you learn.
+- **learn-typing**: Type faster.
+- **lending-friends**: Lend money to friends without losing them.
+- **lesson-plan-make**: Plan a lesson.
+- **letter-business**: Write a business letter.
+- **letter-future**: Write to your future self.
+- **library-research**: Use a library or papers for a project.
+- **licence-choose**: Choose a licence for code.
+- **linkedin-founder-post**: Write a LinkedIn post worth reading.
+- **linkedin-start**: Set up LinkedIn as a student.
+- **linux-commands**: Do a task in the Linux shell.
+- **linux-learn**: Learn Linux basics.
+- **listen-support**: Be a good listener to someone in trouble.
+- **llm-app-start**: Build an app on a language model.
+- **llm-cost-cut**: Lower AI API costs.
+- **llm-eval**: Test whether an AI feature works.
+- **loan-app-danger**: Deal with illegal loan apps.
+- **loan-compare**: Compare loans by total cost.
+- **local-language-help**: Get by in another language.
+- **local-model-run**: Run a model on this PC.
+- **local-seo-shop**: Get a local business into Google Maps results.
+- **log-metric-any**: Track any number over time.
+- **log-reading**: Find the cause in a long log.
+- **logo-brief**: Brief a simple logo and make a first draft.
+- **lost-item**: Find a lost thing.
+- **low-mood-support**: Support someone feeling low.
+- **magic-tricks**: Learn a simple magic trick.
+- **make-friends**: Make friends in a new place.
+- **malware-suspect**: Check a PC that may be infected.
+- **map-data**: Work with places and coordinates.
+- **map-in-site**: Put a map on a website.
+- **map-route**: Plan a route or errands.
+- **market-size-bottom-up**: Size a market from the bottom.
+- **marks-analysis**: Analyse a class's marks.
+- **marks-target**: Work out what is needed to reach a target percentage.
+- **maths-paper-timing**: Plan the 2.5 hour maths paper.
+- **maths-proof-writing**: Set out a proof with given, to prove and reasons.
+- **maths-silly-mistakes**: Find the pattern in careless maths mistakes and fix it.
+- **maths-word-to-equation**: Turn a word problem into equations.
+- **mcp-connect**: Connect a tool server to an AI client.
+- **meal-plan-week**: Plan a week's meals.
+- **measurement-help**: Measure and convert in daily life.
+- **medicine-track**: Keep medicines on time.
+- **meeting-record**: Record and write up a meeting.
+- **meeting-run**: Run a short useful meeting.
+- **meeting-to-calendar**: Get dates from text into the calendar.
+- **meme-make**: Make a meme that lands.
+- **memory-leak**: Find why a program keeps using more memory.
+- **memory-train**: Remember names, lists and numbers.
+- **mental-maths**: Build fast arithmetic without a calculator.
+- **mentor-use**: Get value from a mentor.
+- **microcopy**: Improve buttons and labels.
+- **microphone-fix**: Fix a microphone that is not heard.
+- **minecraft-build**: Plan a Minecraft build or server.
+- **minutes-to-memo**: Write a short memo for a decision.
+- **mistake-notebook**: Learn from every lost mark.
+- **ml-first-model**: Train a first machine learning model.
+- **moat-think**: Think about what stops copying.
+- **mobile-design**: Design for phones.
+- **money-in-code**: Handle money in code.
+- **monitoring-small**: Know when your app breaks.
+- **move-house**: Plan a move.
+- **muscle-safe-teen**: Train strength safely as a teen.
+- **music-make-basic**: Learn simple music making.
+- **music-mood**: Find music for a mood or task.
+- **mvp-scope-cut**: Cut a feature list to what the first version needs.
+- **myth-check**: Check a common belief.
+- **name-things-code**: Name variables and functions well.
+- **nda-basic**: Understand an NDA.
+- **neet-cell-biochem**: Cells and biomolecules at Class 11-12 level.
+- **neet-ecology**: Ecology and evolution.
+- **neet-genetics-advanced**: Linkage, pedigrees and molecular genetics.
+- **neet-human-physiology**: Body systems at Class 11 level.
+- **negotiate**: Prepare to negotiate.
+- **new-city-friends**: Settle in a hostel or new city.
+- **new-pc-setup**: Set up a new or reset PC.
+- **new-student-help**: Help someone join a school.
+- **news-article-school**: Write a school news report.
+- **nextjs-errors**: Solve common Next.js problems.
+- **niche-choose**: Narrow the market.
+- **no-code-build**: Build without much code.
+- **no-cost-emi-truth**: Check a "no cost" EMI offer.
+- **no-gas-cooking**: Cook without a stove.
+- **no-sound-fix**: Get sound back.
+- **nonprofit-start**: Start a social project.
+- **note-atomic**: Turn reading into linked notes.
+- **note-taking-class**: Take notes that are useful later.
+- **notebook-tidy**: Turn a notebook into proper code.
+- **notes-system**: Set up a notes system.
+- **notifications-tame**: Reduce interruptions.
+- **npm-problems**: Fix npm install and dependency errors.
+- **null-undefined**: Fix undefined and null errors.
+- **numerical-practice-set**: Practise numericals in rising order.
+- **objection-handle**: Answer buyer doubts.
+- **olympiad-maths**: Approach olympiad and contest problems.
+- **onboarding-first-win**: Shorten the time to a new user's first success.
+- **one-page-summary**: Shrink a chapter to one page.
+- **online-course-finish**: Actually finish an online course.
+- **online-harassment**: Deal with bullying or threats online.
+- **online-manners**: Behave well in online groups.
+- **online-order-problem**: Fix an order gone wrong.
+- **online-presence-clean**: Clean up what the web says about you.
+- **open-source-business**: Turn an open source project into something sustainable.
+- **open-source-contribute**: Make a first open source contribution.
+- **origami-crafts**: Do paper crafts.
+- **os-concepts-learn**: Learn operating system ideas.
+- **package-publish**: Publish a package to PyPI or npm.
+- **packing-smart**: Pack light and forget nothing.
+- **paper-circuit-gift**: Make a light-up card or paper circuit.
+- **paper-read**: Read a research paper.
+- **paraphrase-honest**: Say something in your own words honestly.
+- **parent-teacher-meet**: Prepare for a parent-teacher meeting.
+- **parking-car-care**: Look after a car or scooter.
+- **partnership-proposal**: Propose a partnership to a bigger organisation.
+- **passport-visa**: Handle passport and visa work.
+- **password-overhaul**: Move to strong unique passwords.
+- **payments-india**: Take payments in India.
+- **pc-blue-screen**: Work out a blue screen.
+- **pc-buying**: Choose a laptop or PC.
+- **pc-disk-100**: Fix a disk stuck at 100 percent.
+- **pc-fan-hot**: Find why the laptop is hot or loud.
+- **pc-handover**: Prepare a PC to sell or give away.
+- **pc-memory-full**: Free memory when the PC is choking.
+- **pc-old-revive**: Give an old PC new life.
+- **pc-sound-routing**: Send sound where you want it.
+- **pc-startup-slow**: Cut the time Windows takes to start.
+- **pc-upgrade-advice**: Decide what to upgrade.
+- **pdf-compare**: Find what changed between two PDFs.
+- **pdf-merge-submit**: Prepare documents for an upload.
+- **pdf-scan-clean**: Make a phone scan clean and searchable.
+- **pdf-to-notes**: Turn a PDF into study notes.
+- **peer-pressure**: Handle pressure from others.
+- **person-seo**: Help a person's name show up on Google.
+- **pet-care-basics**: Look after a pet.
+- **petrol-or-ev**: Compare running costs of vehicles.
+- **philosophy-discuss**: Discuss a deep question.
+- **phishing-check**: Check a suspicious message or link.
+- **phone-battery**: Improve phone battery life.
+- **phone-buying**: Choose a phone.
+- **phone-lost**: Act when a phone is lost or stolen.
+- **phone-slow**: Speed up an old Android phone.
+- **phone-storage**: Free space on an Android phone.
+- **phone-to-pc-photos**: Copy phone photos to the PC.
+- **photo-fix-quick**: Improve a photo in a few steps.
+- **photo-passport**: Make a passport size photo sheet.
+- **photo-restore**: Improve scans of old photos.
+- **photo-share-safe**: Share photos without leaking location.
+- **photo-story-order**: Choose and order photos for an album.
+- **photography-learn**: Learn photography on a phone or camera.
+- **php-wordpress**: Fix PHP or WordPress sites.
+- **physics-derivations**: Learn a physics derivation so it can be rebuilt, not recited.
+- **physics-numerical-coach**: Coach a stuck student through a numerical without giving it away.
+- **physics-practical-graph**: Turn physics readings into a table, graph and result.
+- **physics-reasons**: Answer "give reason" questions in physics with the exact cause.
+- **physics-units-check**: Catch wrong units and dimensions before an answer is written.
+- **pitch-60-seconds**: Prepare a one minute pitch.
+- **pitch-deck-outline**: Build a ten-slide deck.
+- **plan-from-message**: Turn a messy message into a plan.
+- **plant-care-home**: Keep plants alive.
+- **podcast-start**: Start a small podcast.
+- **podcast-suggest**: Find podcasts.
+- **poem-analysis**: Understand and write about a poem.
+- **poem-write**: Write a poem.
+- **pomodoro-use**: Work in short sprints.
+- **port-in-use**: Free a busy port.
+- **portfolio-project-pick**: Choose a project that proves skill.
+- **portfolio-site**: Build a personal portfolio site.
+- **poster-design**: Design a poster people read.
+- **postgres-basics**: Set up tables and queries in Postgres.
+- **power-cut-ready**: Be ready for power cuts.
+- **powerful-search-files**: Search files like an expert.
+- **powershell-script**: Write a PowerShell script.
+- **pr-description**: Write a pull request description.
+- **practice-paper-maker**: Make a practice paper in ICSE style.
+- **prank-kind**: Plan a harmless prank.
+- **prediction-practice**: Get better at predicting.
+- **premortem**: Find how a plan could fail before starting.
+- **presentation-visual**: Give slides a consistent look.
+- **press-kit**: Put together a press kit.
+- **press-pitch**: Get a journalist to cover a story.
+- **pricing-first**: Set a first price without guessing low.
+- **pricing-page**: Improve a pricing page.
+- **print-design**: Prepare a design for print.
+- **printer-fix**: Get a printer working.
+- **priorities-now**: Choose what to do first.
+- **privacy-policy-need**: Work out what privacy text and choices an app needs.
+- **problem-define**: Define a problem before solving it.
+- **problem-hunt**: Find real problems worth building for.
+- **process-write**: Write how a job is done.
+- **product-hunt-launch**: Plan a Product Hunt or Show HN launch.
+- **product-photo**: Take and edit product photos.
+- **product-story**: Tell how a product began.
+- **project-kickoff**: Start a personal project right.
+- **project-stuck**: Revive a stalled project.
+- **project-viva**: Prepare for a viva on a project or practical.
+- **prompt-debug**: Fix a prompt that gives bad results.
+- **proposal-write**: Write a proposal.
+- **prototype-test**: Test a prototype with five people.
+- **public-speaking**: Speak in front of people.
+- **public-wifi-usb**: Stay safe on shared networks and computers.
+- **puzzle-solve**: Solve a logic puzzle.
+- **pwa-offline**: Make a website installable and work offline.
+- **pyq-analysis**: See what past papers ask most.
+- **python-env-fix**: Repair virtual environments and pip.
+- **python-import-error**: Fix module not found and import problems.
+- **python-school**: Learn Python for school projects.
+- **python-traceback**: Fix a Python exception.
+- **qr-things**: Make and use QR codes.
+- **quality-check**: Set simple quality checks.
+- **quantum-plain**: Explain quantum ideas honestly.
+- **quarter-review**: Review three months.
+- **question-better**: Ask questions that get good answers.
+- **queue-documents**: Prepare papers for an office visit.
+- **quiz-competition**: Prepare for general knowledge quizzes.
+- **quiz-host**: Host a quiz.
+- **quotation-make**: Make a quotation.
+- **quote-use**: Find and use quotes correctly.
+- **rag-build**: Let a model answer from documents.
+- **random-sample-fair**: Draw names or samples fairly.
+- **raspberry-pi**: Set up and use a Raspberry Pi.
+- **rate-limit-client**: Call an API without being blocked.
+- **rc-plane-start**: Start with RC planes.
+- **react-lists-keys**: Fix wrong rows, lost input or focus in React lists.
+- **react-native-start**: Begin a React Native app with Expo.
+- **react-perf**: Speed up a slow React screen.
+- **react-state-bugs**: Fix React state that does not update or loops.
+- **read-aloud-child**: Tell a bedtime or children's story.
+- **reading-more**: Read more books.
+- **realtime-feature**: Add live updates or chat.
+- **recommendation-ask**: Ask for a recommendation.
+- **reddit-share**: Share work on Reddit or forums.
+- **refactor-safe**: Clean messy code without changing what it does.
+- **reference-list**: Build a bibliography.
+- **referral-loop**: Design a referral offer.
+- **refund-policy**: Write fair refund terms.
+- **regex-build**: Build and test a regular expression.
+- **relativity-plain**: Explain relativity.
+- **release-process**: Release a new version.
+- **religion-culture-respect**: Explain religions and customs with respect.
+- **remote-access**: Reach the PC from elsewhere.
+- **rent-agreement-check**: Check renting terms.
+- **repair-gadget**: Try to repair a small gadget.
+- **repo-first-look**: Understand an unfamiliar repository quickly.
+- **report-weekly-auto**: Send a weekly report by itself.
+- **report-write**: Write a clear report.
+- **repurpose-content**: Turn one piece into many formats.
+- **rest-design**: Design clean API routes.
+- **result-bad-handle**: Handle a bad result.
+- **resume-student**: Write a student resume.
+- **retention-fix**: Find out why users leave and fix it.
+- **review-replies**: Reply to public reviews.
+- **review-write**: Write a fair review.
+- **road-safety**: Stay safe on roads.
+- **roadmap-quarter**: Plan a quarter for a small team or solo founder.
+- **robotics-control**: Tune motors and simple control.
+- **room-setup-study**: Arrange a room for study and work.
+- **root-cause**: Find the real cause of a repeated problem.
+- **router-setup**: Set up a home router well.
+- **routine-morning**: Build a morning routine.
+- **rti-write**: Write a Right to Information request.
+- **rubiks-cube**: Learn the Rubik's cube.
+- **running-start**: Start running without injury.
+- **runway-plan**: See how long the money lasts and what to cut.
+- **rust-start**: Learn Rust.
+- **saas-metrics-monthly**: Produce monthly SaaS numbers.
+- **salary-offer**: Compare job or stipend offers.
+- **sales-call**: Prepare a sales call.
+- **sales-follow**: Run a small sales pipeline.
+- **sample-answer-grade**: Mark a practice answer strictly.
+- **sanskrit-french-basics**: Practise a third language's forms.
+- **savings-goal-plan**: Save for one thing.
+- **say-no**: Say no kindly.
+- **scale-a-recipe**: Change a recipe for more or fewer people.
+- **scam-money-lost**: Act fast after losing money to a scam.
+- **scenario-plan**: Plan for several futures.
+- **schedule-task**: Make the PC do something at a time.
+- **schema-design**: Design database tables for an idea.
+- **school-presentation**: Prepare a class presentation.
+- **science-fair**: Plan a science fair project that stands out.
+- **scrape-politely**: Collect data from web pages within the rules.
+- **scrape-to-sheet**: Keep a sheet filled from a web page.
+- **screen-capture-ways**: Capture the screen in the right way.
+- **screen-flicker**: Fix flicker, wrong resolution or a black second screen.
+- **screen-recording-demo**: Record a clean screen demo.
+- **screenshot-annotate**: Mark up a screenshot to explain something.
+- **script-film**: Write a short film script.
+- **search-feature**: Add search to an app.
+- **seasonal-campaign**: Plan a festival or season campaign.
+- **second-hand-buying**: Buy used things safely.
+- **second-order**: See the effects after the first effect.
+- **self-host-service**: Host something at home.
+- **sell-to-local-shops**: Sell software or services to local businesses.
+- **sell-to-schools**: Sell or pilot a product in a school.
+- **sell-used-things**: Sell used items well.
+- **sensor-logger**: Log a sensor over days.
+- **seo-ai-answers**: Be quoted by AI answers.
+- **seo-for-devs**: Add search basics while building a site.
+- **seo-keyword-pick**: Choose keywords a new site can rank for.
+- **seo-technical-pass**: Find technical reasons Google cannot see a site.
+- **shadcn-ui-kit**: Use a component kit without looking generic.
+- **shakespeare-scene**: Study a scene from the Shakespeare play line by line.
+- **shop-daily-close**: Close a small shop's day.
+- **short-story-answer**: Answer extract questions from prose lessons.
+- **sibling-peace**: Settle fights at home.
+- **simplify-life**: Cut commitments.
+- **simplify-text**: Put difficult text in easy words.
+- **sip-vs-fd**: Compare simple ways to grow savings in India.
+- **site-is-down**: Find why a website is down.
+- **site-migrate**: Move a site to a new address or host.
+- **skin-hair-basics**: Simple skin and hair care for teens.
+- **sleep-better**: Sleep better.
+- **sleep-for-study**: Fix sleep during exam months.
+- **sleep-problems-pc**: Fix a PC that will not sleep or wakes alone.
+- **slides-build**: Build slides that support a talk.
+- **slides-fix**: Improve existing slides.
+- **slogan-write**: Write slogans.
+- **slow-code**: Find and fix the slow part of code.
+- **small-repairs**: Handle small home repairs.
+- **small-talk**: Hold an easy conversation.
+- **social-bio**: Write a bio for social profiles.
+- **social-carousel**: Make a swipe carousel.
+- **social-image-set**: Make images for each platform from one design.
+- **social-privacy**: Lock down social media.
+- **solar-small**: Plan a small solar setup.
+- **soldering-start**: Learn soldering.
+- **song-lyrics**: Write song lyrics.
+- **space-news-explain**: Explain space missions and news.
+- **spaced-revision**: Set a revision calendar that spaces topics.
+- **speech-to-article**: Turn talk or notes into an article.
+- **speech-translate-hindi**: Prepare a speech in Hindi.
+- **speech-write**: Write a speech.
+- **speedcubing-timer**: Track practice times in any skill.
+- **spice-indian-basics**: Cook with Indian spices.
+- **split-trip-money**: Split shared costs fairly.
+- **sql-learn**: Learn SQL step by step.
+- **sql-write-query**: Turn a question into SQL.
+- **sqlite-app-db**: Use SQLite well in an app.
+- **stain-remove**: Remove a stain.
+- **start-when-lazy**: Start studying when there is no motivation.
+- **startup-india-grants**: Find grants and programmes open to young founders.
+- **startup-name-check**: Choose a name that is free and easy.
+- **startup-shutdown**: Decide to stop or change direction.
+- **static-site-deploy**: Put a static site online free.
+- **statistics-in-news**: Read numbers in news with care.
+- **stock-market-learn**: Learn how the stock market works.
+- **stock-order**: Decide what and when to reorder.
+- **story-character**: Create a character.
+- **story-dialogue**: Write believable dialogue.
+- **story-start**: Begin a short story.
+- **strategy-one-page**: Write a one-page strategy.
+- **stream-choice**: Choose science, commerce or humanities after Class 10.
+- **stress-now**: Settle down in a stressful moment.
+- **structured-data-add**: Add schema markup.
+- **structured-output**: Get reliable JSON from a model.
+- **student-discounts**: Find student offers.
+- **student-startup-balance**: Balance a startup with school.
+- **study-abroad**: Plan study abroad.
+- **study-abroad-tests**: Prepare for language tests.
+- **study-group-run**: Run a group study session that works.
+- **subject-weak-fix**: Rescue a weak subject.
+- **subscription-box**: Judge a recurring product idea.
+- **subscriptions-audit**: Find and cancel unused subscriptions.
+- **summary-levels**: Summarise at the length needed.
+- **supplier-choose**: Pick a supplier.
+- **survey-design**: Make a short survey that gives usable answers.
+- **survey-results-report**: Turn survey answers into a report.
+- **sync-two-folders**: Keep two folders the same.
+- **system-design-basics**: Learn to design systems.
+- **tailwind-help**: Use or debug Tailwind.
+- **task-breakdown**: Break a scary task into steps.
+- **tax-basics-india**: Understand income tax basics.
+- **teach-younger**: Teach a younger child something.
+- **teacher-conflict**: Handle a problem with a teacher.
+- **teacher-doubt-message**: Ask a teacher a doubt clearly.
+- **team-chores-roles**: Give each person in a small team clear ownership.
+- **tech-explain-family**: Explain technology to parents or grandparents.
+- **tech-stack-choose**: Choose tools for a new app.
+- **telegram-bot**: Build a Telegram or Discord bot.
+- **telescope-choose**: Choose binoculars or a telescope.
+- **termux-server**: Run small servers on an old phone.
+- **test-writing**: Add useful tests to code.
+- **testimonials-get**: Collect and use honest testimonials.
+- **testing-frontend**: Test web interfaces.
+- **text-cleanup**: Clean pasted or OCR text.
+- **text-extract-many**: Pull the same fact from many files.
+- **textbook-photo-solve**: Read a photographed question and work it out.
+- **thank-you-note**: Write a thank you note.
+- **theory-long-answer**: Learn long answers without rote.
+- **three-d-print-plan**: Prepare a 3D print.
+- **three-js-start**: Add 3D to a page.
+- **three-monitor-setup**: Arrange apps over several monitors.
+- **tiffin-ideas**: Pack lunch for school.
+- **time-audit**: See where time goes.
+- **time-capsule**: Make a time capsule or yearly record.
+- **time-dates-code**: Handle dates and time zones in code.
+- **time-off-year**: Think about a gap year.
+- **time-zone-meet**: Set a time across time zones.
+- **title-find**: Find a title.
+- **titration-writeup**: Work out and write a titration practical.
+- **toast-roast**: Write a warm toast.
+- **tone-shift**: Change the tone of a text.
+- **trademark-basics**: Understand trademark, copyright and patent.
+- **train-journey**: Plan a train journey in India.
+- **translation-natural**: Translate so it sounds natural.
+- **travel-safety**: Stay safe while travelling.
+- **trek-camp**: Prepare a trek or camp.
+- **trip-budget**: Budget a trip.
+- **truth-source**: Judge if a source can be trusted.
+- **tutor-earn**: Tutor a junior well.
+- **two-factor-setup**: Turn on two-step login.
+- **typescript-errors**: Read and fix TypeScript errors.
+- **ugc-prompts**: Get users to post about a product.
+- **ui-critique**: Review a screen's design.
+- **ui-spacing-type**: Fix spacing and text sizes.
+- **unicode-errors**: Fix encoding errors and broken characters.
+- **unit-economics-check**: Check whether each customer makes money.
+- **unity-godot-start**: Start a game in Godot or Unity.
+- **upi-safety**: Use UPI safely.
+- **usb-not-detected**: Recover a USB drive that is not seen.
+- **usb-toolkit**: Prepare a useful USB stick.
+- **user-interview-script**: Write interview questions that do not lead the witness.
+- **user-persona-real**: Describe a target user from evidence.
+- **utm-tracking**: Track where visitors come from.
+- **value-line**: Write one line that says what a product does.
+- **version-control-team**: Work in git with others.
+- **video-edit-plan**: Plan an edit before cutting.
+- **video-on-site**: Put video on a page.
+- **video-subtitles**: Add subtitles to a video.
+- **video-trim-share**: Cut and shrink a video to send.
+- **virtual-machine**: Run another system safely in a window.
+- **vite-setup**: Set up or fix a Vite project.
+- **vocabulary-daily**: Learn ten useful words a week and keep them.
+- **voice-ai-build**: Build speech features.
+- **volunteer-project**: Run a small service project.
+- **vpn-sense**: Decide when a VPN helps.
+- **vps-setup**: Set up a small Linux server.
+- **waiting-list**: Track what others owe you.
+- **waitlist-warm**: Keep a waitlist interested.
+- **warranty-claims**: Use a warranty or complain about a product.
+- **water-habit**: Drink enough water.
+- **weather-clothes**: Decide what to wear by weather.
+- **web-accessibility**: Make a site usable for everyone.
+- **web-game-canvas**: Make a browser game.
+- **web-performance**: Speed up a web page.
+- **web-security-basics**: Close the common holes in a web app.
+- **webhook-receiver**: Receive webhooks reliably.
+- **website-analytics-read**: Make sense of website traffic numbers.
+- **website-copy-structure**: Order a home page.
+- **week-plan**: Plan the week on Sunday.
+- **welcome-email-series**: Plan the first emails after sign-up.
+- **whats-for-dinner**: Decide what to cook from what is there.
+- **whatsapp-marketing**: Use WhatsApp for a business politely.
+- **wifi-slow**: Speed up slow WiFi.
+- **windows-clean-look**: Make Windows calmer: no ads, tidy taskbar.
+- **windows-reinstall-decide**: Decide if a reset is needed.
+- **windows-update-stuck**: Repair Windows Update.
+- **wood-hand-tools**: Do simple woodwork.
+- **word-report-format**: Format a report in Word.
+- **word-stuck-fixes**: Fix common Word troubles.
+- **word-template-merge**: Make many letters from one template.
+- **works-on-my-machine**: Fix code that runs here but not elsewhere.
+- **worksheet-make**: Make a worksheet.
+- **world-build**: Build a fictional world.
+- **world-country-brief**: Brief on a country.
+- **wsl-setup**: Use Linux inside Windows.
+- **x-thread**: Write a thread for X.
+- **youtube-lecture-notes**: Turn a lecture video into notes.
+- **youtube-thumbnail**: Make a thumbnail that is readable small.
+- **youtube-video-plan**: Plan a YouTube video from title to end screen.
+
+## Skills from GitHub (408)
+
+- **ab-test-setup**: Use before planning or launching any A/B, split or multivariate test, or when asked if a result is significant.
+- **accessibility-compliance-accessibility-audit**: Audit pages and user journeys against a declared WCAG scope.
+- **ad-creative**: Use for any ad copy request (RSA headlines, Meta, LinkedIn or TikTok ads, bulk variations), before writing.
+- **adversarial-reviewer**: Tough, critical review of a diff or PR before merge, through hostile reviewer personas that catch shared blind spots.
+- **after-effects**: Use for after effects requests such as “write an After Effects expression”, “make a wiggle / loopOut / inertial bounce”.
+- **agile-product-owner**: Use for backlog work: writing user stories and acceptance criteria, splitting epics, estimating or prioritizing for a sprint.
+- **analytics-tracking**: Use for any GA4, Google Tag Manager, event-tracking or conversion-tracking setup, audit or broken-event debug, before touching tags.
+- **android-dev**: Production-grade Android app development guide covering native (Kotlin/Java), cross-platform (Flutter, RN, KMM), and hybrid architectures.
+- **animated-github-profile**: Build high-impact, animated GitHub profile READMEs that play like mini-movies using pure SVG, CSS, and SMIL animations.
+- **animation-principles**: Use for animation principles requests such as “make this animation feel natural”, “fix motion that feels stiff/floaty/cheap”.
+- **animation-vocabulary**: Name a described animation effect using a reverse-lookup motion glossary.
+- **animejs-animation**: Advanced JavaScript animation library skill for creating complex, high-performance web animations.
+- **anti-sycophancy**: Eliminate sycophantic agreement patterns in AI responses.
+- **anti-ui-slop**: Stop coding agents from shipping generic UI.
+- **api-design-principles**: Master REST and GraphQL API design principles to build intuitive, scalable, and maintainable APIs that delight developers and stand the test of time.
+- **api-designer**: Designing REST or GraphQL APIs, creating OpenAPI specifications, or planning API architecture.
+- **api-documentation**: API documentation workflow for generating OpenAPI specs, creating developer guides, and maintaining comprehensive API documentation.
+- **api-test-suite-builder**: Asked to write API, integration or contract tests for REST endpoints.
+- **app-store-optimization**: Use for any App Store or Google Play listing, keyword, ranking or review question, before writing metadata.
+- **architecture-designer**: Designing new high-level system architecture, reviewing existing designs, or making architectural decisions.
+- **architecture-patterns**: Master proven backend architecture patterns including Clean Architecture, Hexagonal Architecture, and Domain-Driven Design to build maintainable, testable, and scalable systems.
+- **article-illustrations**: Generate hand-drawn 16:9 article illustrations with the Grav character IP, sparse annotations, and absurd but clear visual metaphors.
+- **assembly-instructions**: Plan and verify illustrated furniture assembly instructions from a parts list and model.
+- **astro**: Build content-focused websites with Astro — zero JS by default, islands architecture, multi-framework components, and Markdown/MDX support.
+- **async-python-patterns**: Comprehensive guidance for implementing asynchronous Python applications using asyncio, concurrent programming patterns, and async/await for building high-performance, non-blocking systems.
+- **audio-design**: Engine-neutral game audio technique: bus layout, volume sliders in decibels, loudness, ducking music under dialogue, adaptive music and SFX variation, with Godot, Unity and FMOD/Wwise mappin
+- **avoid-ai-writing**: Audit and rewrite prose for repetitive, vague, or formulaic wording while preserving meaning, evidence, and the writer's voice.
+- **awareness-stage-mapper**: Map audience awareness stages to messaging strategy when planning a campaign, offer, or persuasion sequence.
+- **backend-architect**: Expert backend architect specializing in scalable API design, microservices architecture, and distributed systems.
+- **bash-defensive-patterns**: Master defensive Bash programming techniques for production-grade scripts.
+- **bash-scripting**: Bash scripting workflow for creating production-ready shell scripts with defensive patterns, error handling, and testing.
+- **beachhead-segment**: Choosing the first market or customer segment to win, scored on burning pain, willingness to pay, winnable share and referrals.
+- **beat-sync-editing**: Use for beat sync editing requests such as “cut to the beat”, “fix the pacing”.
+- **before-you-build**: Review product risk before coding by checking demand, alternatives, channels, switching costs, and failure signals.
+- **behuman**: Reply like a real person, direct and warm, without lists or hedging.
+- **blender-animation**: Game-ready animation in Blender including walk/run/idle cycles, combat, mechanical animation, camera animation, constraints, Graph Editor, and NLA workflows via MCP.
+- **blender-asset-optimization**: Validates and optimizes Blender assets for polycount, topology, UV efficiency, material count, naming, collections, and game-ready performance.
+- **blender-camera-cinematography**: Cinematic camera work in Blender including framing, lenses, composition, camera animation, and shot language beyond basic rendering setup via MCP.
+- **blender-character-artist**: AAA character modeling for human anatomy, stylization, facial topology, clothing, hair, and animation-ready meshes.
+- **blender-geometry-nodes**: Blender Geometry Nodes for procedural modeling, scatter systems, vegetation, buildings, pipes, cables, and reusable node groups.
+- **blender-lighting**: Cinematic and game lighting in Blender including three-point lighting, HDRI, horror lighting, volumetrics, rim lighting, and mood-driven illumination.
+- **blender-lowpoly-style**: Low-poly art direction for Blender inspired by PS1/PS2, Lethal Company, Mouthwashing, and Fear to Fathom.
+- **blender-materials**: Blender PBR and stylized material creation for metal, wood, concrete, fabric, glass, dirt, rust, and procedural shaders.
+- **blender-modeler**: Core Blender modeling specialist for Edit Mode, modifiers, collections, precision modeling, and scene organization.
+- **blender-rendering**: Blender rendering with Cycles and Eevee including sampling, denoising, camera setup, render passes, color management, and render optimization.
+- **blender-uv-workflow**: Production UV unwrapping for seam placement, UV packing, texel density, UDIM, lightmap UVs, and modular UV layouts.
+- **blog-title-generator**: Blog Title Generator.
+- **board-deck-builder**: Building a board deck, investor update or QBR from all C-suite perspectives.
+- **boring-marketing-brand-voice**: Extract a brand voice profile with evidence and observable writing checks.
+- **boring-marketing-first-screen-check**: Audit what a mobile visitor sees on an ad destination or business homepage.
+- **boring-marketing-positioning-angles**: Build positioning options and an ad matrix from customer and competitive research.
+- **brand-perception-psychologist**: Audit visual, verbal, and behavioral brand signals and propose alignment changes when market perception differs from the intended position.
+- **bug-hunter**: Systematically finds and fixes bugs using proven debugging techniques.
+- **business-analyst**: Master modern business analysis with AI-powered analytics, real-time dashboards, and data-driven insights.
+- **business-email-template**: Business email template register: trigger, sender and recipient type, subject pattern, body structure, personalisation tokens and send checks.
+- **business-name-fit**: Naming a company, brand or product, or checking whether a name works abroad, before committing to one.
+- **business-website-setup**: Website page register: URL, title, meta description, search intent, NAP block, schema type, canonical, indexability and Core Web Vitals target.
+- **camera-systems**: Builds and tunes game cameras, engine-neutral with Godot and Cinemachine 3 mappings: 2D follow with deadzone and look-ahead, third-person orbit, first-person look and split-screen.
+- **career-ops**: Open-source AI job search agent for AI coding CLIs: evaluate offers, scan portals, tailor CVs, track applications, prep interviews.
+- **challenge**: Pre-mortem a plan: assume it failed in 12 months and work back to the assumptions, dependencies and execution risks.
+- **change-management**: Rolling out a reorg, pivot, tool switch, leadership change or product kill.
+- **changelog-generator**: Write release notes and CHANGELOG.md from commits and pick the next semver version.
+- **churn-prevention**: Designing a cancel flow, save offers, exit surveys or dunning emails, or cutting failed-payment churn.
+- **cinematic-shot-prompting**: Creating camera movement, cinematic angles, or motion prompts for AI video generators like Runway Gen-3, Kling, and Luma.
+- **clean-code**: This skill embodies the principles of "Clean Code" by Robert C.
+- **cli-developer**: Building CLI tools, implementing argument parsing, or adding interactive prompts.
+- **client-revisions**: Use for client revisions requests such as “stop scope creep”, “limit revision rounds”.
+- **co-marketing**: When the user wants to find co-marketing partners, plan joint campaigns, or brainstorm partnership opportunities.
+- **code-documentation-code-explain**: Code education expert specializing in explaining complex code through clear narratives, visual diagrams, and step-by-step breakdowns.
+- **code-documenter**: Generates, formats, and validates technical documentation — including docstrings, OpenAPI/Swagger specs, JSDoc annotations, doc portals, and user guides.
+- **code-review-excellence**: Review a defined code diff for correctness, security, performance and maintainability; report evidence-backed findings with severity and actionable feedback.
+- **code-to-prd**: Asked to write a PRD or product spec from an existing codebase (reverse-engineer requirements, document pages, fields, routes and endpoints).
+- **code-tour**: Asked for a CodeTour .tour file or a step-by-step code walkthrough (onboarding, architecture, PR review, how X works).
+- **codebase-design**: Shared vocabulary for designing deep modules.
+- **codebase-onboarding**: Explain an unfamiliar repo: architecture brief and onboarding docs.
+- **commit-craft**: Turn a mix of changes into clean, reviewable commits with good messages, blocking staged secrets and .env files.
+- **competitive-intel**: Use for competitor analysis, battlecards, win/loss review or positioning against alternatives.
+- **competitive-landscape**: Comprehensive frameworks for analyzing competition, identifying differentiation opportunities, and developing winning market positioning strategies.
+- **competitor-alternatives**: Creating an 'X vs Y', '[product] alternative' or comparison page, before drafting.
+- **complexity-cuts**: Lower Big-O on existing code via a one-transformation-at-a-time playbook with verify-revert-stop.
+- **concise-planning**: A user asks for a plan for a coding task, to generate a clear, actionable, and atomic checklist.
+- **content-humanizer**: Make a draft sound less like AI: fix generic, robotic text with rhythm, specifics, personality and brand voice.
+- **content-production**: Write a blog post, article or guide end to end: research, outline, draft, SEO pass and quality gates.
+- **context-optimization**: Context optimization extends the effective capacity of limited context windows through strategic compression, masking, caching, and partitioning.
+- **copy-editing**: Edit, proofread and tighten existing marketing copy in focused passes: clarity, voice, proofreading, specificity, readability and AI tells.
+- **council**: Use for Council of High Intelligence deliberations, structured decision triads, opposing viewpoints and confidence-weighted votes on complex tradeoffs.
+- **cpp-pro**: Writes, optimizes, and debugs C++ applications using modern C++20/23 features, template metaprogramming, and high-performance systems techniques.
+- **cron-doctor**: Diagnose and validate cron expressions before they ship.
+- **culture-architect**: Defining company values, turning them into behaviors, assessing culture health or designing rituals.
+- **customer-journey**: Map five customer awareness stages to realistic search queries, answer-engine prompts and content decisions.
+- **cv-generator**: Generate professional, ATS-optimized CVs for FlowCV, Canva, Google Docs, or Word.
+- **data-quality-auditor**: Use before analysis or model training on any dataset, or when asked to profile data or hunt missing values and outliers.
+- **data-storytelling**: Transform raw data into compelling narratives that drive decisions and inspire action.
+- **database-design**: Database design principles and decision-making.
+- **database-designer**: Design a database schema: tables, relationships, indexes, normalization, SQL vs NoSQL, migration plans.
+- **database-optimizer**: Optimizes database queries and improves performance across PostgreSQL and MySQL systems.
+- **database-schema-designer**: Asked for an ERD, table relationships, normalization or a schema migration plan.
+- **debugger**: Investigate a reproducible error or failing test, test root-cause hypotheses, implement a scoped fix when authorized, and report actual verification evidence.
+- **debugging-wizard**: Parses error messages, traces execution flow through stack traces, correlates log entries to identify failure points, and applies systematic hypothesis-driven methodology to isolate and reso
+- **decision-logger**: Logging a decision after a board meeting, reviewing past decisions or checking overdue actions.
+- **decision-navigator**: Guide stuck or overwhelmed users through targeted branching questions until they reach concrete next steps.
+- **deep-research-framework**: Framework for deep research reports: define the question and tier sources first, cross-verify, then write conclusion-first reports with explicit uncertainty statements.
+- **demo-video**: Asked for a demo video, product walkthrough, feature showcase or GIF from screenshots or scene descriptions.
+- **dependency-auditor**: Audit project dependencies for CVEs and licenses and plan safe upgrades.
+- **derive-tests**: 'What should we test' or a coverage map: derive the coverage map and missing tests from docs and code; check mode reports staleness.
+- **design-it-bento-ui**: Web and App implementation guide for Bento UI.
+- **design-it-dark-mode**: Web and App implementation guide for Dark Mode Design.
+- **design-it-dashboard-design**: Web and App implementation guide for Dashboard Design.
+- **design-it-editorial-design**: Web and App implementation guide for Editorial Design.
+- **design-it-glassmorphism**: Web and App implementation guide for Glassmorphism.
+- **design-it-minimalism**: Web and App implementation guide for the Minimalism design style.
+- **design-it-neo-brutalism**: Web and App implementation guide for Neo-Brutalism.
+- **design-it-retro-futurism**: Web and App implementation guide for Retro Futurism.
+- **design-it-swiss-design**: Web and App implementation guide for Swiss Design (International Typographic Style).
+- **design-it-typography-first**: Web and App implementation guide for Typography First Design.
+- **design-philosophy**: Visual philosophy and art-direction for frontend.
+- **design-spells**: Curated micro-interactions and design details that add "magic" and personality to websites and apps.
+- **design-system**: Setting up brand settings before the first markdown-to-HTML conversion, or changing them.
+- **diagnosing-bugs**: Diagnosis loop for hard bugs and performance regressions.
+- **django-expert**: Building Django web applications or REST APIs with Django REST Framework.
+- **doc2math**: Convert narrative technical documents into grounded Mathematical Problem Specifications with variables, constraints, objectives, and uncertainty.
+- **docker-development**: Use for any Dockerfile or docker-compose file to write, optimize or review, before editing it.
+- **document-management-system**: Document register: type, owner, upload and signed dates, version, storage link, confidentiality and signature-required flag.
+- **documentation-templates**: Documentation templates and structure guidelines.
+- **domain-modeling**: Build and sharpen a project's domain model.
+- **dossier**: Use for diligence or meeting prep on a specific company, person or organization ('prep me for a meeting with X', 'due diligence on Y').
+- **duckdb-analytics**: Query, aggregate, and transform Parquet, Arrow, and Polars datasets with DuckDB.
+- **e2e-testing**: End-to-end testing workflow with Playwright for browser automation, visual regression, cross-browser testing, and CI/CD integration.
+- **e2e-testing-patterns**: Build reliable, fast, and maintainable end-to-end test suites that provide confidence to ship code quickly and catch regressions before users do.
+- **efficient-web-research**: Protocol for token-efficient web research.
+- **email-sequence**: Use for any drip, nurture, onboarding, welcome or re-engagement email sequence to opted-in users, before writing emails.
+- **embedded-iot-mentor**: Use for any embedded or IoT hardware project (ESP32, STM32, Arduino, Pico, firmware, PCB, MQTT, Home Assistant, sensor dashboards), before buying parts.
+- **embedded-systems**: Developing firmware for microcontrollers, implementing RTOS applications, or optimizing power consumption.
+- **emotional-arc-designer**: Map the emotional progression of a narrative, page, or campaign when content needs a coherent path from attention to action.
+- **env-secrets-manager**: Auditing .env files, planning credential rotation, chasing a missing env var in production or hardening a repo against leaked secrets.
+- **epic-design**: Use for any landing page, hero section or scroll-driven web design that should feel cinematic (parallax, scrollytelling, overlapping sections, text reveals, Apple-style animation), before co
+- **event-staffing-ordering**: Order W-2 compliant temporary event staff for conventions, trade shows, festivals, concerts, sporting events, and brand activations across 300+ US and Canadian markets via TempGuru.
+- **executive-mentor**: A founder or executive needs a plan stress-tested, a dreaded decision made, a hard board meeting prepared or an honest post-mortem.
+- **experiment-designer**: Plan A/B tests and product experiments: hypotheses, sample size, priority, reading results.
+- **explain-like-socrates**: Explains concepts using Socratic-style dialogue.
+- **fastapi-expert**: Building high-performance async Python APIs with FastAPI and Pydantic V2.
+- **feature-forge**: Conducts structured requirements workshops to produce feature specifications, user stories, EARS-format functional requirements, acceptance criteria, and implementation checklists.
+- **film-crew**: Turn a one-line AI video idea into a shot list and per-shot, model-ready prompts via a film crew (director, DP, gaffer, editor, script supervisor).
+- **financial-analyst**: Analyze financial statements, value a company with a DCF, explain budget variance, build rolling forecasts.
+- **fine-tuning-expert**: Fine-tuning LLMs, training custom models, or adapting foundation models for specific tasks.
+- **firebase-expert**: Builds, secures and reviews Firebase apps with the modular JS SDK (firebase 13), firebase-admin 14 and Cloud Functions 2nd gen: Firestore data modeling, queries, indexes, transactions and of
+- **flask-expert**: Builds, modernizes and audits Flask 3.x applications: application factories and blueprints, Flask-SQLAlchemy 3.1 with SQLAlchemy 2.x typed models and Flask-Migrate, JSON APIs validated with
+- **flutter-expert**: Master Flutter development with Dart 3, advanced widgets, and multi-platform deployment.
+- **focused-fix**: A whole feature or module is broken and needs fixing end to end ('make X work', 'the Y module is broken').
+- **form-cro**: A lead, contact, demo or checkout form is underperforming or being designed, before changing fields.
+- **founder-mode**: Use for /c-level-agents:founder-mode, or any founder strategy question that hasn't been routed yet.
+- **free-design-resources**: Design resource register: resource and provider, licence type, commercial-use and attribution rules, export format, lock-in risk, free tier limit and accessibility notes.
+- **free-tool-strategy**: Considering a free calculator, grader, checker or generator as a marketing asset, before building it.
+- **frontend-api-integration-patterns**: Production-ready patterns for integrating frontend applications with backend APIs, including race condition handling, request cancellation, retry strategies, error normalization, and UI stat
+- **frontend-lighthouse**: Add a portable Lighthouse CI gate for production frontend builds with Core Web Vitals budgets, category floors, median runs, and CI artifacts.
+- **frontend-slides**: Create stunning, animation-rich HTML presentations from scratch or by converting PowerPoint files.
+- **fullstack-guardian**: Builds security-focused full-stack web applications by implementing integrated frontend and backend components with layered security at every level.
+- **game-dev-2d-games**: 2D game development principles.
+- **game-dev-3d-games**: 3D game development principles.
+- **game-dev-game-art**: Game art principles.
+- **game-dev-game-audio**: Game audio principles.
+- **game-dev-game-design**: Game design principles.
+- **game-dev-mobile-games**: Mobile game development principles.
+- **game-dev-multiplayer**: Multiplayer game development principles.
+- **game-dev-web-games**: Web browser game development.
+- **game-developer**: Building game systems, implementing Unity/Unreal Engine features, or optimizing game performance.
+- **game-docs**: Writes and maintains a game's design docs: a one-page GDD with a feature index and short feature notes, kept true to the code by a link and status checker.
+- **game-feel**: Adds engine-neutral juice to a working mechanic: trauma-based screen shake, hit-stop, eased tweens, squash and stretch, and knockback.
+- **game-ui-ux**: Engine-neutral design rules for game HUDs and menus: anchors and containers, scaling, safe areas, gamepad focus, HUDs driven by events instead of polling, and accessibility minimums.
+- **geo-citability**: AI citability scoring and optimization.
+- **geo-llmstxt**: Analyzes and generates llms.txt files -- a proposed convention for helping AI systems understand website structure and content.
+- **geo-schema**: Schema.org structured data audit and generation optimized for AI discoverability — detect, validate, and generate JSON-LD markup
+- **geo-technical**: Technical SEO audit with GEO-specific checks — crawlability, indexability, security, performance, SSR, and AI crawler access
+- **git-commit-message**: Generates conventional-commit messages from staged changes: type prefix + English imperative subject (≤50 chars) + optional body explaining why.
+- **goal-instruction-writer**: Preview, draft, refine, or audit durable agent Goals with acceptance evidence, drift controls, proportional verification, and bounded waiting.
+- **golang-pro**: Implements concurrent Go patterns using goroutines and channels, designs and builds microservices with gRPC or REST, optimizes Go application performance with pprof, and enforces idiomatic G
+- **grants**: Use for any NIH funding question ('find grants for my research', 'which NIH institute').
+- **grill-me**: A relentless interview to sharpen a plan or design.
+- **growth-loops**: Designing how a product grows: loops that compound (viral, usage, collaboration, user-generated, referral).
+- **handoff**: Compact the current conversation into a handoff document for another agent to pick up.
+- **hard-call**: Use for a decision where every option hurts (layoff vs down round, killing a loved product).
+- **headline-psychologist**: Draft and compare audience-aware headlines when copy needs clearer relevance and curiosity without clickbait or unsupported promises.
+- **high-end-visual-design**: Designing expensive agency-grade interfaces with premium fonts, spatial rhythm, soft depth, and fluid microinteractions.
+- **i-have-adhd**: Shape output for ADHD readers: next action first, numbered steps, restated state, no tangents, time estimates, visible wins.
+- **i18n-localization**: Internationalization and localization patterns.
+- **idea-darwin**: Darwinian idea evolution engine — toss rough ideas onto an evolution island, let them compete, crossbreed, and mutate through structured rounds to surface your strongest concepts.
+- **idea-evaluator**: Evaluates an idea by hosting a multi-turn debate between a Pro and Con agent, delivering a final verdict on whether it's worth pursuing.
+- **image-ocr**: Read the text in images (screenshots, scans, document photos) with the AssetFeed OCR model.
+- **improve-codebase-architecture**: Scan a codebase for deepening opportunities, present them as a visual HTML report, then grill through whichever one you pick.
+- **inbox-triage**: The user wants their inbox processed ('triage my inbox', 'check my email').
+- **input-systems**: Engine-neutral input architecture with Godot InputMap code: named actions, stick deadzones, buffered presses and rebinding with conflict checks.
+- **inspo-to-design**: Turn a product description plus optional inspo images and color/theme preferences into structured DESIGN.web.md and/or DESIGN.mobile.md files without MCP.
+- **internal-linking**: Audit contextual inbound links, find underlinked commercial pages and verify targeted internal-link edits with a static route graph.
+- **internal-narrative**: Preparing an all-hands, investor update, recruiting pitch or crisis message, or when stories told to different audiences drift apart.
+- **interview-coach**: Full job search coaching system — JD decoding, resume, storybank, mock interviews, transcript analysis, comp negotiation.
+- **interview-system-designer**: Designing a hiring loop, competency matrix, scoring rubric or question bank, or checking interviewer calibration.
+- **isometric-technical-svg**: Draw dimension-driven isometric SVG diagrams of hardware, stacked modules and exploded assemblies with aligned details, readable outlines and a fitted viewBox.
+- **java-architect**: Building, configuring, or debugging enterprise Java applications with Spring Boot 3.x, microservices, or reactive programming.
+- **javascript-pro**: Master modern JavaScript with ES6+, async patterns, and Node.js APIs.
+- **jobs-to-be-done-analyst**: Uncover the functional, emotional and social jobs a customer hires a product to do: progress state, hiring trigger, alternatives, success criteria, JTBD map.
+- **jq**: Expert jq usage for JSON querying, filtering, transformation, and pipeline integration.
+- **keyword-extractor**: Extracts up to 50 highly relevant SEO keywords from text.
+- **konva**: Diagnose Konva canvas editor drift during zoom, dragging and nested group transforms.
+- **kotlin-specialist**: Provides idiomatic Kotlin implementation patterns including coroutine concurrency, Flow stream handling, multiplatform architecture, Compose UI construction, Ktor server setup, and type-safe
+- **landing-page-generator**: Asked for a landing, marketing or campaign page as a Next.js TSX component with Tailwind.
+- **lead-magnets**: Plan and optimize lead magnets for email capture and lead generation.
+- **learn**: Help a user learn a topic through adaptive tutoring, lesson planning, practice, retrieval checks, explanations, study guides, or exercises.
+- **legacy-modernizer**: Refactor legacy codebases, migrate outdated frameworks, and implement gradual modernization.
+- **legal-pages**: Privacy policy, terms, a cookie banner, consent at sign-up, a public front door: legal pages drafted from what the code does, held to it by a test, with the owner's facts and sign-off.
+- **lesson-generator**: Build compact, standalone multi-lesson course artifacts with lesson navigation, objectives, flashcards, quizzes, and source links.
+- **level-design**: Engine-neutral level design with Godot checks: player metrics from the real controller, key and ability gating with a soft-lock check, and pacing.
+- **linkedin-content**: Write, edit or review a LinkedIn post: story, how-to, carousel, video script or poll.
+- **linkedin-post-writer**: Draft LinkedIn posts from 16 illustrative hook formulas mapped to engagement goals (comments, reposts, likes, saves), with optional formatting conventions and an AI-tell scrub pass before pu
+- **linkedin-profile**: Auditing or rewriting a LinkedIn profile (headline, About, experience, Featured).
+- **linkedin-profile-optimizer**: High-intent expert for LinkedIn profile checks and SEO optimization.
+- **linktree-link-hub**: Link-in-bio register: label, destination URL, link type, priority order, audience, click tracking, UTM source, schedule, click count and status.
+- **linux-troubleshooting**: Linux system troubleshooting workflow for diagnosing and resolving system issues, performance problems, and service failures.
+- **litreview**: Starting a literature review or a literature-based project.
+- **llm-prompt-optimizer**: Improving prompts for any LLM.
+- **llm-structured-output**: Get reliable JSON, enums, and typed objects from LLMs using response_format, tool_use, and schema-constrained decoding across OpenAI, Anthropic, and Google APIs.
+- **local-llm-expert**: Master local LLM inference, model selection, VRAM optimization, and local deployment using Ollama, llama.cpp, vLLM, and LM Studio.
+- **local-seo-manager**: Use for any local business's Google Business Profile, Maps ranking, service-area pages, citations or review replies, before writing.
+- **logic-locate**: Locate the root cause of a CONFIRMED failure via backward-then-forward semi-formal tracing.
+- **logo-image-design**: Brand asset register: asset type, format, dimensions and aspect ratio, colour mode, background variant, clear space, approved and prohibited uses, rights owner and licence.
+- **market-segments**: Exploring customer segments, audiences or new markets: 3-5 segments with their jobs, pains and product fit.
+- **market-sizing-analysis**: Comprehensive market sizing methodologies for calculating Total Addressable Market (TAM), Serviceable Available Market (SAM), and Serviceable Obtainable Market (SOM) for startup opportunitie
+- **market-validator**: Validate a product idea against real user complaints from Reddit, X, G2, Quora, Hacker News, Product Hunt and YouTube, then score demand, competition gap and reachability.
+- **marketing-context**: Use at the start of any marketing project, or when ICP, positioning or brand voice are missing, before other marketing skills.
+- **marketing-ideas**: Asked for marketing or growth ideas for a SaaS or software product.
+- **marketing-strategy-pmm**: Use for product positioning, ICP, competitive battlecards or a go-to-market plan, before drafting.
+- **master-pitcher**: Audit, draft or roast a pitch deck against a VC's 3-minute scan: 18 checks across 6 dimensions, a score out of 18, ranked fixes and placement violations.
+- **mathguard**: Math-heavy escalation for n >= 10^6 — Bloom, HyperLogLog, Count-Min, MinHash/LSH, FFT, JL projection, sweep line.
+- **md-slides**: Turn a markdown file into a single-file HTML slide deck with keyboard navigation, presenter notes and print-to-PDF.
+- **meeting-analyzer**: The user shares meeting transcripts (.vtt, .srt, .txt, Otter, Granola, Zoom) or asks how they come across in meetings.
+- **meeting-notes**: Turn rough notes into minutes with conclusions, decisions, action items and open questions.
+- **migration-architect**: Plan a migration with zero or minimal downtime: phased plan, compatibility check, rollback scripts, for schemas, databases and services.
+- **minimalist-ui**: Creating clean editorial interfaces with warm monochrome palettes, crisp borders, restrained motion, and flat bento layouts.
+- **ml-pipeline**: Designs and implements production-grade ML pipeline infrastructure: configures experiment tracking with MLflow or Weights & Biases, creates Kubeflow or Airflow DAGs for training orchestratio
+- **monorepo-navigator**: Use for Turborepo, Nx, pnpm-workspace or Lerna setup, affected-only builds, remote caching or a multi-repo to monorepo move.
+- **motion-animation**: Design interruptible React enter and exit transitions with Motion and diagnose missing exits.
+- **motion-art-direction**: Use for motion art direction requests such as “direct a motion graphics video”, “do creative/art direction for a video”.
+- **motion-canvas**: Plan generator-based Motion Canvas scenes and diagnose unexpected overlap or pauses.
+- **multi-advisor**: Conselho de especialistas — consulta multiplos agentes do ecossistema em paralelo para analise multi-perspectiva de qualquer topico.
+- **multi-source-search**: Cross-validate web research and produce an offline-checkable evidence ledger with explicit source diversity, confidence, conflicts, and gaps.
+- **network-engineer**: Expert network engineer specializing in modern cloud networking, security architectures, and performance optimization.
+- **nextjs-developer**: Building Next.js 16+ applications with App Router, server components, or server actions.
+- **no-free-work**: Classify a client request against the agreed scope, then draft the reply and a priced change order.
+- **no-obvious-questions**: Filter every question before asking the user: skip ones answerable from context, tools, common sense or prior authorization; send the rest once, with a recommendation.
+- **notebooklm**: Use for anything in Google NotebookLM: querying notebooks, adding sources, generating Audio or Video Overviews, reports, flashcards or slides.
+- **objection-preemptor**: Map customer objections and address them with evidence and choice-preserving language when a funnel, sales page, or pitch encounters recurring hesitation.
+- **offers**: When the user wants to design, construct, or improve an offer — the thing they actually sell — including value framing, bonus stacking, guarantee design, scarcity/urgency, naming, and paymen
+- **office-hours**: Founder advice after six YC-style questions.
+- **office-productivity**: Office productivity workflow covering document creation, spreadsheet automation, presentation generation, and integration with LibreOffice and Microsoft Office formats.
+- **onboarding-cro**: Activation, time-to-value or a first-run experience after signup needs work, before redesigning it.
+- **onboarding-psychologist**: Design first-use and onboarding experiences that bring an early win, cut setup friction, build ownership and form habits through stable cues.
+- **oss-hunter**: Automatically hunt for high-impact OSS contribution opportunities in trending repositories.
+- **osterwalder-canvas-architect**: Iterative consultant agent for building and validating logically consistent 9-block Business Model Canvases.
+- **pagespeed-enhancer**: Scan, audit, and fix web performance issues across all four Lighthouse/PageSpeed Insights pillars — Performance, Accessibility, Best Practices, and SEO — in structured batches.
+- **paid-ads**: Use for paid campaign strategy on Google, Meta, LinkedIn or X: structure, targeting, bids, retargeting and budgets.
+- **pandas-pro**: Performs pandas DataFrame operations for data analysis, manipulation, and transformation.
+- **papers-skill**: Skill for academic research workflows: search Semantic Scholar (200M+ papers), inspect citations, download arXiv PDFs, and extract PDF text.
+- **party-planning**: Estimate party food and drink quantities, select games, and draft hosting timelines using HostPartyPlay's published planning heuristics.
+- **patent**: Use for prior-art search, freedom-to-operate, patent landscape, acquisition diligence or litigation prior art.
+- **paywall-upgrade-cro**: Designing or fixing an in-app paywall, upgrade modal, feature gate or trial-expiry screen.
+- **performance-optimizer**: Identifies and fixes performance bottlenecks in code, databases, and APIs.
+- **performance-profiler**: Use for a slow endpoint, memory leak, CPU spike, large bundle or performance budget in Node.js, Python or Go, before optimizing.
+- **phase-gated-debugging**: Debugging any bug.
+- **physics-tuning**: Engine-neutral physics tuning with Godot checks: fixed timestep and interpolation, CCD against tunnelling, damping, solver iterations and collision layer matrices.
+- **pitch-psychologist**: Structure pitches, decks, and talk tracks around audience beliefs, proof, and a clear decision when presentations need stronger progression.
+- **platformer**: Designs 2D platformers in any engine: jump feel (coyote time, jump buffering, variable height, fall gravity, corner correction), wall jumps, hazards, checkpoints and one-way platforms.
+- **playwright-expert**: Writing E2E tests with Playwright, setting up test infrastructure, or debugging flaky browser tests.
+- **postgresql-optimization**: PostgreSQL database optimization workflow for query tuning, indexing strategies, performance analysis, and production database management.
+- **postmortem**: Use after a failed launch, missed quarter or bad hire.
+- **postmortem-writing**: Comprehensive guide to writing effective, blameless postmortems that drive organizational learning and prevent incident recurrence.
+- **pr-review-expert**: File-by-file pull request review for bugs, security and quality, with a merge verdict.
+- **pre-ship-gate**: A ship gate that runs before any production deploy: checks the silent failure modes that make a deploy 'succeed' while prod stays broken, then verifies the live revision instead of trusting
+- **premium-3d-website**: Guidelines for building premium 3D websites, focusing on custom WebGL shaders, post-processing, physics-based interactions, smooth animations, preloaders, and device optimization.
+- **presentation-deck**: Build an evidence-linked slide register after context-first intake.
+- **price-psychology-strategist**: Design pricing presentation, anchors, and tiers when an offer needs clearer value and fairness without misleading comparisons.
+- **procedural-gen**: Engine-neutral procedural generation in Python with Godot and Unity mappings: seeded RNG, dungeon layouts, wave function collapse, noise terrain and loot tables.
+- **process-mapper**: Documenting an end-to-end business process (procurement, onboarding, handoffs) and finding where work waits.
+- **product-analytics**: Defining product KPIs, building metric dashboards, running cohort or retention analysis, or interpreting feature adoption trends across product stages.
+- **product-discovery**: Validate product ideas: map assumptions, plan discovery sprints, test problem-solution fit.
+- **product-manager-toolkit**: PM toolkit: RICE prioritization, customer interview synthesis, PRDs and go-to-market.
+- **product-strategist**: Head of Product: quarterly OKRs cascaded from company to team, product vision, roadmap, team structure.
+- **professional-proofreader**: A user asks to "proofread", "review and correct", "fix grammar", "improve readability while keeping my voice", and to proofread a document file and save an updated version.
+- **programmatic-seo**: Building many SEO pages from a template and data (location, integration, comparison or directory pages), before generating them.
+- **progressive-estimation**: Estimate AI-assisted and hybrid human+agent development work with explicit PERT assumptions and calibration feedback loops
+- **prompt-engineer**: Transforms user prompts into optimized prompts using frameworks (RTF, RISEN, Chain of Thought, RODES, Chain of Density, RACE, RISE, STAR, SOAP, CLEAR, GROW)
+- **prompt-governance**: Prompts run in production and need versioning, a registry, A/B tests, regression checks or an eval pipeline.
+- **pronounce-word**: Speak an English word or developer term aloud via the say-it CLI, using a community pronunciation dictionary so names like kubectl, GIF or Pydantic come out the way engineers actually say th
+- **property-based-testing**: Write property-based tests with Hypothesis, proptest, or fast-check.
+- **prototype**: Build a throwaway prototype to flesh out a design — a runnable terminal app for state/business-logic questions, or several radically different UI variations toggleable from one route.
+- **puzzle**: Designs grid and logic puzzle games in any engine: match-3 cascades, Sokoban pushing, unique-solution grids (nonogram, Sudoku), exact undo and solver-checked levels.
+- **puzzle-activity-planner**: Plan puzzle-based activities for classrooms, parties, and events with pre-configured generator links
+- **python-fastapi-development**: Python FastAPI backend development with async patterns, SQLAlchemy, Pydantic, authentication, and production API patterns.
+- **python-pptx-generator**: Generate complete Python scripts that build polished PowerPoint decks with python-pptx and real slide content.
+- **python-pro**: Building Python 3.11+ applications requiring type safety, async programming, or robust error handling.
+- **rag-architect**: Design a RAG pipeline: chunk size, embedding model, vector database and retrieval quality metrics.
+- **rag-implementation**: RAG (Retrieval-Augmented Generation) implementation workflow covering embedding selection, vector database setup, chunking strategies, and retrieval optimization.
+- **react-best-practices**: Comprehensive performance optimization guide for React and Next.js applications, adapted from Vercel’s published guidance.
+- **react-component-performance**: Diagnose slow React components and suggest targeted performance fixes.
+- **react-expert**: Building React 19+ applications in .jsx or .tsx files, Next.js App Router projects, or create-react-app setups.
+- **react-native-expert**: Builds, optimizes, and debugs cross-platform mobile applications with React Native and Expo.
+- **react-patterns**: Modern React patterns and principles.
+- **readanydoc-document-parsing**: The user needs a PDF, scan, photo or Office file read into Markdown, or exact fields extracted as JSON with the page each value came from, via the open-source ReadAnyDoc MCP server.
+- **readme**: Expert technical writer creating comprehensive project documentation.
+- **redesign-existing-projects**: Upgrading existing websites or apps by auditing generic UI patterns and applying premium design fixes without rewrites.
+- **reference-builder**: Creates exhaustive technical references and API documentation.
+- **referral-program**: Designing or fixing a referral, affiliate or ambassador program, before setting rewards.
+- **requirements-writing**: Write and review verifiable requirements using EARS patterns, quality checks, defect review, and traceability.
+- **research-prompt**: Turn vague research needs into one precise deep-research prompt with context and output criteria.
+- **research-summarizer**: Summarizing a research paper, article or report, comparing several sources or extracting citations into a brief.
+- **roadmap-communicator**: Write roadmap narratives, release notes, changelogs, stakeholder updates.
+- **roast**: Roast an idea: a 5-angle panel (Critic, Champion, Analyst, Investigator, Customer) attacks it, then a Judge returns one GO / RESHAPE / KILL verdict with the cheapest test to de-risk it.
+- **roblox-datastores**: Roblox DataStoreService persistence: load on join, save on leave and BindToClose, UpdateAsync vs SetAsync, session locking and OrderedDataStore leaderboards.
+- **roblox-luau**: Roblox Luau scripting and code structure: services, Instances, Script vs LocalScript vs ModuleScript, the task library and typed Luau, with selene and luau-lsp checks.
+- **roblox-studio-workflow**: Safely edits an existing Roblox place or Rojo project: finds the source of truth and proves changes with the right test mode or Studio MCP (execute_luau).
+- **roblox-ui**: Roblox UI with ScreenGui and PlayerGui: ResetOnSpawn, UDim2 scale and offset, UIListLayout flex, safe areas, StyleSheet, gamepad selection and touch controls.
+- **roguelike**: Designs run-based roguelikes and roguelites in any engine: run structure, permadeath, meta-progression, seeded and daily runs, turn order and symmetric field of view.
+- **rpg**: Designs RPG progression and combat numbers in any engine: stats with a modifier stack, XP curves, damage formulas, items and equipment (slots, rarity, affixes) and quests.
+- **runbook-generator**: A service needs runbooks for deploy, incident response, maintenance or rollback, before launch.
+- **rust-engineer**: Writes, reviews, and debugs idiomatic Rust code with memory safety and zero-cost abstractions.
+- **saas-metrics-coach**: Someone shares SaaS revenue or customer numbers, or asks about ARR, MRR, churn, LTV, CAC, NRR or how their SaaS is doing.
+- **saas-mvp-launcher**: Planning or building a SaaS MVP from scratch.
+- **saas-scaffolder**: Starting a new SaaS app with auth, database, Stripe billing and a dashboard (Next.js App Router, TypeScript, Tailwind, shadcn/ui, Drizzle).
+- **save-systems**: Engine-neutral save and load with Godot and Python code: what to serialize, slots and autosave, atomic writes and versioned migration.
+- **scenario-war-room**: Use for compound what-if questions ('what if X and Y both happen?') with major downside across functions.
+- **schema-markup**: Use for any JSON-LD, schema.org, rich-result or structured-data request, before writing markup.
+- **schema-markup-generator**: Generate and implement JSON-LD structured data for web apps, blogs, FAQs, and SaaS sites.
+- **scrum-master**: Use for sprint and team analytics: velocity forecasts, sprint health, retrospectives, burndown or blockers.
+- **secure-code-guardian**: Implementing authentication/authorization, securing user input, or preventing OWASP Top 10 vulnerabilities — including custom security implementations such as hashing passwords with bcrypt/a
+- **seo-cannibalization-detector**: Analyzes multiple provided pages to identify keyword overlap and potential cannibalization issues.
+- **seo-fundamentals**: Core principles of SEO including E-E-A-T, Core Web Vitals, technical foundations, content quality, and how modern search engines evaluate pages.
+- **seo-title-optimization**: Rewrite and audit SEO page titles, title tags, MDX frontmatter titles, H1 alignment, and bulk title improvements.
+- **sfxmint**: Find and add free CC0 sound effects to an app, game or video by event, set or description over a keyless API or MCP; generate a missing sound with an API key.
+- **shadcn**: Manages shadcn/ui components and projects, providing context, documentation, and usage patterns for building modern design systems.
+- **shader-programming-glsl**: Expert guide for writing efficient GLSL shaders (Vertex/Fragment) for web and game engines, covering syntax, uniforms, and common effects.
+- **shot-composition**: Use for shot composition requests such as “compose a frame”, “set up a grid”.
+- **signup-flow-cro**: Signup, registration or trial-start conversion is low or a signup flow is being designed.
+- **simplify-code**: Review a diff for clarity and safe simplifications, then optionally apply low-risk fixes.
+- **site-architecture**: Plan or restructure website hierarchy, navigation, URL patterns, breadcrumbs, and internal linking.
+- **skeleton-first**: Prove a data/AI/agent workflow end to end on a tiny sample, find cheap wins, then scale in cost-gated steps within budget.
+- **social-media-manager**: Plan social media: strategy, content calendar, community management, follower growth.
+- **social-media-setup**: Social media register: platforms and handles, post captions and hashtags, publishing cadence, approval status and profile checklist.
+- **social-metadata-hardening**: Fix social sharing previews so URLs render as rich cards on Facebook, LinkedIn, X/Twitter, WhatsApp, Telegram, and more.
+- **social-proof-architect**: Select and place genuine testimonials, case studies, and other proof when an audience needs evidence at specific trust barriers.
+- **soundtrack**: Use for soundtrack requests such as “add music to the animation”, “make the music in code”.
+- **spec-driven-workflow**: A feature should be specified before coding (acceptance criteria, spec-first, tests from specs).
+- **spec-miner**: Reverse-engineering specialist that extracts specifications from existing codebases.
+- **spreadsheet-manual-build**: Spreadsheet Manual Build: an empty Excel workbook or CSV from a confirmed field list, formatted and validated.
+- **sql-database-assistant**: Write, fix and speed up SQL: slow queries, EXPLAIN plans, indexes, ORM migrations (Prisma, Drizzle, SQLAlchemy).
+- **sql-pro**: Optimizes SQL queries, designs database schemas, and troubleshoots performance issues.
+- **startup-financial-modeling**: Build comprehensive 3-5 year financial models with revenue projections, cost structures, cash flow analysis, and scenario planning for early-stage startups.
+- **statistical-analyst**: Is a difference real?
+- **story-bible-continuity**: Deterministic continuity check for long manuscripts against a story bible: name drift, age arithmetic, era anachronisms, unpaid foreshadowing, POV leaks.
+- **stress-test**: Stress-test a plan built on untested assumptions.
+- **subject-line-psychologist**: Draft email subject lines and notification copy matched to audience and sequence position when earning attention requires clarity and truthful curiosity.
+- **survival-crafting**: Designs survival-crafting loops in any engine: gathering, recipes and tech trees, carry weight, spoilage, hunger and temperature, and base building.
+- **sveltekit**: Build full-stack web applications with SvelteKit — file-based routing, SSR, SSG, API routes, and form actions in one framework.
+- **syllabus**: The user shares a course syllabus or outline and wants supplementary readings.
+- **tailwind-patterns**: Tailwind CSS v4 principles.
+- **tdd-guide**: Test-first development and test generation for Jest, Pytest, JUnit, Vitest or Mocha: red-green-refactor, fixtures and mocks, coverage gaps.
+- **teach**: Teach the user a new skill or concept, within this workspace.
+- **tech-debt-tracker**: Find, rank and track tech debt in a codebase.
+- **tech-stack-evaluator**: Compare frameworks or tech stacks before committing: side-by-side scoring, total cost of ownership, ecosystem health and migration risk.
+- **test-master**: Generates test files, creates mocking strategies, analyzes code coverage, designs test architectures, and produces test plans and defect reports across functional, performance, and security
+- **textured-gradients**: Choose one of Damir's 20 textured gradients for a product brand identity and translate it into color tokens, texture settings, placement and legibility checks.
+- **threejs-scene**: Builds real-time 3D websites in three.js from code alone, with no model files.
+- **to-issues**: Break a plan, spec, or PRD into independently-grabbable issues on the project issue tracker using tracer-bullet vertical slices.
+- **to-prd**: Turn the current conversation into a PRD and publish it to the project issue tracker — no interview, just synthesis of what you've already discussed.
+- **tool-design**: Build tools that agents can use effectively, including architectural reduction patterns.
+- **tower-defense**: Designs tower defense games in any engine: lane and maze pathing, wave pacing, targeting priorities, armoured and flying counters, and the gold economy, with a wave-curve checker.
+- **tutorial-engineer**: Creates step-by-step tutorials and educational content from code.
+- **typescript-pro**: Implements advanced TypeScript type systems, creates custom type guards, utility types, and branded types, and configures tRPC for end-to-end type safety.
+- **ui-from-screenshot**: Turn a screenshot or mockup into matching UI with the project's own components, then compare the result side by side with the image and fix the differences.
+- **ui-review**: Review UI code for design system compliance, accessibility, and best practices
+- **ui-states**: Design and build the UI states agents forget: first use, empty, loading, error, offline, no results, long content, permission denied and success.
+- **ui-visual-validator**: Rigorous visual validation expert specializing in UI testing, design system compliance, and accessibility verification.
+- **uncle-bob-craft**: Performing code review, writing or refactoring code, or discussing architecture; complements clean-code and does not replace project linter/formatter.
+- **understand-customers**: Synthesize consented customer research into pains, buying objections, switching triggers and attributed customer language before drafting copy.
+- **url-to-markdown**: Fetch a public webpage as clean Markdown for an agent: read, summarize, quote, or cite the page while preserving its source URL.
+- **ux-audit**: Audit screens for UX issues using Nielsen's heuristics and modern mobile UX best practices
+- **ux-researcher-designer**: UX research: personas, journey maps, usability test plans, synthesis.
+- **uxui-principles**: Audit a concrete user flow for usability and accessibility with reproducible findings and targeted remediation.
+- **value-curve**: Comparing a product with competitors or choosing what to be best at: a value curve on one segment's top needs, plus price.
+- **value-proposition**: Creating or testing a value proposition: the 6-part form (Who, Why, What before, How, What after, Alternatives).
+- **vector-index-tuning**: Optimize vector index performance for latency, recall, and memory.
+- **vibe-code-auditor**: Audit rapidly generated or AI-produced code for structural flaws, fragility, and production risks.
+- **vibe-code-cleanup**: Safe production cleanup and hardening for vibe-coded fullstack apps (Next.js, React, Node.js, etc.).
+- **video-content-strategist**: Use for video strategy, scripts, YouTube SEO, short-form pipelines (Reels, TikTok, Shorts) or turning long content into video, before scripting.
+- **voice-agents**: Voice agents represent the frontier of AI interaction - humans speaking naturally with AI systems.
+- **vs-and-alternatives**: Draft evidence-backed comparison and alternative pages using sourced switching reasons, pricing scenarios and migration details.
+- **vue-expert**: Builds Vue 3 components with Composition API patterns, renders Vue on the server without Nuxt, sets up Pinia stores, scaffolds Quasar/Capacitor mobile apps, implements PWA features, and opti
+- **wcag-audit-patterns**: Comprehensive guide to auditing web content against WCAG 2.2 guidelines with actionable remediation strategies.
+- **web-design-guidelines**: Review files for compliance with Web Interface Guidelines.
+- **web-design-system**: Choose a design direction for a website from real sites and write it down as a DESIGN.md: colors with roles, type, spacing, radius, shadows and components, in light and dark.
+- **webinar-marketing**: Planning, promoting or fixing a webinar or virtual event (registrations, show-up, follow-up, conversion).
+- **websocket-engineer**: Building real-time communication systems with WebSockets or Socket.IO.
+- **what-could-break**: Find what a change breaks outside its own diff, then prove the one fact that makes it safe by running real code.
+- **why-did-this-post-flop**: Diagnose why one Twitter or LinkedIn post underperformed: not seen, seen and skipped, or read and ignored.
+- **wiki-builder**: Create and maintain reusable research wikis with source provenance, configurable structure, and local markdown outputs.
+- **work-humanizer**: 'Make this sound human', 'less AI': edit AI-sounding work writing so a careful person could have written it, without changing what it says.
+- **writing-great-skills**: Reference for writing and editing skills well — the vocabulary and principles that make a skill predictable.
+- **x-twitter-growth**: Use for growing on X/Twitter: tweets, threads, profile audit, competitors or posting plan.
+- **youtube-seo**: Use an authorized recording or transcript to draft YouTube titles, timestamped chapters, launch posts and verified video structured data.
+- **youtube-summarizer**: Extract transcripts from YouTube videos and generate comprehensive, detailed summaries using intelligent analysis frameworks
+- **zod-validation-expert**: Expert in Zod — TypeScript-first schema validation.

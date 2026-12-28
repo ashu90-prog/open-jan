@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jan</title>
+<link rel="icon" href="data:,">
+<script>
+/* Before the first paint, so the window never flashes the wrong theme. */
+try {
+  const l = JSON.parse(localStorage.getItem('jan-look') || '{}'), r = document.documentElement;
+  r.dataset.theme = l.theme || 'dark'; r.dataset.accent = l.accent || 'marigold'; r.dataset.size = l.size || 'normal';
+} catch { /* defaults are in the stylesheet */ }
+</script>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<svg width="0" height="0" aria-hidden="true" style="position:absolute">
+  <defs>
+    <symbol id="i-chat" viewBox="0 0 20 20"><path d="M3 4.5h14v9H9l-4 3v-3H3z"/></symbol>
+    <symbol id="i-skills" viewBox="0 0 20 20"><path d="M4 3.5h9l3 3v10H4zM7 9h6M7 12.5h4"/></symbol>
+    <symbol id="i-features" viewBox="0 0 20 20"><path d="M3.5 3.5h5v5h-5zM11.5 3.5h5v5h-5zM3.5 11.5h5v5h-5zM11.5 11.5h5v5h-5z"/></symbol>
+    <symbol id="i-work" viewBox="0 0 20 20"><path d="M10 3a7 7 0 1 0 7 7M10 6v4l3 2M13.5 3.5 17 7"/></symbol>
+    <symbol id="i-plan" viewBox="0 0 20 20"><path d="M3 5h14v12H3zM3 9h14M7 3v4M13 3v4M7 13h3"/></symbol>
+    <symbol id="i-vault" viewBox="0 0 20 20"><path d="M3 5h5l1.5 2H17v9H3z"/></symbol>
+    <symbol id="i-models" viewBox="0 0 20 20"><path d="M10 2.5 16.5 6v8L10 17.5 3.5 14V6zM3.5 6 10 9.7 16.5 6M10 9.7v7.8"/></symbol>
+    <symbol id="i-settings" viewBox="0 0 20 20"><path d="M3 6h8M15 6h2M3 14h2M9 14h8M13 4v4M7 12v4"/></symbol>
+    <symbol id="i-find" viewBox="0 0 20 20"><path d="M9 3.5a5.5 5.5 0 1 0 0 11 5.5 5.5 0 0 0 0-11M13 13l4 4"/></symbol>
+    <symbol id="i-mic" viewBox="0 0 20 20"><path d="M10 2.5a2.5 2.5 0 0 1 2.5 2.5v4.5a2.5 2.5 0 0 1-5 0V5A2.5 2.5 0 0 1 10 2.5M5 9.5a5 5 0 0 0 10 0M10 14.5v3"/></symbol>
+    <symbol id="i-send" viewBox="0 0 20 20"><path d="M10 16V4M5 9l5-5 5 5"/></symbol>
+    <symbol id="i-stop" viewBox="0 0 20 20"><path d="M6 6h8v8H6z" fill="currentColor"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 20 20"><path d="m10 3 2.1 4.5 4.9.6-3.6 3.4.9 4.9-4.3-2.4-4.3 2.4.9-4.9L3 8.100l4.900-.6z"/></symbol>
+  </defs>
+</svg>
+
+<div id="cover" hidden><p>Drop it here. I'll show you what I can do with it.</p></div>
+<div id="app">
+  <aside id="rail">
+    <div class="brand"><canvas id="mark" width="56" height="56" aria-hidden="true"></canvas><span id="name">Jan</span></div>
+    <button id="find" class="find"><svg><use href="#i-find"/></svg><span>Find anything</span><kbd>Ctrl K</kbd></button>
+    <nav id="tabs" aria-label="Pages">
+      <button class="tab active" data-tab="home" title="Chat"><svg><use href="#i-chat"/></svg><span>Chat</span></button>
+      <button class="tab" data-tab="skills" title="Skills"><svg><use href="#i-skills"/></svg><span>Skills</span></button>
+      <button class="tab" data-tab="features" title="Features"><svg><use href="#i-features"/></svg><span>Features</span></button>
+      <button class="tab" data-tab="work" title="Background work"><svg><use href="#i-work"/></svg><span>Background</span><span class="badge" id="b-work"></span></button>
+      <button class="tab" data-tab="schedule" title="Schedule"><svg><use href="#i-plan"/></svg><span>Schedule</span><span class="badge" id="b-plan"></span></button>
+      <button class="tab" data-tab="vault" title="Notes"><svg><use href="#i-vault"/></svg><span>Notes</span></button>
+      <button class="tab" data-tab="models" title="Models"><svg><use href="#i-models"/></svg><span>Models</span></button>
+      <button class="tab" data-tab="system" title="Settings"><svg><use href="#i-settings"/></svg><span>Settings</span></button>
+    </nav>
+    <div class="railfoot">
+      <div id="provider" class="provider" title="The model that wrote the last reply"></div>
+    </div>
+  </aside>
+
+  <main>
+    <section id="talk" role="dialog" aria-label="Talk to Jan" hidden>
+      <canvas id="voicedial" width="640" height="640" aria-hidden="true"></canvas>
+      <p id="talk-now" role="status">Starting to listen</p>
+      <p id="talk-you"></p>
+      <div id="talk-jan"></div>
+      <div class="talkbar"><button id="talk-stop" class="btn" hidden>Stop answering</button><button id="talk-chat" class="btn">Back to chat</button><button id="talk-end" class="btn primary">Stop listening</button></div>
+      <p id="talk-note">You don't need to say Jan's name here. English, Hindi and Hinglish all work.</p>
+    </section>
+
+    <section class="panel active" id="p-home">
+      <div id="flow" class="scroll">
+        <div id="hello">
+          <button id="face" type="button" aria-label="Poke Jan"><canvas id="dial" width="352" height="352" aria-hidden="true"></canvas></button>
+          <p id="feel" class="feel" role="status" hidden></p>
+          <h1 id="greet">Hello</h1>
+          <p id="line" class="line" hidden></p>
+          <div id="today"></div>
+          <div id="ideas" class="ideas"></div>
+        </div>
+        <div id="convo"></div>
+      </div>
+      <div id="dock">
+        <div id="palette" class="palette" role="listbox" aria-label="Features" hidden></div>
+        <div id="now" class="now" hidden><canvas id="dot" width="44" height="44" aria-hidden="true"></canvas><span id="task" role="status"></span><span id="clock"></span></div>
+        <div id="lesson" class="lesson" hidden></div>
+        <div id="film" class="film" hidden>
+          <div class="filmtop"><b id="film-name"></b><span id="film-step"></span><span id="film-left"></span><button id="film-stop" type="button">Stop</button></div>
+          <div id="film-bar" class="filmbar" role="progressbar" aria-label="Video progress" aria-valuemin="0" aria-valuemax="100"><i></i></div>
+        </div>
+        <div id="plan" class="film" hidden>
+          <div class="filmtop"><b id="plan-name"></b><span id="plan-step"></span><span id="plan-left"></span><button id="plan-open" type="button">Details</button></div>
+          <div id="plan-bar" class="filmbar" role="progressbar" aria-label="Scheduled task progress" aria-valuemin="0" aria-valuemax="100"><i></i></div>
+        </div>
+        <div id="goal" class="film" hidden>
+          <div class="filmtop"><b id="goal-name"></b><span id="goal-step"></span><span id="goal-left"></span><button id="goal-stop" type="button">Stop</button></div>
+          <div id="goal-bar" class="filmbar" role="progressbar" aria-label="Goal progress" aria-valuemin="0" aria-valuemax="100"><i></i></div>
+        </div>
+        <div id="held"></div>
+        <form id="composer">
+          <textarea id="input" rows="1" placeholder="Ask, or tell Jan to do something" aria-label="Message" autofocus></textarea>
+          <button id="voice" type="button" class="round" aria-pressed="false" title="Talk to Jan" aria-label="Talk to Jan"><svg><use href="#i-mic"/></svg></button>
+          <button id="send" type="submit" class="round go" aria-label="Send"><svg><use href="#i-send"/></svg></button>
+        </form>
+        <div class="hints"><button id="auto" type="button" aria-pressed="false"></button><span><kbd>/</kbd> features</span><span><kbd>↑</kbd> last message</span><span><kbd>Esc</kbd> stop</span><button id="clear" type="button">Clear screen</button></div>
+      </div>
+    </section>
+
+    <section class="panel" id="p-skills">
+      <header class="head">
+        <div><h2>Skills</h2><p>Ways of working Jan follows when your request fits.</p></div>
+        <form id="skill-install"><input id="skill-src" placeholder="Folder, .zip or GitHub link" aria-label="Install a skill from"><button type="submit" class="btn">Install</button></form>
+        <button id="skill-new" class="btn primary">New skill</button>
+      </header>
+      <div id="skill-note" class="note" role="status"></div>
+      <div class="split">
+        <div class="side">
+          <div class="filters"><input id="skill-q" type="search" placeholder="Find a skill" aria-label="Find a skill"><select id="skill-kind" aria-label="Kind of skill"></select></div>
+          <div id="skill-list" class="scroll grow"></div>
+        </div>
+        <div id="skill-view" class="scroll pane"></div>
+      </div>
+    </section>
+
+    <section class="panel" id="p-features">
+      <header class="head">
+        <div><h2>Features</h2><p id="feat-n"></p></div>
+      </header>
+      <div class="split">
+        <div class="side">
+          <form id="feat-form" class="filters"><input id="feat-q" type="search" placeholder="Search everything Jan can do" aria-label="Search features" autocomplete="off"><select id="feat-kind" aria-label="Kind of feature"></select></form>
+          <div id="feat-list" class="scroll grow"></div>
+        </div>
+        <div id="feat-view" class="scroll pane"></div>
+      </div>
+    </section>
+
+    <section class="panel" id="p-work">
+      <header class="head">
+        <div><h2>Background</h2><p>Long goals Jan works on while you do something else.</p></div>
+      </header>
+      <form id="mission-form" class="bigform"><input id="mission-goal" placeholder="Describe a long goal, and what finished looks like" aria-label="Goal"><button type="submit" class="btn primary">Start</button></form>
+      <div class="scroll grow">
+        <div id="missions" class="cards"></div>
+        <h3 class="sub">Coding agents <span class="muted" id="agents-line"></span></h3>
+        <div id="jobs" class="cards"></div>
+        <h3 class="sub">Saved workflows</h3>
+        <div id="flows" class="cards"></div>
+      </div>
+    </section>
+
+    <section class="panel" id="p-schedule">
+      <header class="head"><div><h2>Schedule</h2><p>What Jan does by itself, in the background. You can also just tell Jan in the chat.</p></div></header>
+      <form id="sch-form" class="bigform"><input id="sch-what" placeholder="What should Jan do?" aria-label="What should Jan do" maxlength="1500"><select id="sch-repeat" aria-label="How often"><option value="daily">Every day</option><option value="weekdays">Weekdays</option><option value="weekends">Weekends</option><option value="once">Once</option></select><input id="sch-at" type="time" value="09:00" aria-label="Time" required><button type="submit" class="btn primary">Add</button></form>
+      <div class="scroll grow">
+        <div id="sch-ahead"></div>
+        <h3 class="sub">Your tasks</h3>
+        <div id="sch-tasks" class="cards"></div>
+        <div id="sch-more">
+          <h3 class="sub">Video channels</h3>
+          <div id="sch-channels" class="cards two"></div>
+          <h3 class="sub">Connections</h3>
+          <div id="sch-links" class="cards two"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="panel" id="p-vault">
+      <header class="head">
+        <div><h2>Notes</h2><p>The notes and context Jan can read.</p></div>
+        <button id="reindex" class="btn">Read them again</button>
+      </header>
+      <div class="split">
+        <div class="side">
+          <form id="vault-form" class="filters"><input id="vault-q" type="search" placeholder="Filter names, Enter searches inside" aria-label="Search notes"></form>
+          <div id="vault-list" class="scroll grow"></div>
+        </div>
+        <div id="vault-body" class="scroll pane"></div>
+      </div>
+    </section>
+
+    <section class="panel" id="p-models">
+      <header class="head"><div><h2>Models</h2><p id="model-main"></p></div></header>
+      <p class="lead">Jan tries its main model first, then these in order. When one is slow or out of free replies, the next takes over.</p>
+      <div id="model-note" class="note" role="status"></div>
+      <div id="model-list" class="cards two scroll grow"></div>
+    </section>
+
+    <section class="panel" id="p-system">
+      <header class="head"><div><h2>Settings</h2></div></header>
+      <div id="system" class="scroll grow"></div>
+    </section>
+  </main>
+</div>
+
+<div id="toasts" aria-live="polite"></div>
+
+<div id="kbox" class="veil" hidden>
+  <div class="kbox" role="dialog" aria-label="Find anything">
+    <input id="kq" placeholder="A feature, a skill, a page, or a question" aria-label="Find anything" autocomplete="off">
+    <div id="klist" class="scroll" role="listbox"></div>
+  </div>
+</div>
+
+<div id="modal" class="veil" hidden>
+  <div class="sheet" role="alertdialog" aria-labelledby="modal-title">
+    <h3 id="modal-title">Allow this?</h3>
+    <pre id="modal-body"></pre>
+    <div id="modal-code-wrap" hidden>
+      <label for="modal-input">This is hard to undo. Type <b id="modal-code"></b> to allow it.</label>
+      <input id="modal-input" autocomplete="off" inputmode="numeric">
+    </div>
+    <div class="actions">
+      <button id="deny" class="btn">Don't allow</button>
+      <button id="always" class="btn" title="Turns Auto on: Jan stops asking until you turn it off">Always allow</button>
+      <button id="allow" class="btn primary">Allow</button>
+    </div>
+  </div>
+</div>
+
+<script src="/static/views.js"></script>
+<script src="/static/schedule.js"></script>
+<script src="/static/app.js"></script>
+</body>
+</html>

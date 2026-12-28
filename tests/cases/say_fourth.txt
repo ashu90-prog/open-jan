@@ -1,0 +1,22 @@
+# A fourth blind set.
+remind_me add_event | tap me on the shoulder at 3:15 | doodh lene jana hai 6 baje yaad kara dena | alarm chahiye subah ka | after an hour ask me if i finished | पाँच मिनट में याद दिला दो
+list_events coming_up_for_me daily_brief | what have i got going on thursday | agla exam kab hai | brief me for the day | is tomorrow busy | परसों का कार्यक्रम
+todo_add remember | stick 'renew bus pass' on my list | bhool jaunga, likh lo: fees bharni hai | chores for today: dust, sweep | i ought to email the club head | याद से फॉर्म भरना है लिख लो
+desktop_command find_file open_url | fire up chrome | wikipedia dikha | bring me to my desktop folder | settings khol do zara | गूगल पर ले चलो
+volume media | shhh | awaz full kar de | turn it down a notch | previous song | संगीत रोक दो
+see_screen read_screen_text do_on_screen | tell me what this says | samajh nahi aa raha ye kya aa gaya screen par | explain the diagram i have open | which option is correct here | इस संदेश का क्या मतलब है
+weather weather_week | will the match get rained out | aaj dhoop hai? | is it a good day to go cycling outside | how many degrees right now | मौसम बताओ
+translate define_word | say sorry in marathi | 'benevolent' matlab | put this paragraph into hindi | what is ephemeral | धन्यवाद को फ्रेंच में क्या कहेंगे
+log_expense spend_from_budget | 80 rupees gone on chips | aaj 1200 ke joote liye | paid tuition fees 3000 | add 45 for bus | दवा पर 230 खर्च
+spending_chart budgets_left spend_from_budget | have i blown my budget | mahine ka hisaab dikhao | what did i waste money on | spending breakdown please | पैसे कहाँ गए
+quiz_me practice_questions quiz_from_text flashcards | make flash cards from my biology notes | viva ki taiyari karao | drill me on tables | set me a small test | पाठ 4 से सवाल बनाओ
+what_is_slow memory_hogs cpu_top system_health | pc feels like it's from 1998, so sluggish | sab kuch atak raha hai | mouse is lagging | which app is using most cpu | कंप्यूटर बहुत धीरे चल रहा है
+disk_space disk_report storage_hogs junk_report home_space | it says low disk space | kitna gb bacha hai | what can i delete to make room | clean up junk files | सी ड्राइव भर गई
+network_check why_no_internet wifi_networks speed_test | is the net down | wifi connected hai par chal nahi raha | how many mbps am i getting | zoom keeps dropping | इंटरनेट की स्पीड बताओ
+draft_email email_template leave_application | shoot a mail to the landlord about the leak | application likhna hai bank ke liye | thank the interviewer over email | i need a letter for the school bus change | माफी की चिट्ठी लिखो
+record_mark marks_report | got my physics paper back, 71/80 | unit test me 18 mile 20 me se | am i improving in chemistry marks | 92 in computer applications | गणित के अंक दिखाओ
+summarise read_page summarise_document file_summary | what's this pdf about | saar likh do is chapter ka | make short notes of notes.txt | highlight the main points here | इसे छोटे में समझाओ
+undo_change file_moves_undo undo_rename | that was a mistake, reverse it | jo abhi kiya wo hatao | restore my file | go back one step | वापस पहले जैसा
+save_screenshot screenshot screenshot_region | ss le | snap the whole screen | save what's on my display as a picture | photo of the screen please | स्क्रीन की फोटो लो
+record_debt who_owes_whom | sam still hasn't paid me the 200 | dost ko 500 diye the | clear my debt with sam | put 75 against riya's name, she borrowed it | रिया ने 75 लौटा दिए
+air_quality | दिल्ली की हवा कैसी है आज | is the air safe to run in today | aqi in pune | aaj hawa kaisi hai | how polluted is delhi right now | प्रदूषण कितना है

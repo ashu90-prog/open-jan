@@ -1,0 +1,106 @@
+# Code: understand and review
+code_explained_line_by_line | Explains a piece of code line by line for a learner | source level? | doc | Group lines that belong together; what, why, what if removed; a run by hand on a small input.
+code_big_picture | Explains how a project is put together | source | doc | Entry point, main parts, how data flows for one request, where state lives, what to read first; only from files seen.
+code_read_order | Tells a newcomer which files to read and in what order | source | table | Columns: order, file, why, what to look for, minutes.
+code_review_deep | Reviews code for real bugs, not style | source | doc | Each finding: file and line, input that breaks it, what happens, smallest fix; ranked; say if none is found; no style remarks.
+code_review_kind | Reviews a beginner's code and teaches one thing | source level? | doc | Two good things that are true, the one change that teaches most with before and after, two small ones, next exercise.
+diff_review | Reviews a change and says what could break | source | doc | What it means to do, what else uses it, cases not covered, tests missing, questions to the author; severity for each.
+code_simplify | Shows how to make code simpler with the same behaviour | source | doc | Before and after for each; why the behaviour is the same; leave alone what is fine; list anything uncertain.
+code_smells | Finds design problems worth fixing and those worth leaving | source | table | Columns: place, problem, cost of leaving it, fix, effort, do it now.
+edge_cases | Lists the inputs that would break a function | source | table | Columns: input, what happens now, what should happen, test name. Include empty, huge, wrong type, unicode, time zones and concurrency where they apply.
+security_review_code | Reviews code for security holes with fixes | source | doc | Only holes reachable from outside: how, impact, fix code; say what was not checked. For the owner's own code.
+performance_review | Finds what makes code slow and what to measure first | source details? | doc | Likely hot spots with cost in terms of n, how to measure each, fix, expected gain; no guesses stated as facts.
+memory_leak_hunt | Finds what could keep growing in memory | source | doc | Lists, caches, listeners, timers, closures, handles; why it grows, how to prove it, fix.
+concurrency_review | Checks code for races and deadlocks | source | doc | Shared state, order that breaks it as a step list, fix; say which claims depend on the runtime.
+sql_review | Reviews SQL for wrong results and slowness | source details? | doc | Duplicates from joins, nulls, date edges, missing index with the reason; corrected query.
+api_review | Reviews an API design before others depend on it | source | doc | Names, errors, paging, versions, idempotency, auth; what will hurt in a year; a better sketch of the worst part.
+database_design_review | Reviews tables for problems that are costly to fix later | source | doc | Keys, repeats, missing constraints, growth, history, deletes; changes in order of value with SQL.
+accessibility_code_review | Checks interface code for people using a keyboard or screen reader | source | doc | What cannot be reached, named or seen; the fix in code; how to check it by hand in 5 minutes.
+dependency_choice | Compares libraries for a job using current facts | options stack? | doc +web | Last release, licence, size, open problems, who keeps it, what leaving would cost; a pick with a reason.
+licence_question | Explains what an open-source licence lets you do in your case | question | chat +web | Permitted, required, not permitted, for your exact use; what to put in the repo; not legal advice.
+error_explained | Explains an error and gives the most likely fix first | error stack? details? | chat | What it means, the 3 likely causes in order with a check for each, the fix; what it is not.
+stack_trace_reader | Reads a stack trace and points at the line that matters | error source? | chat | The first own-code frame, what was null or wrong, how it got there, fix; how to catch it earlier.
+log_story | Tells what happened from a log file | source | doc +quotes | Timeline of what matters, first sign of trouble, cause versus result, lines that prove it, what to log next time.
+bug_hunt_plan | Plans how to find a bug that comes and goes | details stack? | chat | What is known, 4 theories with what each predicts, the cheapest test that splits them, what to log.
+regression_question | Works out what change could have broken something | source details | chat | First is the list of changes; rank by how each could cause the symptom; how to check in minutes.
+works_on_my_machine | Lists why code works on one computer and not another | details error? | chat | Versions, env, paths, case, line endings, time zone, permissions, data; a command to compare each.
+config_explained | Explains a config file setting by setting | source | table | Columns: setting, what it does here, default, safe to change, risk.
+regex_builder | Builds a regular expression with tests | details | chat | The pattern, explained part by part; 6 strings that match and 6 that do not, checked by hand; known limits.
+cron_and_schedule_helper | Turns words about time into a schedule and checks it | details | chat | Expression, next 5 runs, time-zone warning, what happens if a run is long.
+terminal_command_builder | Builds a command for a job and explains each part | details | chat | For Windows PowerShell unless told otherwise; a dry run first; what it changes; how to undo.
+# Code: write
+function_writer | Writes a function with tests from a description | details stack? | doc | Signature first, edge cases decided out loud, code, tests that include the edges; no needless dependencies.
+script_writer | Writes a small script for a repeated job | details stack? | doc | Checks inputs, dry-run option, clear messages, safe to run twice; how to run it.
+class_design | Designs classes for a problem and says why | details stack? | doc | Responsibilities, relations, public methods, what is left out; one way it could be simpler with functions.
+tests_for_code | Writes tests that would catch real mistakes | source stack? | doc | Normal, edge, failure; one reason per test; do not test the language itself; list what is hard to test and why.
+test_plan | Plans what to test by hand before a release | product source? | table | Columns: area, steps, expected, how bad if broken, minutes. Riskiest first.
+test_data_ideas | Makes tricky test data for a form or function | details n? | table | Columns: value, why it is tricky, expected. Names, dates, unicode, long, empty, negative, script text.
+port_code | Rewrites code in another language in that language's own style | source language | doc | Same behaviour; libraries of the target; differences in numbers, errors and time spelled out; tests to compare.
+modernise_code | Updates old code to today's way | source stack? | doc | What changes, why, risk; in steps that each leave it working; keep public names.
+refactor_plan | Plans a big clean-up in small safe steps | source goal? | doc | Safety tests first; each step under an hour, always working; stop points; what not to touch.
+sql_from_words | Writes SQL from a question and your tables | question source? | chat | Use only the tables given; the query, what each part does, how to check the result; ask for the schema if missing.
+schema_from_words | Designs database tables from a description | details stack? | doc | Tables, keys, constraints, indexes with reasons, SQL, sample rows, the three questions it answers fast.
+api_design_from_words | Designs an API from what clients need | details | doc | Endpoints with example request and answer, errors, auth, paging, limits; what was left out on purpose.
+data_model_types | Writes types for some data with the odd cases covered | source stack? | doc | Optional versus empty, unions, dates, ids; a validator if the stack has one.
+component_writer | Writes a UI component with states and keyboard use | details stack? | doc | Loading, empty, error, disabled, long text; labels; example of use.
+page_from_picture | Writes HTML and CSS that looks like a picture | photo stack? | doc | Real structure, not absolute boxes; responsive; text as text; note what was guessed.
+sketch_to_app_plan | Turns a hand-drawn sketch into screens, data and tasks | photo details? | doc | What each screen does, parts, data needed, unclear points, tasks in build order.
+cli_design | Designs a command-line tool people enjoy | details | doc | Commands, options, help text, errors that say what to do, exit codes, examples.
+webhook_handler_plan | Plans a safe webhook receiver | details stack? | doc | Verify the signature, answer fast, queue, repeats, order, replay; code sketch.
+auth_plan | Plans sign-in for an app without rolling your own crypto | details stack? | doc | Who signs in, provider options, sessions, reset, roles, attacks to block; the simplest safe choice.
+payment_flow_plan | Plans taking payments in India for a small product | details | doc +web | Providers and fees from their pages, flow, webhooks, refunds, receipts, tax, under-18 owner limits.
+realtime_plan | Chooses between polling, server events and sockets | details stack? | chat | What must be live and how fast, cost, reconnects, scale; pick one with a sketch.
+offline_plan | Plans how an app should work without a connection | details stack? | doc | What must work, where data is kept, conflicts, sync order, what the user sees.
+error_message_rewriter | Rewrites error messages so users know what to do | source | table | Columns: now, better, why. What happened, what to do, no blame, no codes alone.
+ui_text_review | Improves the words in an app | source | table | Columns: place, now, better. Buttons say what they do; same thing same word.
+commit_history_story | Turns a commit list into a readable change story | source audience? | doc | Group by what changed for users, internal separately, breaking changes first with what to do.
+pull_request_text | Writes a pull request description from a diff | source | doc | Why, what, how to check it, risks, screenshots to add; short.
+issue_from_complaint | Turns a user's complaint into an issue developers can work on | source | chat | Title, steps, expected, actual, environment, how bad, questions back to the user.
+technical_design_doc | Writes a design document for a change | details stack? | doc | Problem, goals, not goals, design with a diagram in mermaid, options turned down with why, roll-out, how to undo.
+architecture_decision | Records an architecture decision | details | doc | Context, decision, options, results good and bad, when to look at it again; one page.
+architecture_diagram_text | Draws a system from a description in Mermaid | details | chat | Boxes that are real parts, arrows with what flows, trust borders; then where it can fail.
+tech_stack_picker | Picks a stack for a project and person | details have? limits? | doc | Prefer what is known already; free limits; what will hurt later; one choice, not a list.
+project_breakdown | Breaks a software project into tasks of half a day | details stack? when? | table | Columns: number, task, done when, hours, needs. First a thin version that works end to end.
+build_order | Orders features so that something works every day | items | chat | Day by day; riskiest unknown early; what can be shown each evening.
+code_exercises | Makes coding exercises on one idea with tests | topic level? stack? n? | doc | Default 6 rising; each with example, tests, a hint; solutions at the end.
+code_kata_from_project | Makes exercises out of your own project's code | source level? | doc | Small tasks on real functions: add, break, test, speed; what each teaches.
+learn_by_reading_code | Picks an open project to learn from and a path through it | topic stack? | doc +web | Small, clean and alive; 5 files in order with a question for each.
+programming_concept | Explains a programming idea with a bad and a good example | topic stack? | doc | Problem it solves, code without it, code with it, when it hurts, a question to test yourself.
+compare_languages_for_job | Compares languages for one job | options goal? | chat | Same small task in each, speed of building, running, hiring, hosting; a pick for this person.
+interview_coding_coach | Coaches a coding interview problem without spoiling it | question answer? | chat | Clarify, example, brute force, the hint, pattern name; solution only if an attempt is given.
+dsa_topic_plan | Plans practice for one data-structure topic | topic level? when? | table | Columns: day, idea, problem type, what to notice. No invented links or numbers.
+shell_to_script | Turns commands you typed into a safe script | source | doc | Variables on top, stop on error, checks, comments on why, usage.
+readme_review | Checks a README the way a stranger would | source | doc +quotes | What is it, why, install in how many steps, first result in minutes, what is missing; rewritten top part.
+docs_from_code | Writes user documentation from code | source audience? | doc | What it does, quick start, options in a table, examples that match the code, limits; nothing the code does not do.
+api_docs_from_code | Writes API reference from route code | source | doc | Per endpoint: method, path, input, output, errors, example; mark what could not be known.
+comment_cleaner | Says which comments to delete, keep or write | source | table +quotes | Columns: comment, action, why, new text. Keep the ones that say why.
+deploy_checklist | Writes a deploy checklist for a stack | stack details? | doc | Before, during, after, how to go back in one minute, who to tell; commands where sure.
+hosting_chooser | Compares hosting for a project with today's free limits | details stack? | doc +web | What sleeps, limits, card needed, region near India, cost at 10 times the use; a pick.
+domain_and_dns_guide | Explains the DNS records a setup needs | details | chat | Table of type, name, value, why; order to change; how to check; what breaks mail.
+incident_first_steps | Gives first steps when a site or app is down | details | chat | Is it down for all, what changed last, stop the damage, tell users, logs in order; one step at a time.
+monitoring_plan | Plans what to watch on a small service | details | table | Columns: what, how checked, alarm when, what to do. At most 8, free tools.
+backup_plan_code | Plans backups for a small service and how to test them | details | doc | What, how often, where, how long kept, restore steps, a test date; what a ransom attack could reach.
+cost_cutter_cloud | Finds what makes a cloud bill high | source | table | Columns: item, cost, why, cut how, risk. Only from the bill given.
+android_app_plan | Plans a first Android app step by step | details have? | doc | Screens, data, permissions kept few, libraries, order, testing on a real phone, store rules.
+browser_extension_plan | Plans a browser extension with the fewest permissions | details | doc | Parts, permissions with why, messages, storage, store text, how it could break pages.
+game_design_doc | Writes a one-page design for a small game | topic limits? | doc | Core loop in 10 seconds of play, controls, win and lose, 3 levels of difficulty, art list, what to cut first.
+game_balance_check | Checks the numbers of a game for balance | source | doc | Compute time to win, best strategy, dead choices; three number changes.
+arduino_project_plan | Plans an Arduino or ESP32 project | details have? | doc | Parts with cost range, wiring as a table pin to pin, code outline, tests part by part, low voltage safety.
+raspberry_pi_project_plan | Plans a Raspberry Pi project | details have? | doc | Parts, system setup, services at start, power, SD card wear, how to reach it safely from outside.
+# AI building
+prompt_improver | Rewrites a prompt and explains each change | source goal? | chat | Goal, material, limits, form of the answer, example; the new prompt in a code block; three test inputs.
+prompt_from_goal | Writes a prompt for a job from scratch | goal details? | chat | Role only if useful, steps, format, what to do when unsure, one example; a shorter version.
+prompt_test_set | Makes test inputs that show where a prompt fails | source n? | table | Columns: input, why it is hard, good answer has. Default 12, including empty, hostile and off-topic.
+system_prompt_review | Reviews a system prompt for conflicts and holes | source | doc +quotes | Rules that fight each other, vague words, missing cases, injection risks; a tighter version.
+ai_output_checker | Checks an AI answer for claims that may be made up | source | table +web | Columns: claim, supported by, verdict (yes, no, not found). Check names, numbers, quotations and links first.
+ai_feature_plan | Plans an AI feature that is worth its cost | product details? | doc | Job, what happens when it is wrong, model size, cost per use shown as a sum, fallback without AI, how quality is measured.
+rag_plan | Plans search over your own documents for an AI | details stack? | doc | Whether it is needed at all, cutting, search type, showing sources, tests with 20 questions, refresh, access rights.
+agent_plan | Plans an AI agent with the fewest tools | goal stack? | doc | Tools with exact inputs, what needs approval, stop rules, budget, how it can be tricked, how it is tested.
+eval_plan | Plans how to measure an AI feature | product details? | doc | 30 real cases, what counts as right, automatic checks first, human check for the rest, when to stop shipping.
+dataset_plan | Plans a small dataset for training or testing | goal n? | doc | What one row is, labels with rules for hard cases, balance, source and rights, split without leaks, privacy.
+model_picker | Compares AI models for a job using current pages | goal limits? | doc +web | Price, speed, context, licence, free limits, known weak spots; test plan with 10 of your own cases.
+ml_paper_explained | Explains a machine-learning paper to a strong beginner | source | doc +quotes | Problem, idea in a picture of words, method, result with numbers, what it does not show, how to try it small.
+ml_experiment_plan | Plans one training experiment that answers one question | goal details? | doc | Baseline, one change, measure, seeds, cost, what result means what; when to stop.
+notebook_review | Reviews a data or training notebook for mistakes | source | doc | Leaks between train and test, order of cells, metrics that mislead, random seeds, what cannot be repeated.
+chatbot_personality | Designs a chatbot's personality and limits | product audience? tone? | doc | Traits with sample lines, what it never does, unsure, angry user, sad user; honest that it is an AI.
+ai_policy_for_school | Writes a fair AI-use rule for a class or club | details? | doc | Allowed, allowed with a note, not allowed, how to say you used it; examples; why.

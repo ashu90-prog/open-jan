@@ -1,0 +1,8 @@
+# Read-only. Answers questions, touches nothing.
+permissions:
+  write_files: false
+  run_commands: false
+  control_desktop: false
+  launch_agents: false
+voice:
+  enabled: false

@@ -1,0 +1,7 @@
+<!doctype html><meta charset="utf-8"><title>workbench</title><script>
+let w, n = 0; const open = new Map();
+function start() { w = new Worker('/bench.js', {type: 'module'}); w.onmessage = e => { const o = open.get(e.data.id); if (o) { open.delete(e.data.id); o(e.data); } };
+  w.onerror = e => { for (const o of open.values()) o({ok: false, out: 'the workbench stopped: ' + e.message, files: []}); open.clear(); }; }
+function stop() { if (w) w.terminate(); w = null; for (const o of open.values()) o({ok: false, stopped: true, out: '', files: []}); open.clear(); }
+function ask(m) { if (!w) start(); return new Promise(r => { m.id = ++n; open.set(m.id, r); w.postMessage(m); }); }
+</script>

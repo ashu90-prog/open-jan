@@ -1,0 +1,56 @@
+# Headless agent CLIs the assistant can launch.
+#
+# Spawned as child processes, never imported as SDKs -- on purpose:
+# a crashing agent cannot take
+# the assistant down with it, each run is isolated, and anything with a CLI can
+# be added here without writing code.
+#
+# {prompt}    is substituted, or passed on stdin when stdin_prompt is true
+# {cwd}       the working directory for the run
+# stream      ndjson | text   -- how to read stdout
+#
+# Detection is by `shutil.which(probe)`, so an agent you have not installed is
+# reported as unavailable instead of failing at launch.
+
+agents:
+  claude:
+    probe: claude
+    description: "Claude Code - best for multi-file code changes in a repo"
+    command: [claude, "-p", "{prompt}", "--output-format", "stream-json", "--verbose"]
+    stream: ndjson
+    text_keys: [result, text]
+    timeout: 3600
+    good_for: [code, refactor, tests, review, docs]
+
+  codex:
+    probe: codex
+    description: "OpenAI Codex CLI - strong autonomous coding"
+    command: [codex, "exec", "--json", "{prompt}"]
+    stream: ndjson
+    text_keys: [text, message, result]
+    timeout: 3600
+    good_for: [code, autonomous]
+
+  opencode:
+    probe: opencode
+    description: "opencode - has free models, good for cheap bulk work"
+    command: [opencode, "run", "{prompt}"]
+    stream: text
+    timeout: 1800
+    good_for: [code, cheap, bulk]
+
+  antigravity:
+    probe: antigravity
+    description: "Antigravity CLI (not installed here; registered so it works once it is)"
+    command: [antigravity, "--prompt", "{prompt}"]
+    stream: text
+    timeout: 1800
+    good_for: [code]
+
+  gemini:
+    probe: gemini
+    description: "Gemini CLI"
+    command: [gemini, "-p", "{prompt}"]
+    stream: text
+    timeout: 1800
+    good_for: [research, code]

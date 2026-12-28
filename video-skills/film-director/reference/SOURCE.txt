@@ -1,0 +1,1 @@
+github.com/susubaoucat/ai-video-director-skills, commit 53fd60489eca3c7f9e9ad4adc4c9af9096113cd1, MIT, unchanged; SKILL.md files renamed overview.md

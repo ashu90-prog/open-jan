@@ -1,0 +1,99 @@
+# Money
+budget_from_scratch | Builds a first budget from what comes in and goes out | details goal? | table | Columns: item, per month, need or want, change. Totals row with the sum checked; keep one fun item.
+spending_review | Reads your expenses and says where the money goes | source? details? | doc +me | Totals by kind computed, three habits seen, one painless cut, one worth keeping.
+statement_explained | Explains a bank statement and points at odd entries | source | table | Columns: date, entry, likely what, amount, ask. Only from the statement; never show full account numbers.
+saving_plan | Plans how to save for something | goal budget? when? | chat | Sum per week shown, where it comes from, what to do in a bad month, a first step today.
+money_lesson | Teaches one money idea with rupees you can picture | topic level? | chat | Story with numbers that add up, the rule, the trap, a small task this week.
+investing_basics | Explains an investment type: how it earns, how it loses | topic | doc +web | Return and risk in plain words, cost, tax in India, lock-in, who it is wrong for; information, not advice.
+financial_product_check | Checks a loan, card or policy for hidden costs | source | doc +quotes | True yearly cost with the sum, fees, what happens if late, exit, exact words of the worst clause.
+tax_basics_for_case | Explains which Indian taxes may touch your case | details | doc +web | Income type, limits this year with source, forms, dates, records to keep; what to ask a CA.
+earn_as_student | Finds honest ways to earn as a student with your skills | have limits? | doc | 8 ways: first customer how, hours, likely pay as a range marked as an estimate, risks, parent's role.
+price_my_work | Works out what to charge for a piece of work | details | chat | Hours by your rate, value to the client, three packages, how to say it, when to say no.
+split_costs_fairly | Splits shared costs in a fair way | details | table | Columns: person, paid, owes, settle with. Show the rule used; check that it adds to zero.
+gift_budget_plan | Plans gifts for several people inside a budget | items budget | table | Columns: person, idea, cost, buy or make, by when. Sum below the budget.
+big_purchase_wait | Questions a purchase you are about to make | details | chat | Cost per use, what else it could be, what you have already, wait or buy with the reason; friendly, no lecture.
+subscription_cleanup | Decides which subscriptions to keep | items? details? | table +me | Columns: name, per year, last used if known, keep or stop, how to stop.
+family_money_talk | Prepares a talk with parents about money | goal details? | chat | What to say first, numbers to bring, what they may worry about, a fair offer.
+# Career and applications
+resume_from_facts | Writes a one-page résumé from your facts | details goal? | doc | Result first in each line, numbers only if given, no soft-skill lists, projects before school if stronger.
+resume_review | Reviews a résumé the way a recruiter reads it in 20 seconds | source goal? | doc +quotes | What they saw, what they doubted, lines to rewrite with the new text, what to cut.
+resume_for_job | Fits your résumé to a job without lying | source other | doc | First is the résumé, second the job; matched words, reordered lines, gaps said honestly.
+cover_letter_for_job | Writes a cover letter from your résumé for one job | source other | doc | First the résumé, second the job; one page; why them, two proofs, what you would do first.
+job_description_decoded | Says what a job post really means | source | chat +quotes | Real daily work, must-haves versus wishes, warning words with the text, questions to ask.
+interview_answers | Prepares answers to likely interview questions from your life | details goal | doc | 12 questions; answers as situation, action, result from the facts given; [story needed] where nothing fits.
+mock_interview_questions | Makes a mock interview for a role | goal level? n? | doc | Default 15 in order of a real interview, what each tests, what a strong answer has.
+interview_follow_up | Writes the message to send after an interview | details | chat | Thank, one point discussed, one thing you add, short.
+skills_gap | Compares your skills with what a role needs | goal have | table | Columns: skill, needed level, you now, gap, how to close it, weeks.
+career_paths_from_interests | Suggests career paths from what you like doing | details | doc | 6 paths: a normal Tuesday in it, how to try it this month, school subjects, honest downside.
+day_in_the_life | Describes a working day in a job without glamour | topic place? | chat +web | Hour by hour, boring parts, pay range with source, what people leave it for.
+portfolio_plan | Plans a portfolio with projects that prove skill | goal have? | doc | 4 projects: what it proves, scope of 2 weeks, how to show it, what to write about it.
+project_case_study | Writes up one of your projects for a portfolio | details | doc | Problem, limits, choices with why, result, what you would do again differently.
+github_profile_text | Writes a GitHub profile page | details | chat | Two lines on you, 3 projects with what they do, how to reach you; no badge wall.
+linkedin_profile_text | Writes your LinkedIn headline and about | details goal? | chat | Headline of 120 characters, about in 5 short parts, 3 project entries.
+freelance_profile | Writes a freelance profile that gets a reply | details | chat | Client's problem first, proof, how you work, what you do not do.
+freelance_bid | Writes a bid for a posted project | source details? | chat | Show you read it: one insight, plan in 3 steps, price or question, time; under 150 words.
+internship_mail | Writes to a company for an internship with no opening posted | person details | chat | One thing you made for them or noticed, what you could do in 4 weeks, one question.
+meeting_new_people_lines | Prepares you to talk to people at an event | topic details? | chat | 5 openers that are not "what do you do", how to join, leave and follow up.
+salary_talk | Prepares a talk about pay | details goal? | chat | Range with reason, words for each step, what to ask for if money is fixed, silence.
+career_decision | Compares two offers or paths over five years | options details? | doc | What each makes easier later, what cannot be undone, test for each, what you would regret.
+skill_in_30_days | Plans thirty days to become useful at one skill | topic have? when? | table | Columns: day, do, make, check. A finished thing at days 7, 14 and 30.
+# Home and food
+meal_plan_week | Plans a week of meals from what you like and have | have? limits? budget? | table | Columns: day, breakfast, lunch, dinner, cook ahead. Reuse ingredients; allergies kept strictly.
+recipe_from_fridge | Makes a recipe from what is in the kitchen | have limits? | chat | One main and one backup, only listed items plus salt, oil and basic spices; steps with times; safe cooking heat for meat and eggs.
+fridge_photo_ideas | Says what can be cooked from a photo of the fridge | photo limits? | chat | What is seen, 3 dishes, what to use up first.
+recipe_scaled | Changes a recipe to another number of people | source n | chat | New amounts in sensible units, what does not scale, tin size, time.
+recipe_simplified | Makes a recipe simpler without spoiling it | source have? | chat | What can be dropped, swapped or bought ready, and what must stay.
+recipe_healthier | Makes a dish lighter while keeping its taste | source limits? | chat | Three swaps, what each changes, what to leave as it is; no calorie preaching.
+cooking_timeline | Times several dishes so that all are ready together | items when? n? | table | Columns: clock time, dish, do, heat. Work backwards from serving.
+grocery_list_from_meals | Makes a shopping list from a meal plan | source have? | table | Columns: shop area, item, amount, for. Add repeats together; leave out what is there.
+tiffin_ideas | Gives tiffin ideas that stay good till lunch | limits? n? | chat | Default 12: make at night or morning, minutes, how to pack so it does not get wet.
+cook_first_dish | Teaches a first dish with every small step | topic | chat | What it should look, smell and sound like at each step; how to save it if it goes wrong; safety with heat and knives.
+party_menu | Plans food for a party with amounts | n limits? budget? | table | Columns: dish, amount, make when, cost guess. Vegetarian marked.
+food_substitutes | Finds what to use instead of an ingredient | items limits? | table | Columns: missing, use, ratio, what changes.
+leftovers_plan | Plans how to use leftovers safely | have | chat | New dish for each, how long it keeps, how to heat, what to throw away.
+cleaning_plan | Makes a cleaning plan for a home and the people in it | details n? | table | Columns: job, how often, who, minutes. Fair by minutes, not by number.
+declutter_plan | Plans clearing a room in short sessions | details when? | chat | Order from easy to sentimental, 20-minute rounds, four boxes, where things go in your city.
+stain_help | Says how to treat a stain on a material | details | chat | At once, then steps, what never to use, test on a hidden spot; never mix bleach with acid or ammonia.
+home_repair_guide | Guides a small home repair and says when to stop | details have? | chat | Tools, steps, how to check; stop and call someone for mains wiring, gas, structure or height.
+room_layout_ideas | Suggests how to arrange a room | details photo? | chat | Measure first; 3 layouts with what each is good for; light, walking space, desk place.
+study_corner_plan | Plans a study corner in a small home | details budget? | chat | Light, chair height, noise, reach, what leaves the desk; cost in steps.
+moving_house_plan | Plans moving house by weeks | when details? | table | Columns: when, do, who, note. Addresses to change, first-night box.
+home_inventory_from_photos | Lists what is in photos of a room for insurance | photo | table | Columns: item, details seen, count. No made-up values.
+garden_plan | Plans pots or a small garden for your weather | place details? | doc | What grows now by month, pot sizes, sun, water, pests without strong poison, first harvest.
+pet_care_plan | Plans daily care for a pet | details | doc | Food, water, walks, cleaning, vaccines to ask the vet about, danger foods, emergency signs.
+electricity_saving_plan | Finds what uses most power at home | details | table | Columns: appliance, watts, hours, units a month, save how. Show the sums; watts marked as typical unless given.
+water_saving_plan | Plans saving water at home | details? | table | Columns: use, litres a day about, change, saved.
+festival_plan | Plans a festival at home from lists to clean-up | topic n? budget? | doc | Days before, food, decorations from things at home, roles, safe lights, thank-yous.
+# Travel
+trip_plan | Plans a trip day by day with travel times | place when? budget? limits? | doc +web | Near things together, opening days, booking order, cost table, rain plan, one free half-day.
+packing_for_trip | Makes a packing list for a trip | place when details? | table | Columns: item, how many, bag. By weather and plans; papers and medicines first.
+day_trip_ideas | Finds day trips near a place | place limits? budget? | doc +web | 5: time to reach, what for, cost, best time, catch.
+train_and_bus_choice | Compares ways to travel between two places | details budget? | doc +web | Door-to-door time, cost, comfort, booking time ahead, risk of delay; pick.
+trip_budget | Makes a trip budget | details budget? | table | Columns: item, cost, sure or guess, save how. Total with 10 percent spare.
+travel_phrases | Makes a phrase sheet for a trip | language place? | doc | 30 phrases by situation, how to say them, polite forms, numbers, emergency lines.
+airport_first_time | Walks a first-time flyer through the airport | details? | chat | Step by step from home to seat, what to have in hand, what is not allowed, if late.
+local_customs | Tells the customs that matter in a place | place | doc +web | Greeting, dress, food, holy places, money, taboo; what visitors get wrong.
+travel_safety_brief | Gives calm safety advice for a place | place when? | doc +web | Common tricks, areas and hours, transport, numbers to save, what to do if something is lost; official advice linked.
+travel_story | Turns trip notes into a story or post | source tone? | doc | One thread, senses, one thing that went wrong, no list of sights.
+picnic_or_outing_plan | Plans an outing for friends or family | n place? budget? limits? | chat | Time plan, food, games, what each brings, rain plan, permission message for parents.
+school_trip_plan | Plans a school trip with permissions and safety | details n? | doc | Schedule, adults per students, consent form text, medicine list, rules, emergency plan.
+# Health and habits
+sleep_reset_plan | Plans how to move sleep to a better time | details | chat | 15 to 30 minutes a day, light, screens, caffeine, weekends; see a doctor if it lasts for weeks.
+morning_routine | Builds a morning that fits your real time | details when? | chat | Minutes that add up, first thing you do, what is done the night before, 10-minute version for bad days.
+evening_routine | Builds an evening that closes the day | details when? | chat | End of work, tomorrow's first task, bag, screens off, same time.
+habit_design | Designs one habit so that it sticks | goal details? | chat | After which moment, two-minute version, what stands in the way, how missed days are handled, what to track.
+habit_break_plan | Plans how to stop a habit | goal details? | chat | Trigger, what it gives, what replaces it, make it harder, slip plan; if it is an addiction, say who can help.
+screen_time_plan | Plans a fair limit on phone and games | details | chat | What to keep, times, where the phone sleeps, app limits, what fills the gap; no shame.
+exercise_plan_beginner | Plans gentle exercise for a beginner at home | details limits? | table | Columns: week, day, do, minutes, easier version. Rest days; stop on pain; ask a doctor with any condition.
+desk_stretch_plan | Makes a short stretch plan for people at desks | details? when? | chat | 6 moves, how to do them, seconds, what you should feel and not feel.
+sports_practice_plan | Plans practice for a sport and level | topic level? when? | table | Columns: day, warm-up, skill, game-like part, cool-down, minutes.
+match_analysis | Learns from a match you played | details | chat | Turning points, what worked, one thing to train, one to repeat, next practice.
+first_aid_card | Makes a first-aid card for a home, trip or class | topic? limits? | doc +web | Steps by situation from trusted pages, call 112 or 108 when, what never to do.
+doctor_visit_prep | Prepares a visit to the doctor | details | doc | Timeline of signs, medicines, 5 questions, what to bring; urgent signs that should not wait.
+eye_and_posture_plan | Plans breaks and set-up for long screen days | details? | chat | Distance, height, light, 20-20-20, reminders to set, signs for an eye doctor.
+exam_stress_plan | Makes a plan for calm in exam weeks | details | chat | What to do in the body in two minutes, thoughts answered fairly, sleep, whom to talk to; if it is too much, Tele-MANAS 14416.
+worry_sorter | Sorts worries into act, plan and let be | items | table | Columns: worry, can I act, first step, when. Kind words, no diagnosis.
+bad_day_repair | Helps turn a bad day around a little | details | chat | One sentence of understanding, three small things of 10 minutes, one for tomorrow; no positivity speech; a person to call.
+gratitude_letter | Helps write a letter to someone who mattered to you | person details? | doc | Exact moments, what changed because of them, no exaggeration.
+self_reflection_questions | Asks questions that help you think about a time in life | topic | chat | 12 from easy to deep; one per day; no advice.
+year_letter_to_self | Helps write a letter to yourself one year ahead | details? | doc | Where you are, what you hope, what you forgive, a promise that can be kept; from the facts given.

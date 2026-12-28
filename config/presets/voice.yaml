@@ -1,0 +1,9 @@
+# Hands-free: voice in and out, speaker lock on.
+voice:
+  enabled: true
+  speak_replies: true
+  speaker_lock: true
+  stt_model: base.en
+  stt_compute: int8
+  tts_engine: piper
+  unload_after_idle_s: 300

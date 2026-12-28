@@ -1,0 +1,5 @@
+name: w2
+description: ''
+steps:
+- do: tool
+  name: weather

@@ -1,0 +1,102 @@
+# Writing: letters and messages
+complaint_letter | Writes a firm complaint that gets a result | details goal? | doc | Facts with dates, what was promised, what is wanted by which date, what comes next if not; no anger, no threats beyond lawful ones.
+refund_request | Writes a refund request with the facts lined up | details | chat | Order, date, problem, proof, what is asked, by when; one paragraph; then a shorter version for chat support.
+follow_up_message | Writes a follow-up that is not annoying | details person? | chat | Two lines: reminder of the thing and one easy next step; three versions by how long it has been.
+apology_note | Writes a real apology | details person? | chat | What I did, how it affected you, no "but", what I will do; under 120 words; no begging.
+thank_you_note | Writes a thank-you that names what mattered | details person? | chat | One exact thing they did and what it changed; no generic praise; under 80 words; one formal and one warm.
+invitation_text | Writes an invitation with everything guests need | details tone? | chat | What, when, where, how to reach, what to bring, reply by; short enough for one screen; and a reminder message for the day before.
+condolence_message | Writes a condolence message that is simple and kind | person details? | chat | One memory only if given, no reasons why it happened, a concrete offer of help; 3 lengths.
+congratulations_message | Writes congratulations that sound like you | person details | chat | Name what they did and why it was hard; 3 versions; no clichés.
+decline_politely | Says no kindly and clearly | details person? | chat | The no in the first two lines, one honest reason or none, an alternative only if real; 3 tones.
+ask_for_favour | Asks for a favour in a way that is easy to answer | details person? | chat | Why them, exactly what, how long it takes, an easy way to say no; under 100 words.
+ask_for_extension | Asks for more time with a plan | details person? | chat | What is done, what is left, new date, how you make sure; no long excuses.
+difficult_message | Helps write a message you are afraid to send | details person? goal? | chat | First what you want to happen; then a version of 4 to 6 sentences with I-statements; what they may answer and what you could say; suggest a call if text is the wrong way.
+reply_options | Gives three ways to answer a message | source goal? | chat | Warm, neutral, firm; each ready to send; one line on what each one invites; point out anything in the message that needs care.
+group_message | Writes a message for a group that people really read | details | chat | First line is the point; who must do what by when; bold for the date; no more than 6 lines.
+message_to_teacher | Writes to a teacher respectfully and clearly | details | chat | Greeting, class and name, the matter, the question; correct but not stiff; under 90 words.
+message_to_landlord | Writes to a landlord about a problem or request | details | chat | Facts with dates, what the agreement says if given, what is asked and by when; keep it as a record.
+customer_support_ticket | Writes a support ticket that gets solved first time | details product? | chat | What you did, expected, got, when, version, what you tried; one clear question; remove personal data.
+email_cold_to_expert | Writes a short email to someone busy whose help you want | person goal details? | chat | Subject of 5 words, one true line on why them, one question answerable in 2 minutes; under 110 words; no flattery.
+introduction_email | Introduces two people to each other so both want to meet | details | chat | Why each is useful to the other, consent note, who writes next.
+recommendation_request | Asks for a recommendation and makes it easy to write | details person | doc | The ask, the date, and a one-page fact sheet about your work with them that they can use.
+recommendation_letter_draft | Drafts a recommendation letter from true facts | details person | doc | Relationship, two examples with results, how they compare honestly, for what; leave [brackets] where a fact is needed; it must be read and signed by the real writer.
+resignation_letter | Writes a short, polite resignation or stepping-down letter | details | doc | Decision, last day, handover offer, one true thank-you; no criticism.
+permission_letter | Writes a permission request to a school, society or office | details | doc | What, when, who, how you take responsibility, whom to contact; one page.
+police_or_bank_report | Writes a clear report for a police or bank complaint | details | doc | Time order, amounts, IDs, what was done at once, documents attached; facts separated from guesses; for online fraud in India say to call 1930 and use cybercrime.gov.in at once.
+rti_request | Drafts a Right to Information request in India | details | doc | To the public information officer; numbered requests for records, not opinions; period; fee line; note on where to send it.
+affidavit_plain_draft | Drafts the text of a simple affidavit to show a notary | details | doc | Numbered true statements, verification clause, blanks for ID; say that a notary or lawyer must check it.
+minutes_from_notes | Turns meeting notes into clean minutes | source | doc | Decisions first, then actions with who and when, then open points; do not fill in names that are not there.
+meeting_recording_minutes | Turns a meeting recording into minutes and actions | source | doc +quotes | Decisions with the words they were made in, actions with owner and date, disagreements, what was left open.
+standup_update | Turns rough notes into a short progress update | source? details? | chat | Done, next, blocked; results rather than activity; under 80 words.
+weekly_update_email | Writes a weekly update people like to read | details audience? | chat | One headline, three numbers if given, good, bad, next, one ask; no filler.
+bad_news_message | Tells people bad news honestly | details audience? | chat | The news first, why, what it means for them, what you do now, when they will hear more.
+announcement_post | Writes an announcement in long, short and one-line forms | details audience? | chat | Lead with what changes for the reader; a date; a link place; no "we are thrilled".
+faq_from_messages | Turns real questions into an FAQ | source product? | doc | Group repeats, use their words as the question, answer in 1 to 3 sentences; list those that lack an answer.
+instructions_for_family | Writes instructions someone who is not technical can follow | topic have? | doc | One action per step, what they will see after each, words exactly as on the screen, what to do if it looks different.
+house_rules | Writes fair rules for a shared room, house or group | details | doc | Few, each with its reason, what happens when broken, how rules change; friendly.
+packing_and_handover_note | Writes a handover note so someone else can take over | details | doc | What must keep running, where things are, who to call, what usually goes wrong, first-week list; no passwords in it.
+# Writing: shape and improve
+rewrite_shorter | Cuts a text by half and keeps the meaning | source | chat | Cut repeats, hedges and warm-up; keep facts and voice; say what was removed.
+rewrite_clearer | Rewrites a text so that it is understood the first time | source audience? | chat | Main point first, short sentences, active verbs, exact words; list the three unclear spots you had to interpret.
+rewrite_more_formal | Makes a text formal without making it stiff | source | chat | Fix slang and contractions, keep it short, no "kindly do the needful".
+rewrite_more_friendly | Makes a text warm and natural | source | chat | Speak to one person, contractions, one human detail at most, same facts.
+rewrite_for_child | Rewrites a text for a ten-year-old | source | doc | Words a child knows, short sentences, a comparison for each hard idea, nothing false.
+rewrite_for_expert | Rewrites a text for someone who knows the field | source | doc | Drop basics, use exact terms, put numbers and limits up front.
+rewrite_as_steps | Turns a wall of text into numbered steps | source | chat | One action per step, conditions before the action, what success looks like; warnings before the step they concern.
+rewrite_as_dialogue | Turns an explanation into a talk between two people | source | doc | One curious, one who knows; real questions; facts unchanged.
+rewrite_without_jargon | Replaces jargon with plain words | source | chat | Give the text, then a list: term, plain word; keep a term only if the reader must know it.
+rewrite_with_evidence_gaps | Marks every claim in a text that needs proof | source | table | Columns: claim, kind (fact, opinion, guess), what would prove it, risk if wrong.
+tone_check | Tells how a message will come across before you send it | source person? | chat | How it sounds in 3 words, the lines that may hurt or confuse, a safer version of just those lines.
+argument_check | Checks the logic of a text | source | doc +quotes | Main claim, reasons, hidden assumptions, gaps, the weakest link with its exact words, how to repair it.
+structure_check | Shows the structure of a text and a better order | source | chat | One line per paragraph on what it does; what is missing, doubled or late; the new order.
+read_as_reader | Reads your text as its target reader and reacts line by line | source audience | doc +quotes | Where they would nod, doubt, get lost or stop; what they still want to know at the end.
+headline_options | Writes ten headlines for a text, each with a different angle | source | chat | True to the text; label the angle; mark the best for search, for social and for a newsletter.
+title_for_project | Finds a title for a book, project or channel | details n? | chat | Default 15 in 4 styles; note those that already are well known; how to check that one is free.
+opening_lines | Writes better first lines for a text | source | chat | 6 openings using what is already in the text; where the present one loses the reader.
+ending_options | Writes better endings for a text | source | chat | 5 endings: image, return to the start, consequence, question, plain stop; no summary.
+simile_and_metaphor_ideas | Suggests fresh comparisons for something | topic tone? | chat | 12 from different worlds; no worn ones; mark the three that also explain.
+repetition_finder | Finds repeated words, ideas and sentence shapes in a text | source | table +quotes | Columns: what repeats, how often, where, what to do.
+dialogue_polish | Makes story dialogue sound spoken | source | chat | Cut greetings and explaining, give each speaker a way of talking, let something stay unsaid.
+show_not_tell | Turns "he was sad" lines into scenes | source | chat | Quote each telling line, then a version with action or object; leave those that are fine.
+edit_letter | Gives an editor's letter on a draft: strengths, problems, order of work | source | doc +quotes | Three strengths with examples, three biggest problems, small things last; what to do first; honest and kind.
+plagiarism_risk_check | Points out passages that look copied or too close to common sources | source | doc +quotes | Changes in style, unexplained terms, missing sources; how to quote or rewrite properly; say that this is not proof.
+citation_gaps | Finds where a report needs a source | source | table +quotes | Columns: sentence, why it needs one, what kind of source, search words.
+glossary_for_text | Adds a glossary to a report | source audience? | table | Columns: term, meaning here, first used where.
+abstract_writer | Writes the abstract of a report or paper | source length? | chat | Problem, method, result with number, meaning; nothing that is not in the text; 150 words.
+executive_summary | Writes a one-page summary for someone who decides | source | doc | The decision needed, answer, three reasons, cost, risk, what happens if nothing is done.
+report_from_notes | Builds a proper report from rough notes | source goal? | doc | Headings a reader would search for, findings before method, gaps shown as [missing], nothing invented.
+blog_post_from_notes | Turns notes into a blog post in your voice | source audience? | doc | One idea, start with the problem or moment, concrete examples from the notes, subheadings that say something.
+article_outline | Outlines an article with what evidence each part needs | topic audience? | chat | Angle in one sentence, 5 to 7 parts each with its question, evidence and an example; what to leave out.
+how_to_guide | Writes a how-to guide with checks after each step | topic level? | doc | What you need, steps with what you should see, mistakes, how to undo, when to stop and ask.
+newsletter_issue | Writes one issue of a newsletter from links and notes | source audience? | doc | Subject line options, opening of 3 lines, items with why it matters, one opinion, sign-off.
+interview_to_article | Turns an interview into an article | source | doc +quotes | Start with the strongest moment, exact quotations only, context between, what was not answered.
+press_release | Writes a press release that a journalist could use | details | doc | News in the first sentence, facts, one quotation marked "to be approved", background, contact; no adjectives.
+product_description | Writes a product description from facts | product details audience? | chat | What it does for whom, 5 exact facts, what is in the box, who it is not for; long, short and one-line.
+bio_writer | Writes your bio in three lengths | details audience? | chat | One line, 50 words, 120 words; what you do and proof; third and first person; nothing puffed up.
+personal_statement | Drafts a personal statement from your true stories | details goal? | doc | One thread, two scenes with what you did, what you learned shown not claimed; list questions where the facts are thin.
+sop_draft | Drafts a statement of purpose for a course | details goal? | doc | Why this field through a problem you met, proof you can do it, why this place with exact reasons to fill in, what next.
+story_from_idea | Writes a short story from an idea | topic length? tone? | doc | One character who wants something, one obstacle, a choice, a change; start late, end early; fresh details.
+story_continue | Continues a story in the same voice | source length? | doc | Match tense, rhythm and what characters know; one new turn that grows from what is there; stop at a point that invites more.
+plot_ideas | Gives plot ideas with a problem that can carry a story | topic? n? | chat | Default 8: who, wants, but, so, and the twist that is also the point.
+plot_hole_check | Finds holes in a plot | source | doc | Who knows what when, impossible timings, motives missing, rules of the world broken; the cheapest repair for each.
+character_builder | Builds a character with wants, contradictions and a voice | details? topic? | doc | Want, need, fear, lie believed, habit, how they talk with 5 sample lines, how they act when losing.
+world_builder | Builds a story world with rules and costs | topic | doc | One change from ours and its effects on food, money, law, love; what it costs; three conflicts that follow.
+poem_writer | Writes a poem in a chosen form | topic tone? length? | chat | Exact images, no forced rhyme, the turn near the end; then one line on the form.
+song_lyrics | Writes original song lyrics with structure | topic tone? language? | chat | Verse, pre, chorus, verse, bridge, chorus; singable vowels at line ends; a hook of at most 6 words; not in the words of any existing song.
+rap_verse | Writes an original rap verse with inside rhymes | topic tone? | chat | 16 bars, rhyme pattern marked, two punchlines, clean language.
+shayari_writer | Writes original sher or shayari | topic tone? language? | chat | 5 couplets, radif and qafiya kept, Devanagari and Roman; simple meaning in English.
+standup_bit | Writes a clean stand-up bit from everyday life | topic length? | chat | Premise, three laughs that build, callback; aim at situations, not at groups of people.
+comic_script | Writes a comic script panel by panel | topic length? | doc | Page, panel, picture, caption, speech under 20 words; a reveal at a page turn.
+short_film_script | Writes a short film script in proper format | topic length? budget? | doc | Scene headings, action you can see, little talk, few places and people; list of props and shots.
+skit_for_school | Writes a school skit everyone gets a part in | topic n? length? | doc | Roles for the given number, simple props, one clear message shown, stage directions, laughs.
+podcast_episode_plan | Plans a podcast episode with questions and flow | topic person? length? | doc | Cold open, 5 blocks with minutes, main questions with follow-ups, how to end; intro and outro text.
+shorts_scripts | Writes scripts for short vertical videos | topic n? | doc | Default 5, each under 40 seconds: first line, beats with cuts, last line that loops or lands; text on screen.
+voiceover_script | Turns a text into a voiceover with pauses and stress | source length? | doc | Spoken words, numbers written as said, [pause] and *stress* marks, length at 140 words a minute.
+story_for_bedtime | Writes a gentle bedtime story for a child | details? topic? | doc | Child's name if given, calm problem, kind solution, slower and slower, 500 words.
+riddle_maker | Makes original riddles with answers | topic? n? | chat | Default 10, fair and with one answer; a hint for each; answers at the end.
+pun_and_joke_maker | Makes clean jokes and puns on a theme | topic n? | chat | Default 12; short; none at the cost of a group; mark the best two.
+slogan_ideas | Makes slogans for a cause or product | topic audience? | chat | 15 in groups: plain, clever, rhyme, challenge; under 7 words; the best with why.
+hashtag_and_caption | Writes captions with a few useful tags | details tone? | chat | 5 captions with different first lines; 5 tags at most, exact rather than huge; one without tags.
+wedding_or_event_speech | Writes a speech for a family event | details length? | doc | One story from the facts given, one laugh, one true wish; easy to read aloud; no inside jokes that hurt.
+farewell_note | Writes a farewell note for a friend, teacher or team | person details? | chat | Two exact memories if given, what you keep from them, a door left open; 3 lengths.
+diary_to_memoir | Turns diary entries into a short memoir piece | source | doc | Keep the facts and voice, choose one thread, scenes over summary; ask before naming others.

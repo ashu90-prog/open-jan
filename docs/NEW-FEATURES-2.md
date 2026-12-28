@@ -1,0 +1,2365 @@
+# Second round, 23 December 2026: feelings, 1,014 features, 1,503 skills
+
+## Personality and window
+
+- A face on the dial: eyes follow the pointer, it blinks, click it to poke it. Mood comes from what really happens and fades.
+- Remembers wins, coming events and usual questions; greets you by them.
+- Good / Not right under each reply; it adjusts.
+- Drop or paste files on the window and pick what to do.
+- Settings, Jan's personality: tone, feelings on or off, check-ins, what it calls you.
+
+## Whole jobs (992) — one shared engine, each with its own instructions
+
+### school
+
+- **chapter story**: Retells a chapter as a story that carries every key fact
+- **chapter in one page**: Fits a whole chapter on one page
+- **chapter prerequisites**: Lists what must be known before starting a chapter, with a quick check for each
+- **hard parts of chapter**: Finds the parts of a chapter students get wrong and explains just those
+- **explain with analogies**: Explains a topic with three everyday analogies and says where each one breaks
+- **explain by questions**: Teaches a topic by asking questions, one leading to the next
+- **explain the formula**: Takes a formula apart: every symbol, unit, where it comes from and when it fails
+- **derive step by step**: Derives a result with the reason for every line
+- **compare two topics**: Compares two things that get mixed up
+- **topic timeline**: Lays a topic out as a dated timeline
+- **cause and effect chain**: Turns a topic into chains of causes and effects
+- **concept ladder**: Explains one idea at five depths from child to graduate
+- **wrong ideas about**: Lists common wrong beliefs about a topic and sets them right
+- **real life uses**: Shows where a school topic is used in real life and work
+- **history behind topic**: Tells how an idea was discovered and what people believed before
+- **diagram in words**: Describes a textbook diagram so that it can be drawn from memory
+- **explain this picture**: Explains a diagram, graph or picture from a book
+- **lecture to lesson**: Turns a class recording into a clean lesson
+- **video lesson notes**: Makes notes from a lesson video or its words
+- **missed class pack**: Catches you up on a missed class from a friend's notes or the chapter
+- **syllabus to checklist**: Breaks a syllabus into small tickable topics
+- **syllabus changes**: Compares two syllabuses and says what was added and removed
+- **book vs syllabus**: Checks which parts of a chapter are outside the syllabus
+- **two books merged**: Merges what two books say on one topic into one note
+- **notes gap check**: Compares your notes with the chapter and lists what is missing
+- **notes made shorter**: Halves your notes without losing a mark-worthy fact
+- **notes to table**: Turns notes full of facts into a table
+- **summary in hindi**: Summarises a chapter in simple Hindi with English terms kept
+- **bilingual glossary**: Makes a term list with English meaning and Hindi meaning
+- **read aloud script**: Rewrites a chapter so it can be listened to
+- **mcq set**: Makes multiple-choice questions whose wrong options are real mistakes
+- **assertion reason set**: Makes assertion and reason questions with explained answers
+- **case study questions**: Makes case-based questions from a chapter
+- **numericals set**: Makes solved numericals rising in difficulty
+- **numericals from chapter**: Makes numericals using only the formulas in a chapter
+- **fill blanks set**: Makes fill-in-the-blank sentences on the key words
+- **true false set**: Makes true or false statements with corrections
+- **match the columns**: Makes match-the-column exercises
+- **odd one out**: Makes odd-one-out questions with reasons
+- **name the following**: Makes one-word-answer questions the way boards ask them
+- **give reasons set**: Makes "give reasons" questions with marking points
+- **diagram questions**: Makes questions about the diagrams of a chapter
+- **graph questions**: Makes graph-reading and graph-drawing questions with data
+- **practical viva questions**: Makes viva questions for an experiment with good answers
+- **rapid fire round**: Makes a rapid-fire round for two people
+- **last minute questions**: Picks the questions most worth trying the night before
+- **questions from old papers**: Sorts old papers into topics and shows what repeats
+- **predict from pattern**: Says which topics are due from old papers, and how sure that is
+- **similar questions**: Makes new questions just like one you got wrong
+- **harder version**: Makes a question harder in three steps
+- **simpler version**: Makes simpler questions that lead up to a hard one
+- **open book questions**: Makes thinking questions that cannot be copied from the book
+- **timed drill sheet**: Makes a drill sheet with a time target for each part
+- **error spotting sheet**: Makes worked solutions with one hidden mistake each
+- **mixed revision sheet**: Mixes questions from several chapters so you must choose the method
+- **crossword clues**: Makes crossword clues and answers from a chapter
+- **quiz for friends**: Makes a fun quiz with rounds for a study group
+- **answer for marks**: Writes the answer an examiner wants for the marks given
+- **improve my answer**: Improves your own answer and shows what each change earns
+- **answer compared with model**: Compares your answer with the model answer point by point
+- **examiner view**: Explains how an examiner reads and marks a type of question
+- **command words**: Explains what words like define, state, explain and justify want
+- **exam day plan**: Plans the exam day from waking up to the last check of the paper
+- **paper strategy**: Decides the order and minutes for a paper
+- **revision night before**: Plans the last evening before an exam
+- **exam mistakes review**: Turns a marked paper into a repair plan
+- **marks lost table**: Lists every lost mark in a checked paper and why
+- **formula choice guide**: Shows which formula to use when
+- **topic priority**: Ranks chapters by marks gained per hour of study
+- **comeback plan**: Plans a recovery when far behind before exams
+- **subject switch plan**: Builds a week where subjects alternate well
+- **study from mistakes**: Turns a list of mistakes into a practice plan for the week
+- **teach back script**: Gives a script to teach a topic to someone and find your gaps
+- **study group plan**: Plans a study session for a group so that everyone works
+- **doubt list from chapter**: Lists the doubts a careful reader would have, with answers
+- **question for teacher**: Turns "I don't get it" into a clear question for the teacher
+- **textbook question answers**: Answers the questions at the end of a chapter from the chapter itself
+- **worksheet from photo**: Types a printed worksheet from a photo so that it can be edited
+- **solve worksheet with steps**: Works through a whole worksheet from a photo, showing how
+- **memory palace**: Builds a memory palace for a list
+- **memory story**: Links a list into one silly story to remember its order
+- **acronym ideas**: Suggests acronyms and sentences to remember a list
+- **cards from chapter**: Makes revision cards from a chapter and adds them to your deck
+- **cards from formulas**: Makes revision cards for every formula in a chapter
+- **cards from mistakes**: Makes revision cards from the mistakes in a checked paper
+- **cards from vocabulary**: Makes revision cards for the hard words in a text
+- **cards from dates**: Makes revision cards for dates and events
+- **cards from diagram**: Makes revision cards from a diagram in a photo
+- **project topic finder**: Finds school project topics that are doable and not worn out
+- **project report outline**: Lays out a school project report with what goes on each page
+- **science fair plan**: Plans a science fair project from question to stall
+- **lab report writer**: Writes up an experiment from your readings
+- **lab error analysis**: Finds what caused the error in an experiment
+- **experiment at home**: Suggests a safe experiment at home that shows an idea
+- **bibliography from links**: Writes a bibliography from links and book names
+- **presentation talk**: Writes what to say for each slide
+- **class seminar plan**: Plans a seminar you must give in class
+- **elective chooser**: Compares streams or subjects for next year against what you like
+- **college course compare**: Compares courses or colleges using their own pages
+- **entrance exam facts**: Gathers the current facts of an entrance exam
+- **scholarship finder**: Finds scholarships that fit and what each asks for
+- **olympiad plan**: Plans preparation for an olympiad from today's level
+
+### subjects
+
+- **maths two methods**: Solves a problem in two different ways and compares them
+- **maths hint only**: Gives hints for a problem without giving it away
+- **maths find my mistake**: Finds the first wrong line in your working
+- **maths word to equation**: Turns a word problem into equations
+- **maths proof writer**: Writes a clean proof and says what each step uses
+- **geometry construction steps**: Writes the steps of a ruler-and-compass construction
+- **maths topic map**: Shows how the topics of maths build on each other for a class
+- **statistics from marks**: Explains what a set of marks or scores really shows
+- **physics numerical coach**: Coaches a physics numerical: picture, data, principle, equation, check
+- **physics free body**: Describes the free-body diagram for a situation
+- **physics concept test**: Tests understanding of a physics idea with no sums
+- **circuit explained**: Explains a circuit from a picture or description
+- **ray diagram steps**: Gives the steps to draw a ray diagram for a case
+- **units and dimensions check**: Checks a formula or answer by its units
+- **chemistry reaction explained**: Explains a reaction: what happens to each atom, signs, uses
+- **chemistry equations sheet**: Collects all equations of a chapter on one sheet
+- **organic names practice**: Makes naming practice for organic compounds with answers
+- **salt analysis path**: Guides a salt analysis from the observations
+- **mole problem coach**: Coaches a mole-concept problem
+- **biology process steps**: Lays out a biological process in steps with where and why
+- **biology diagram labels**: Lists labels with functions for a biology diagram
+- **biology differences**: Makes the standard difference tables of a chapter
+- **disease fact sheet**: Makes a school fact sheet about a disease
+- **species profile**: Makes a profile of an animal or plant
+- **ecosystem web**: Builds a food web for a place and what happens if one part goes
+- **space topic explained**: Explains a space topic with sizes you can feel
+- **science news explained**: Explains a science news item: what is new and how sure
+- **earth science notes**: Makes geography notes with map work for a topic
+- **map work list**: Lists the places to mark on a map for a chapter with where each is
+- **computer program dry run**: Traces a program line by line in a table
+- **java program for school**: Writes a school Java program in board style with explanation
+- **algorithm in plain words**: Explains an algorithm with a hand-worked example
+- **flowchart in mermaid**: Makes a flowchart for a problem
+- **number system practice**: Makes number-system practice with worked answers
+- **poem explained**: Explains a poem line by line and as a whole
+- **poem appreciation**: Writes a critical appreciation of a poem
+- **story summary for exam**: Summarises a story or play the way exams need it
+- **character sketch**: Writes a character sketch with proof from the text
+- **theme with evidence**: Traces a theme through a text with quotations
+- **extract questions set**: Makes extract-based questions with answers from a story or play
+- **important quotations**: Picks the quotations worth learning from a text
+- **play scene modern**: Rewrites a scene in today's English beside the original
+- **compare two texts**: Compares two poems or stories for an essay
+- **essay planner**: Plans an essay: position, points, evidence, order
+- **essay opening options**: Writes five different openings for an essay
+- **descriptive essay**: Writes a descriptive piece with details for the senses
+- **narrative from picture**: Writes a story from a picture as language papers ask
+- **argument essay**: Writes a model argumentative essay for or against
+- **formal letter from points**: Writes a formal letter in board format from points
+- **informal letter from points**: Writes an informal letter in board format from points
+- **notice writer**: Writes a school notice inside the word limit
+- **email for school exam**: Writes the email question of a language paper
+- **school proposal writer**: Writes a proposal as the language paper asks
+- **report writer school**: Writes a report of an event as for a school magazine or newspaper
+- **comprehension from article**: Makes a comprehension passage with questions and answers
+- **summary word limit**: Writes a summary that fits an exact word limit
+- **grammar drill from mistakes**: Makes grammar practice from mistakes in your writing
+- **sentence transformation set**: Makes sentence transformation exercises with answers
+- **vocabulary in context**: Teaches the ten best words from a text
+- **word origins**: Tells the origin of words and how they are related
+- **hindi essay**: Writes a model Hindi essay on a topic
+- **hindi letter**: Writes a formal or informal Hindi letter in the right format
+- **hindi grammar practice**: Makes Hindi grammar practice with answers
+- **hindi text explained**: Explains a Hindi lesson or poem with meanings
+- **sanskrit passage help**: Explains a Sanskrit passage word by word
+- **translate with notes**: Translates a text and explains the choices that matter
+- **translation checked back**: Translates, then translates back to show what changed
+- **language lesson**: Makes a first or next lesson in a language
+- **language dialogue**: Writes a real-life dialogue in a language with help
+- **language sentence check**: Corrects sentences in a language you are learning and says why
+- **pronunciation coach**: Explains how to say hard words with sounds you know
+- **history event explained**: Explains a historical event: before, during, after, and why it matters
+- **history two sides**: Tells an event as two sides would tell it
+- **historical figure profile**: Makes a fair profile of a historical person
+- **primary source reader**: Helps read an old document: who, why, bias, meaning
+- **civics concept with case**: Explains a civics idea with an Indian case
+- **constitution article simple**: Explains an article of the Constitution in simple words
+- **geography case study**: Writes a case study of a place for a geography answer
+- **economics concept story**: Explains an economics idea through a small shop's story
+- **current affairs brief**: Briefs you on a current issue for a debate or interview
+- **gk quiz on**: Makes a general-knowledge quiz on a theme
+- **debate both sides**: Prepares both sides of a debate with replies
+- **debate rebuttals**: Writes quick replies to the arguments the other side will use
+- **speech for assembly**: Writes a school assembly speech
+- **speech for election**: Writes a school election speech with promises that can be kept
+- **anchor script**: Writes an anchor's script for a school event
+- **quiz host script**: Writes a quiz host's script with rounds and rules
+
+### writing
+
+- **complaint letter**: Writes a firm complaint that gets a result
+- **refund request**: Writes a refund request with the facts lined up
+- **follow up message**: Writes a follow-up that is not annoying
+- **apology note**: Writes a real apology
+- **thank you note**: Writes a thank-you that names what mattered
+- **invitation text**: Writes an invitation with everything guests need
+- **condolence message**: Writes a condolence message that is simple and kind
+- **congratulations message**: Writes congratulations that sound like you
+- **decline politely**: Says no kindly and clearly
+- **ask for favour**: Asks for a favour in a way that is easy to answer
+- **ask for extension**: Asks for more time with a plan
+- **difficult message**: Helps write a message you are afraid to send
+- **reply options**: Gives three ways to answer a message
+- **group message**: Writes a message for a group that people really read
+- **message to teacher**: Writes to a teacher respectfully and clearly
+- **message to landlord**: Writes to a landlord about a problem or request
+- **customer support ticket**: Writes a support ticket that gets solved first time
+- **email cold to expert**: Writes a short email to someone busy whose help you want
+- **introduction email**: Introduces two people to each other so both want to meet
+- **recommendation request**: Asks for a recommendation and makes it easy to write
+- **recommendation letter draft**: Drafts a recommendation letter from true facts
+- **resignation letter**: Writes a short, polite resignation or stepping-down letter
+- **permission letter**: Writes a permission request to a school, society or office
+- **police or bank report**: Writes a clear report for a police or bank complaint
+- **rti request**: Drafts a Right to Information request in India
+- **affidavit plain draft**: Drafts the text of a simple affidavit to show a notary
+- **minutes from notes**: Turns meeting notes into clean minutes
+- **meeting recording minutes**: Turns a meeting recording into minutes and actions
+- **standup update**: Turns rough notes into a short progress update
+- **weekly update email**: Writes a weekly update people like to read
+- **bad news message**: Tells people bad news honestly
+- **announcement post**: Writes an announcement in long, short and one-line forms
+- **faq from messages**: Turns real questions into an FAQ
+- **instructions for family**: Writes instructions someone who is not technical can follow
+- **house rules**: Writes fair rules for a shared room, house or group
+- **packing and handover note**: Writes a handover note so someone else can take over
+- **rewrite shorter**: Cuts a text by half and keeps the meaning
+- **rewrite clearer**: Rewrites a text so that it is understood the first time
+- **rewrite more formal**: Makes a text formal without making it stiff
+- **rewrite more friendly**: Makes a text warm and natural
+- **rewrite for child**: Rewrites a text for a ten-year-old
+- **rewrite for expert**: Rewrites a text for someone who knows the field
+- **rewrite as steps**: Turns a wall of text into numbered steps
+- **rewrite as dialogue**: Turns an explanation into a talk between two people
+- **rewrite without jargon**: Replaces jargon with plain words
+- **rewrite with evidence gaps**: Marks every claim in a text that needs proof
+- **tone check**: Tells how a message will come across before you send it
+- **argument check**: Checks the logic of a text
+- **structure check**: Shows the structure of a text and a better order
+- **read as reader**: Reads your text as its target reader and reacts line by line
+- **headline options**: Writes ten headlines for a text, each with a different angle
+- **title for project**: Finds a title for a book, project or channel
+- **opening lines**: Writes better first lines for a text
+- **ending options**: Writes better endings for a text
+- **simile and metaphor ideas**: Suggests fresh comparisons for something
+- **repetition finder**: Finds repeated words, ideas and sentence shapes in a text
+- **dialogue polish**: Makes story dialogue sound spoken
+- **show not tell**: Turns "he was sad" lines into scenes
+- **edit letter**: Gives an editor's letter on a draft: strengths, problems, order of work
+- **plagiarism risk check**: Points out passages that look copied or too close to common sources
+- **citation gaps**: Finds where a report needs a source
+- **glossary for text**: Adds a glossary to a report
+- **abstract writer**: Writes the abstract of a report or paper
+- **executive summary**: Writes a one-page summary for someone who decides
+- **report from notes**: Builds a proper report from rough notes
+- **blog post from notes**: Turns notes into a blog post in your voice
+- **article outline**: Outlines an article with what evidence each part needs
+- **how to guide**: Writes a how-to guide with checks after each step
+- **newsletter issue**: Writes one issue of a newsletter from links and notes
+- **interview to article**: Turns an interview into an article
+- **press release**: Writes a press release that a journalist could use
+- **product description**: Writes a product description from facts
+- **bio writer**: Writes your bio in three lengths
+- **personal statement**: Drafts a personal statement from your true stories
+- **sop draft**: Drafts a statement of purpose for a course
+- **story from idea**: Writes a short story from an idea
+- **story continue**: Continues a story in the same voice
+- **plot ideas**: Gives plot ideas with a problem that can carry a story
+- **plot hole check**: Finds holes in a plot
+- **character builder**: Builds a character with wants, contradictions and a voice
+- **world builder**: Builds a story world with rules and costs
+- **poem writer**: Writes a poem in a chosen form
+- **song lyrics**: Writes original song lyrics with structure
+- **rap verse**: Writes an original rap verse with inside rhymes
+- **shayari writer**: Writes original sher or shayari
+- **standup bit**: Writes a clean stand-up bit from everyday life
+- **comic script**: Writes a comic script panel by panel
+- **short film script**: Writes a short film script in proper format
+- **skit for school**: Writes a school skit everyone gets a part in
+- **podcast episode plan**: Plans a podcast episode with questions and flow
+- **shorts scripts**: Writes scripts for short vertical videos
+- **voiceover script**: Turns a text into a voiceover with pauses and stress
+- **story for bedtime**: Writes a gentle bedtime story for a child
+- **riddle maker**: Makes original riddles with answers
+- **pun and joke maker**: Makes clean jokes and puns on a theme
+- **slogan ideas**: Makes slogans for a cause or product
+- **hashtag and caption**: Writes captions with a few useful tags
+- **wedding or event speech**: Writes a speech for a family event
+- **farewell note**: Writes a farewell note for a friend, teacher or team
+- **diary to memoir**: Turns diary entries into a short memoir piece
+
+### startup
+
+- **startup idea test**: Tests a startup idea against the ways such ideas fail
+- **competitor scan**: Finds competitors and compares them from their own pages
+- **problem interviews script**: Writes interview questions that do not lead the person
+- **interview insights**: Pulls patterns out of customer interviews
+- **customer persona from data**: Builds a customer profile from real messages, not guesses
+- **jobs to be done**: Works out what customers really hire a product for
+- **value proposition options**: Writes value propositions and shows which claim each needs to prove
+- **first customers plan**: Plans how to get the first ten customers by hand
+- **mvp cutter**: Cuts a feature list down to the smallest thing worth using
+- **fake door test**: Designs a test of demand without building the product
+- **pricing options**: Suggests price structures and how to test them
+- **pivot options**: Lists ways to turn a struggling product using what works
+- **startup risks ranked**: Ranks what could kill a startup and what to do first
+- **business model page**: Fills a one-page business model with the weak boxes marked
+- **unit economics story**: Explains the money per customer from your numbers
+- **market size bottom up**: Sizes a market by counting buyers
+- **why now argument**: Finds what changed that makes an idea possible now
+- **partner ideas**: Finds partners who gain if you grow
+- **churn reasons**: Reads cancellation messages and says why people leave
+- **feature request sorter**: Sorts feature requests by the problem behind them
+- **roadmap from goals**: Turns goals into a roadmap of bets
+- **okr writer**: Writes objectives with results that can be measured
+- **founder week review**: Reviews a founder's week against what matters
+- **investor update**: Writes a monthly investor or mentor update
+- **pitch in one minute**: Writes a one-minute pitch and a ten-second one
+- **pitch deck text**: Writes the words for a ten-slide pitch deck
+- **pitch hard questions**: Lists the hardest investor questions with honest answers
+- **pitch critic**: Criticises a pitch the way a tired investor would
+- **grant application**: Answers a grant or accelerator form from your facts
+- **hackathon plan**: Plans a hackathon project hour by hour
+- **hackathon submission**: Writes the text of a hackathon submission
+- **demo script**: Writes a product demo script around one story
+- **cofounder questions**: Lists what cofounders must settle before starting
+- **advisor meeting prep**: Prepares a meeting with a mentor so it is not wasted
+- **business name ideas**: Finds business names and says how to check them
+- **startup story**: Writes the founder's story without exaggeration
+- **teen founder rules india**: Explains what a founder under 18 in India can and cannot do
+- **business registration guide**: Compares ways to register a business in India
+- **government schemes finder**: Finds government schemes for a business or student project
+- **standard operating procedure**: Writes the way a repeated job is done so anyone can do it
+- **hire or not**: Decides whether to hire, automate or drop a job
+- **job post writer**: Writes a job or internship post that gets the right people
+- **interview plan for hiring**: Plans fair interviews for a role
+- **onboarding plan teammate**: Plans the first two weeks of a new teammate
+- **postmortem writer**: Writes a blameless review of what went wrong
+- **crisis statement**: Writes a public statement when something went wrong
+- **community plan**: Plans a community around a product or topic
+- **event plan**: Plans an event from idea to clean-up
+- **sponsorship letter**: Writes a sponsorship request with what the sponsor gets
+- **survey designer**: Designs a survey whose answers can be trusted
+- **survey results read**: Reads survey answers and says what they do and do not show
+- **content calendar**: Makes a month of content built on a few real themes
+- **content from one piece**: Turns one article or video into posts for different places
+- **linkedin post**: Writes a LinkedIn post with one real point
+- **x thread**: Writes a thread that holds from first to last post
+- **reddit post**: Writes a post that fits a community's rules and is not an advert
+- **youtube titles and hooks**: Writes titles, thumbnails in words and first ten seconds for a video
+- **youtube description**: Writes a video description with chapters and links
+- **channel plan**: Plans a channel: for whom, what shows, how often
+- **seo page brief**: Writes a brief for a page that should rank
+- **keyword ideas**: Finds search phrases people really use for a topic
+- **website copy**: Writes the copy of a website page by page
+- **landing page review**: Reviews a landing page the way a new visitor sees it
+- **website first impression**: Looks at a picture of a page and says what a stranger would think
+- **ad copy variants**: Writes ad variants that test different reasons to buy
+- **email sequence**: Writes a welcome or sales email sequence
+- **win back email**: Writes an email to users who stopped coming
+- **launch plan**: Plans a launch in the weeks before, the day and the week after
+- **product hunt kit**: Writes the texts for a Product Hunt launch
+- **app store listing**: Writes an app store listing
+- **case study from customer**: Turns a customer's story into a case study
+- **testimonial request**: Asks for a testimonial with questions that give good answers
+- **social bio options**: Writes profile bios for each network within its limit
+- **brand voice guide**: Describes a brand's voice from texts you like
+- **brand basics**: Makes a simple brand guide: idea, voice, colours, type
+- **influencer message**: Writes to a creator you want to work with
+- **community reply bank**: Writes replies to common comments, kind and hostile
+- **trend to post**: Uses a trend to make a post that fits your product
+- **marketing with no money**: Lists ways to be found without spending
+- **personal brand plan**: Plans how to become known for one thing under your own name
+- **google me plan**: Plans what should appear when someone searches your name
+- **wikipedia ready check**: Says honestly whether something could have a Wikipedia page
+- **sales call plan**: Plans a sales call
+- **objection answers**: Writes honest answers to sales objections
+- **proposal writer**: Writes a proposal for a client
+- **quotation draft**: Writes a price quotation from line items
+- **scope of work**: Writes what is and is not part of a job
+- **freelance agreement draft**: Drafts a simple freelance agreement to discuss
+- **payment reminder**: Writes payment reminders from gentle to final
+- **client update**: Writes a client update that builds trust
+- **scope creep reply**: Answers a client who wants more for free
+- **negotiation plan**: Plans a negotiation
+- **supplier comparison**: Compares quotes from suppliers on the same basis
+- **inventory policy**: Works out when and how much to reorder
+- **shop checklists**: Makes opening, closing and weekly checklists for a small shop
+- **customer reply**: Answers an unhappy customer
+- **review reply**: Answers public reviews, good and bad
+- **support macros**: Writes a set of support answers for a product
+- **refund policy draft**: Drafts a clear refund policy
+- **terms draft**: Drafts simple terms of use for a small site or app
+- **process map**: Draws a process as steps with who does what
+- **bottleneck finder**: Finds what slows a process down
+- **automation ideas**: Finds what in your week could run by itself
+- **decision memo**: Writes a one-page memo for a decision
+- **meeting or email**: Says whether a meeting is needed and writes its replacement
+- **vendor risk check**: Checks what depends on one supplier or service
+- **kpi picker**: Picks the few numbers worth watching
+
+### code
+
+- **code explained line by line**: Explains a piece of code line by line for a learner
+- **code big picture**: Explains how a project is put together
+- **code read order**: Tells a newcomer which files to read and in what order
+- **code review deep**: Reviews code for real bugs, not style
+- **code review kind**: Reviews a beginner's code and teaches one thing
+- **diff review**: Reviews a change and says what could break
+- **code simplify**: Shows how to make code simpler with the same behaviour
+- **code smells**: Finds design problems worth fixing and those worth leaving
+- **edge cases**: Lists the inputs that would break a function
+- **security review code**: Reviews code for security holes with fixes
+- **performance review**: Finds what makes code slow and what to measure first
+- **memory leak hunt**: Finds what could keep growing in memory
+- **concurrency review**: Checks code for races and deadlocks
+- **sql review**: Reviews SQL for wrong results and slowness
+- **api review**: Reviews an API design before others depend on it
+- **database design review**: Reviews tables for problems that are costly to fix later
+- **accessibility code review**: Checks interface code for people using a keyboard or screen reader
+- **dependency choice**: Compares libraries for a job using current facts
+- **licence question**: Explains what an open-source licence lets you do in your case
+- **error explained**: Explains an error and gives the most likely fix first
+- **stack trace reader**: Reads a stack trace and points at the line that matters
+- **log story**: Tells what happened from a log file
+- **bug hunt plan**: Plans how to find a bug that comes and goes
+- **regression question**: Works out what change could have broken something
+- **works on my machine**: Lists why code works on one computer and not another
+- **config explained**: Explains a config file setting by setting
+- **regex builder**: Builds a regular expression with tests
+- **cron and schedule helper**: Turns words about time into a schedule and checks it
+- **terminal command builder**: Builds a command for a job and explains each part
+- **function writer**: Writes a function with tests from a description
+- **script writer**: Writes a small script for a repeated job
+- **class design**: Designs classes for a problem and says why
+- **tests for code**: Writes tests that would catch real mistakes
+- **test plan**: Plans what to test by hand before a release
+- **test data ideas**: Makes tricky test data for a form or function
+- **port code**: Rewrites code in another language in that language's own style
+- **modernise code**: Updates old code to today's way
+- **refactor plan**: Plans a big clean-up in small safe steps
+- **sql from words**: Writes SQL from a question and your tables
+- **schema from words**: Designs database tables from a description
+- **api design from words**: Designs an API from what clients need
+- **data model types**: Writes types for some data with the odd cases covered
+- **component writer**: Writes a UI component with states and keyboard use
+- **page from picture**: Writes HTML and CSS that looks like a picture
+- **sketch to app plan**: Turns a hand-drawn sketch into screens, data and tasks
+- **cli design**: Designs a command-line tool people enjoy
+- **webhook handler plan**: Plans a safe webhook receiver
+- **auth plan**: Plans sign-in for an app without rolling your own crypto
+- **payment flow plan**: Plans taking payments in India for a small product
+- **realtime plan**: Chooses between polling, server events and sockets
+- **offline plan**: Plans how an app should work without a connection
+- **error message rewriter**: Rewrites error messages so users know what to do
+- **ui text review**: Improves the words in an app
+- **commit history story**: Turns a commit list into a readable change story
+- **pull request text**: Writes a pull request description from a diff
+- **issue from complaint**: Turns a user's complaint into an issue developers can work on
+- **technical design doc**: Writes a design document for a change
+- **architecture decision**: Records an architecture decision
+- **architecture diagram text**: Draws a system from a description in Mermaid
+- **tech stack picker**: Picks a stack for a project and person
+- **project breakdown**: Breaks a software project into tasks of half a day
+- **build order**: Orders features so that something works every day
+- **code exercises**: Makes coding exercises on one idea with tests
+- **code kata from project**: Makes exercises out of your own project's code
+- **learn by reading code**: Picks an open project to learn from and a path through it
+- **programming concept**: Explains a programming idea with a bad and a good example
+- **compare languages for job**: Compares languages for one job
+- **interview coding coach**: Coaches a coding interview problem without spoiling it
+- **dsa topic plan**: Plans practice for one data-structure topic
+- **shell to script**: Turns commands you typed into a safe script
+- **readme review**: Checks a README the way a stranger would
+- **docs from code**: Writes user documentation from code
+- **api docs from code**: Writes API reference from route code
+- **comment cleaner**: Says which comments to delete, keep or write
+- **deploy checklist**: Writes a deploy checklist for a stack
+- **hosting chooser**: Compares hosting for a project with today's free limits
+- **domain and dns guide**: Explains the DNS records a setup needs
+- **incident first steps**: Gives first steps when a site or app is down
+- **monitoring plan**: Plans what to watch on a small service
+- **backup plan code**: Plans backups for a small service and how to test them
+- **cost cutter cloud**: Finds what makes a cloud bill high
+- **android app plan**: Plans a first Android app step by step
+- **browser extension plan**: Plans a browser extension with the fewest permissions
+- **game design doc**: Writes a one-page design for a small game
+- **game balance check**: Checks the numbers of a game for balance
+- **arduino project plan**: Plans an Arduino or ESP32 project
+- **raspberry pi project plan**: Plans a Raspberry Pi project
+- **prompt improver**: Rewrites a prompt and explains each change
+- **prompt from goal**: Writes a prompt for a job from scratch
+- **prompt test set**: Makes test inputs that show where a prompt fails
+- **system prompt review**: Reviews a system prompt for conflicts and holes
+- **ai output checker**: Checks an AI answer for claims that may be made up
+- **ai feature plan**: Plans an AI feature that is worth its cost
+- **rag plan**: Plans search over your own documents for an AI
+- **agent plan**: Plans an AI agent with the fewest tools
+- **eval plan**: Plans how to measure an AI feature
+- **dataset plan**: Plans a small dataset for training or testing
+- **model picker**: Compares AI models for a job using current pages
+- **ml paper explained**: Explains a machine-learning paper to a strong beginner
+- **ml experiment plan**: Plans one training experiment that answers one question
+- **notebook review**: Reviews a data or training notebook for mistakes
+- **chatbot personality**: Designs a chatbot's personality and limits
+- **ai policy for school**: Writes a fair AI-use rule for a class or club
+
+### research
+
+- **research report**: Researches a question on the web and writes a report with checked sources
+- **quick answer with sources**: Answers a question from the web in a few lines with sources
+- **fact check**: Checks a claim against several sources
+- **news digest**: Sums up the news on a topic from several outlets
+- **news article check**: Checks a news story for missing context and loaded words
+- **news for students**: Explains a news story with the background needed
+- **compare products live**: Compares products using current pages
+- **buying guide**: Works out what to look for before buying something
+- **product reviews digest**: Reads reviews and says what repeats
+- **person brief**: Prepares you to meet a public person
+- **company brief**: Prepares you on a company before a meeting or application
+- **place brief**: Tells what to know about a place before moving or visiting
+- **law question india**: Explains what Indian law says on an everyday question
+- **rights as consumer**: Explains your rights with a seller and what to do next
+- **health topic explained**: Explains a health topic from reliable pages
+- **technology explained**: Explains a new technology without the hype
+- **company annual report reader**: Reads an annual or money report and says what matters
+- **research paper reader**: Reads a research paper and explains it honestly
+- **papers compared**: Compares two papers that ask the same thing
+- **literature review start**: Starts a literature review from the web
+- **source quality check**: Rates how far sources can be trusted
+- **claim evidence map**: Maps claims to the evidence given for them in a text
+- **statistics reality check**: Checks whether a statistic means what it seems to
+- **graph reality check**: Checks a chart for tricks
+- **viral message check**: Checks a forwarded message before you pass it on
+- **job offer check**: Checks whether a job or internship offer is real
+- **shop or site check**: Checks whether a shop or site can be trusted
+- **myth busting**: Sorts popular beliefs on a topic into true and false
+- **history of thing**: Tells the history of an everyday thing
+- **how it is made**: Explains how something is made step by step
+- **how it works**: Explains how a device or system works
+- **future scenarios**: Writes three possible futures for a topic
+- **debate map**: Maps a public argument with the best case of each side
+- **book finder by mood**: Finds books that fit your mood and level
+- **course finder**: Finds free courses for a skill and ranks them
+- **video or book for topic**: Finds the best way to learn one topic: book, video or practice
+- **events and contests finder**: Finds contests and events you could enter
+- **grants for students**: Finds money and prizes for student projects
+- **visa and entry facts**: Collects entry rules for a trip from official pages
+- **price check**: Finds the usual price of something and whether an offer is good
+- **second hand check**: Prepares you to buy something used
+- **repair or replace**: Decides whether to repair or replace something
+- **alternatives to**: Finds alternatives to an app or product, free first
+- **open source finder**: Finds open-source projects for a job and checks they are alive
+- **acronym and term lookup**: Explains terms from a field as used in a text
+- **question storm**: Turns a topic into 25 good questions to research
+- **search strategy**: Plans how to find something hard to find
+- **opposite view**: Gives the strongest case against what you believe
+- **assumption finder**: Lists what a plan or text takes for granted
+- **summarise document**: Sums up a document: main points, then what you must do
+- **ask document**: Answers a question from a document and quotes the place
+- **ask folder**: Answers a question from all the documents in a folder
+- **compare meaning**: Compares two versions of a document by meaning, not letters
+- **contract explained**: Explains a contract in plain words with the risky parts first
+- **contract questions**: Lists what to ask before signing
+- **bill explained**: Explains a bill line by line and finds what to question
+- **bank letter explained**: Explains an official letter and what to do by when
+- **policy explained**: Explains an insurance or service policy
+- **privacy policy explained**: Says what a privacy policy lets a company do
+- **manual to quick card**: Turns a manual into a one-page card
+- **form filling help**: Explains each box of a form and what to write
+- **documents needed list**: Lists the papers needed for an application and in what form
+- **data from documents**: Pulls the same facts out of many documents into one table
+- **invoices to table**: Reads invoices into a table
+- **receipt reader**: Reads a receipt photo into items and amounts
+- **business card reader**: Reads a visiting card photo into contact details
+- **whiteboard to notes**: Turns a photo of a whiteboard into notes and tasks
+- **screenshot explained**: Explains what is on a screenshot and what to press
+- **chart to numbers**: Reads the numbers off a chart picture
+- **picture described**: Describes a picture for someone who cannot see it
+- **alt text writer**: Writes alt text for pictures on a page
+- **photo critique**: Gives honest advice on a photo you took
+- **handwriting check**: Says what makes handwriting hard to read and how to practise
+- **drawing feedback**: Gives kind and exact feedback on a drawing
+- **outfit from photo**: Suggests what goes with a piece of clothing in a photo
+- **plant from photo**: Says what a plant may be and what it seems to need
+- **object from photo**: Says what a thing in a photo is and what it is for
+- **menu reader**: Explains a restaurant menu from a photo
+- **label reader**: Explains a food or product label from a photo
+- **medicine label explained**: Reads a medicine label in plain words
+- **timetable from photo**: Turns a photo of a timetable into a table
+- **list from photo**: Turns a photo of a list into text you can tick
+- **sign translator**: Translates a sign or notice in a photo
+- **maths from photo typed**: Types the maths in a photo as clean text
+- **code from photo**: Types the code in a photo exactly
+
+### life
+
+- **budget from scratch**: Builds a first budget from what comes in and goes out
+- **spending review**: Reads your expenses and says where the money goes
+- **statement explained**: Explains a bank statement and points at odd entries
+- **saving plan**: Plans how to save for something
+- **money lesson**: Teaches one money idea with rupees you can picture
+- **investing basics**: Explains an investment type: how it earns, how it loses
+- **financial product check**: Checks a loan, card or policy for hidden costs
+- **tax basics for case**: Explains which Indian taxes may touch your case
+- **earn as student**: Finds honest ways to earn as a student with your skills
+- **price my work**: Works out what to charge for a piece of work
+- **split costs fairly**: Splits shared costs in a fair way
+- **gift budget plan**: Plans gifts for several people inside a budget
+- **big purchase wait**: Questions a purchase you are about to make
+- **subscription cleanup**: Decides which subscriptions to keep
+- **family money talk**: Prepares a talk with parents about money
+- **resume from facts**: Writes a one-page résumé from your facts
+- **resume review**: Reviews a résumé the way a recruiter reads it in 20 seconds
+- **resume for job**: Fits your résumé to a job without lying
+- **cover letter for job**: Writes a cover letter from your résumé for one job
+- **job description decoded**: Says what a job post really means
+- **interview answers**: Prepares answers to likely interview questions from your life
+- **mock interview questions**: Makes a mock interview for a role
+- **interview follow up**: Writes the message to send after an interview
+- **skills gap**: Compares your skills with what a role needs
+- **career paths from interests**: Suggests career paths from what you like doing
+- **day in the life**: Describes a working day in a job without glamour
+- **portfolio plan**: Plans a portfolio with projects that prove skill
+- **project case study**: Writes up one of your projects for a portfolio
+- **github profile text**: Writes a GitHub profile page
+- **linkedin profile text**: Writes your LinkedIn headline and about
+- **freelance profile**: Writes a freelance profile that gets a reply
+- **freelance bid**: Writes a bid for a posted project
+- **internship mail**: Writes to a company for an internship with no opening posted
+- **meeting new people lines**: Prepares you to talk to people at an event
+- **salary talk**: Prepares a talk about pay
+- **career decision**: Compares two offers or paths over five years
+- **skill in 30 days**: Plans thirty days to become useful at one skill
+- **meal plan week**: Plans a week of meals from what you like and have
+- **recipe from fridge**: Makes a recipe from what is in the kitchen
+- **fridge photo ideas**: Says what can be cooked from a photo of the fridge
+- **recipe scaled**: Changes a recipe to another number of people
+- **recipe simplified**: Makes a recipe simpler without spoiling it
+- **recipe healthier**: Makes a dish lighter while keeping its taste
+- **cooking timeline**: Times several dishes so that all are ready together
+- **grocery list from meals**: Makes a shopping list from a meal plan
+- **tiffin ideas**: Gives tiffin ideas that stay good till lunch
+- **cook first dish**: Teaches a first dish with every small step
+- **party menu**: Plans food for a party with amounts
+- **food substitutes**: Finds what to use instead of an ingredient
+- **leftovers plan**: Plans how to use leftovers safely
+- **cleaning plan**: Makes a cleaning plan for a home and the people in it
+- **declutter plan**: Plans clearing a room in short sessions
+- **stain help**: Says how to treat a stain on a material
+- **home repair guide**: Guides a small home repair and says when to stop
+- **room layout ideas**: Suggests how to arrange a room
+- **study corner plan**: Plans a study corner in a small home
+- **moving house plan**: Plans moving house by weeks
+- **home inventory from photos**: Lists what is in photos of a room for insurance
+- **garden plan**: Plans pots or a small garden for your weather
+- **pet care plan**: Plans daily care for a pet
+- **electricity saving plan**: Finds what uses most power at home
+- **water saving plan**: Plans saving water at home
+- **festival plan**: Plans a festival at home from lists to clean-up
+- **trip plan**: Plans a trip day by day with travel times
+- **packing for trip**: Makes a packing list for a trip
+- **day trip ideas**: Finds day trips near a place
+- **train and bus choice**: Compares ways to travel between two places
+- **trip budget**: Makes a trip budget
+- **travel phrases**: Makes a phrase sheet for a trip
+- **airport first time**: Walks a first-time flyer through the airport
+- **local customs**: Tells the customs that matter in a place
+- **travel safety brief**: Gives calm safety advice for a place
+- **travel story**: Turns trip notes into a story or post
+- **picnic or outing plan**: Plans an outing for friends or family
+- **school trip plan**: Plans a school trip with permissions and safety
+- **sleep reset plan**: Plans how to move sleep to a better time
+- **morning routine**: Builds a morning that fits your real time
+- **evening routine**: Builds an evening that closes the day
+- **habit design**: Designs one habit so that it sticks
+- **habit break plan**: Plans how to stop a habit
+- **screen time plan**: Plans a fair limit on phone and games
+- **exercise plan beginner**: Plans gentle exercise for a beginner at home
+- **desk stretch plan**: Makes a short stretch plan for people at desks
+- **sports practice plan**: Plans practice for a sport and level
+- **match analysis**: Learns from a match you played
+- **first aid card**: Makes a first-aid card for a home, trip or class
+- **doctor visit prep**: Prepares a visit to the doctor
+- **eye and posture plan**: Plans breaks and set-up for long screen days
+- **exam stress plan**: Makes a plan for calm in exam weeks
+- **worry sorter**: Sorts worries into act, plan and let be
+- **bad day repair**: Helps turn a bad day around a little
+- **gratitude letter**: Helps write a letter to someone who mattered to you
+- **self reflection questions**: Asks questions that help you think about a time in life
+- **year letter to self**: Helps write a letter to yourself one year ahead
+
+### people thinking
+
+- **hard talk prep**: Prepares a hard conversation
+- **friend fight repair**: Helps repair a fight with a friend
+- **say no scripts**: Gives ways to say no in situations you name
+- **bully plan**: Makes a plan for dealing with a bully
+- **peer pressure answers**: Gives answers when friends push you to do something
+- **parents permission plan**: Plans how to ask parents for something important
+- **explain to parents**: Explains something from your world to parents
+- **explain to grandparents**: Explains a phone or internet thing to grandparents
+- **gift for person**: Finds gifts that fit one person
+- **birthday plan**: Plans a birthday that fits the person
+- **conversation starters**: Gives openers for a person or place
+- **small talk practice**: Practises small talk with sample lines
+- **team conflict help**: Helps settle a conflict in a team
+- **delegate task**: Writes a hand-over of a task to someone
+- **feedback to give**: Writes honest feedback someone can use
+- **feedback received**: Helps make sense of criticism you got
+- **praise that is real**: Writes praise that names the exact thing
+- **club plan**: Plans a new school club
+- **team roles**: Shares work in a team by strength and time
+- **volunteer plan**: Plans useful volunteer work near you
+- **fundraiser plan**: Plans a small fundraiser
+- **awareness campaign**: Plans an awareness campaign at school
+- **petition writer**: Writes a petition
+- **civic complaint**: Writes a complaint to a city office
+- **apology public**: Writes a public apology that takes responsibility
+- **boundary message**: Writes a message that sets a limit
+- **long distance friend plan**: Keeps a friendship alive from afar
+- **new school plan**: Plans the first weeks at a new school
+- **family tree questions**: Makes questions for elders about family history
+- **family story writer**: Writes a family story from an interview
+- **cultural event brief**: Explains a festival or ceremony to a guest
+- **roommate agreement**: Writes a fair agreement for people living together
+- **decision help**: Works through a decision with you
+- **premortem**: Imagines a plan has failed and says why
+- **second opinion**: Gives an independent second view on a plan or answer
+- **idea expander**: Takes one idea in ten directions
+- **idea judge**: Scores ideas by your own measures
+- **problem reframe**: Restates a problem in six ways that open new answers
+- **root cause**: Digs for the root cause of a problem
+- **first principles**: Rebuilds a problem from what is certainly true
+- **trade off table**: Shows what each option costs you
+- **regret check**: Looks at a choice from ten minutes, ten months and ten years away
+- **bias check**: Finds the thinking traps in a decision
+- **estimate anything**: Makes a rough estimate with shown steps
+- **rule of thumb maker**: Makes simple rules for choices you make often
+- **risk list**: Lists risks of a plan with what to do
+- **if then plans**: Writes if-then plans for the obstacles you expect
+- **goal from wish**: Turns a wish into a goal that can be reached
+- **weekly plan from mess**: Turns a messy list into a week
+- **priority sort**: Sorts a list by what matters
+- **time audit**: Reads how you spent a day and finds hours
+- **stuck unsticker**: Gets you moving when you are stuck
+- **procrastination help**: Finds why you put something off and gets it started
+- **focus session plan**: Plans one deep session
+- **learning plan skill**: Plans how to learn a skill from zero
+- **learning from failure**: Turns a failure into something useful
+- **values finder**: Helps find what matters to you
+- **strengths from stories**: Finds strengths in things you did
+- **mental model apply**: Applies three thinking tools to your problem
+- **negotiate with yourself**: Settles an argument between two wishes
+- **explain my thinking**: Turns messy thoughts into a clear position
+- **brainstorm partner**: Brainstorms with you and builds on your ideas
+- **name the feeling**: Helps put a feeling into words
+- **thought experiment**: Makes a thought experiment on a question
+- **ethics question**: Looks at a moral question from several sides
+- **philosophy idea**: Explains a philosophical idea with a modern example
+- **interview a figure**: Writes an imagined interview with a historical person from known views
+- **puzzle maker**: Makes logic puzzles with one solution
+- **lateral puzzles**: Makes lateral-thinking puzzles
+- **my open loops**: Finds everything you left open
+- **my month story**: Writes your month as a short story
+- **my priorities now**: Says what deserves your next hour
+- **my patterns**: Finds patterns in your records you may not see
+- **my next seven days**: Lays out the next seven days from your tasks and events
+- **my progress letter**: Writes you a letter about how far you have come
+- **my exam battle plan**: Builds your exam plan from your own subjects, tests and homework
+- **my reading next**: Picks what to read next from what you saved and liked
+- **my money month**: Tells the story of your money this month
+- **my people to write**: Suggests whom to write to and what to say
+- **my goals check**: Checks your goals against what you did
+- **my day script**: Writes your day hour by hour
+- **my wins list**: Collects your wins for a résumé or a low day
+- **my worries answered**: Answers a worry with facts from your own records
+- **my decisions review**: Looks back at decisions you wrote down
+- **my ideas revived**: Digs out old ideas worth another look
+- **my learning gaps**: Finds what to revise from your mistakes and cards
+- **my birthday messages**: Writes messages for birthdays coming up
+- **my year in numbers**: Sums up your year in numbers and moments
+- **lesson plan**: Plans a lesson with a check that it worked
+- **teach sibling**: Plans how to teach a younger child a topic
+- **activity for class**: Makes a class activity that teaches an idea
+- **worksheet for child**: Makes a worksheet for a younger child
+- **rubric maker**: Makes a marking rubric
+- **report card comments**: Writes report card comments from facts
+- **parent meeting prep**: Prepares a parent-teacher meeting
+- **quiz from family photo**: Makes a family quiz from facts you give
+- **child question answer**: Answers a child's big question honestly at their level
+- **story that teaches**: Writes a story for a child that carries one idea
+- **indoor games**: Gives indoor games for the children you have
+- **screen free day**: Plans a day without screens for a family
+- **homework help for parent**: Tells a parent how to help with homework without doing it
+- **tutor plan**: Plans tutoring sessions for someone
+- **class rules poster**: Writes class or club rules for a poster
+
+### making
+
+- **image prompt writer**: Writes prompts for an image generator
+- **logo brief**: Writes a logo brief with six directions
+- **poster text and layout**: Plans a poster: words, order, layout
+- **colour palette for**: Picks colours for a project with reasons
+- **font pairing**: Picks free fonts that go together
+- **infographic plan**: Plans an infographic from facts
+- **slide design review**: Reviews slides from a picture
+- **ui critique**: Reviews an app screen from a picture
+- **user flow map**: Maps the steps a user takes and where they drop
+- **wireframe in text**: Draws a screen as a text wireframe
+- **design system small**: Writes a small design system
+- **icon ideas**: Gives ideas for icons
+- **presentation story**: Plans the story of a presentation
+- **photo shoot plan**: Plans a photo shoot with what you have
+- **video shoot plan**: Plans a video shoot with a phone
+- **video edit plan**: Plans how to cut footage you describe
+- **thumbnail ideas**: Gives thumbnail ideas for a video
+- **room poster quote**: Makes original lines for a wall or notebook
+- **craft project**: Plans a craft project from things at home
+- **greeting card design**: Designs a greeting card
+- **costume plan**: Plans a costume from clothes at home
+- **decoration plan**: Plans decorations for a room or event
+- **3d print idea check**: Checks a 3D-print idea before printing
+- **diy electronics idea**: Finds electronics projects for the parts you have
+- **woodwork plan**: Plans a simple wood project
+- **sewing repair guide**: Guides a clothing repair by hand
+- **upcycle ideas**: Gives new uses for things you would throw away
+- **hobby finder**: Finds a hobby that fits your time, money and mood
+- **music practice plan**: Plans music practice for an instrument and level
+- **song meaning**: Explains what a song is about without quoting it at length
+- **chord progression ideas**: Gives chord progressions for a mood
+- **learn a song plan**: Plans how to learn a song
+- **movie night picker**: Picks films for a group
+- **series or book like**: Finds books, films or games like one you loved
+- **film analysis**: Analyses a film: story, picture, sound, meaning
+- **game strategy coach**: Coaches strategy for a game
+- **chess position ideas**: Explains plans in a chess opening or position
+- **game night plan**: Plans a game night
+- **party games**: Gives party games for a group
+- **treasure hunt maker**: Makes a treasure hunt with clues
+- **escape room at home**: Designs an escape room at home
+- **murder mystery party**: Writes a clean mystery party game
+- **rpg adventure**: Writes a one-evening role-playing adventure
+- **rpg character**: Builds a role-playing character with a past
+- **text adventure**: Writes a text adventure with choices
+- **trivia night**: Makes a trivia night
+- **birding or nature walk**: Plans a nature walk with things to look for
+- **stargazing plan**: Plans a night of looking at the sky
+- **collection catalogue**: Makes a catalogue of a collection
+- **diy magic trick**: Teaches a magic trick with a script
+- **origami steps**: Explains a paper fold in words
+- **drawing lesson**: Gives a drawing lesson on one skill
+- **photography challenge**: Makes a photo challenge
+- **writing challenge**: Makes a writing challenge
+- **language challenge**: Makes a language challenge for a month
+- **workout game**: Turns exercise into a game
+- **fan theory**: Builds a fan theory from what a story shows
+- **debate for fun**: Argues a silly question seriously
+- **roast my idea**: Roasts an idea with humour, then helps it
+- **daily challenge**: Sets one small challenge for today
+- **data story**: Tells the story in a table of data
+- **data questions**: Lists what a data set could answer
+- **data dictionary**: Describes every column of a data set
+- **data quality report**: Checks a data set for trouble
+- **chart chooser**: Picks the right chart for a message
+- **chart caption**: Writes a title and caption for a chart
+- **label text rows**: Sorts texts into groups you name
+- **group text rows**: Finds natural groups in many short texts
+- **sentiment of texts**: Rates the feeling in reviews or comments
+- **clean names and places**: Makes names, cities or products uniform
+- **extract facts table**: Pulls facts out of messy text into columns you name
+- **spreadsheet formula helper**: Writes a spreadsheet formula and explains it
+- **spreadsheet design**: Designs a spreadsheet for a job
+- **experiment result reader**: Says what an experiment's numbers mean
+- **forecast reasoning**: Reasons about where a number is going
+- **survey to charts plan**: Plans the charts for survey results
+- **government service guide**: Walks through a government service step by step
+- **aadhaar pan passport help**: Explains steps for an ID paper change or application
+- **train ticket rules**: Explains railway rules for your case
+- **online fraud steps**: Tells what to do right after an online fraud
+- **lost phone steps**: Tells what to do when a phone is lost
+- **social account hacked**: Gets a hacked account back
+- **rent agreement check**: Checks a rent agreement for unfair terms
+- **housing society letter**: Writes to a housing society
+- **exam form mistake letter**: Writes to fix a mistake in an exam form or certificate
+- **school transfer letter**: Writes a transfer or bonafide certificate request
+- **bank letter writer**: Writes a letter to a bank
+- **courier or shop complaint**: Writes to a delivery or online shop about a problem
+- **electricity or water complaint**: Writes a complaint to a utility
+- **notice translation family**: Rewrites an official notice in simple Hindi for the family
+- **wedding card text**: Writes the text of an invitation card
+- **election facts**: Explains how voting works and how to check facts
+- **local guide for guest**: Makes a guide for a guest in your city
+
+### more
+
+- **book chapter by chapter**: Sums up a book or long text chapter by chapter
+- **book in ten ideas**: Pulls the ten ideas worth keeping from a book
+- **book review writer**: Writes a book review from your opinions
+- **book club questions**: Makes discussion questions for a book
+- **reading guide**: Makes a guide for reading a hard text
+- **article to actions**: Turns an article into things to do
+- **article vs article**: Compares two articles on one topic
+- **long thread summary**: Sums up a long chat or mail thread
+- **newsletter digest**: Turns several newsletters or pages into one short read
+- **quotes collection**: Collects the lines worth keeping from a text by theme
+- **reading level change**: Rewrites a text for a chosen reading level
+- **book to presentation**: Turns a book or chapter into a talk
+- **sequel ideas**: Imagines what happens after a story ends
+- **story from other view**: Retells a story from another character's view
+- **fable modern**: Retells a fable or myth in today's world
+- **moral from story**: Discusses what a story teaches, with two readings
+- **flash lesson**: Teaches one thing in five minutes
+- **course from topic**: Builds a small course with lessons and checks
+- **course from document**: Turns a manual or book into a course
+- **placement test**: Makes a test that finds your level in a topic
+- **spaced plan**: Plans when to review what you just learned
+- **skill tree**: Draws a skill as a tree from beginner to expert
+- **analogy bank**: Makes a bank of comparisons for a subject
+- **explain symbols**: Explains the symbols and notation in a text
+- **prerequisite test**: Checks whether you are ready for a course or chapter
+- **study method picker**: Picks the study methods that fit a subject and person
+- **note style picker**: Shows one topic in four styles of notes
+- **exam answers compared**: Shows the same answer at three mark levels
+- **feynman check**: Checks your own explanation for gaps
+- **learning journal reply**: Answers your learning journal entry like a mentor
+- **concept connections**: Finds links between two topics you study
+- **everyday science question**: Answers a "why does it" question about daily life
+- **invention challenge**: Sets an invention challenge from a real problem
+- **robotics project plan**: Plans a school robot project
+- **maker shopping list**: Lists parts for a build with what can be swapped
+- **study abroad facts**: Collects facts for studying in a country
+- **career talk questions**: Makes questions for someone in a job you like
+- **inbox sorter**: Sorts pasted mails into reply, do, read and drop
+- **email thread reply**: Writes the reply to a mail thread
+- **email shorter**: Cuts a mail so that the ask is seen first
+- **email subject lines**: Writes subject lines for a mail
+- **email in hindi english**: Writes a message in natural Hinglish or Hindi
+- **chat tone softener**: Makes a sharp chat message calmer without losing the point
+- **message firmness**: Makes a weak message firmer without being rude
+- **unanswered message plan**: Decides what to do when someone does not reply
+- **voice note to message**: Turns a rambling voice note into a clear message
+- **announcement to faq**: Turns an announcement into questions people will ask
+- **meeting invite text**: Writes a meeting invite worth accepting
+- **chase group work**: Writes to teammates who are late with their part
+- **event reminder set**: Writes the reminders before an event
+- **feedback form text**: Writes a short feedback form for an event or product
+- **file names scheme**: Designs a naming scheme for your files
+- **folder design**: Designs folders for a person or project
+- **document template maker**: Turns a finished document into a template
+- **checklist from document**: Turns a long document into a checklist
+- **rules from document**: Pulls every rule and limit out of a document
+- **dates from document**: Pulls every date and deadline out of a document
+- **people from document**: Lists the people in a document and their part in it
+- **numbers from document**: Lists the figures in a document and what they mean
+- **risks from document**: Finds the risks in a plan or contract
+- **questions document leaves**: Lists what a document does not answer
+- **document for two readers**: Splits a document into a short part for deciders and details for doers
+- **document consistency check**: Finds places where a document contradicts itself
+- **merge drafts**: Joins two drafts of the same text into the better one
+- **meeting question list**: Prepares questions for a meeting from its papers
+- **project plan doc**: Writes a project plan for something small
+- **project status from notes**: Writes a status report from scattered notes
+- **work estimate**: Estimates how long a job will take
+- **retrospective plan**: Runs a look-back meeting after a project
+- **tool comparison own use**: Compares apps for how you work
+- **workspace reset**: Plans a one-hour clean-up of your computer life
+- **notes system design**: Designs a notes system you will keep using
+- **second brain question**: Asks your own notes folder a question and joins the answers
+- **climate topic brief**: Explains a climate or environment topic fairly
+- **carbon footprint talk**: Goes through your carbon footprint and what matters
+- **waste sorting guide**: Tells how to sort and get rid of items
+- **local problem project**: Turns a local problem into a student project
+- **animal help first steps**: Tells what to do for a hurt animal
+- **disaster ready plan**: Makes a family plan for floods, quakes, fire or heat
+- **country compare**: Compares two countries fairly on what you name
+- **world topic background**: Gives the background to a conflict or world issue
+- **invention impact**: Weighs what an invention changed, good and bad
+- **plan with me**: Plans something with you by asking the three questions that matter
+- **pep talk**: Gives a short talk before something hard
+- **celebrate win**: Celebrates a win properly
+- **calm down guide**: Helps you settle in two minutes
+- **honest feedback**: Tells you honestly what I think of your work
+- **devils advocate**: Argues against you until your plan is stronger
+- **rubber duck**: Listens to a problem and asks the next right question
+- **accountability check**: Checks in on something you promised yourself
+- **surprise me**: Tells you one thing you will be glad to know
+- **teach me something today**: Teaches a small useful thing made for you
+- **question of the day**: Asks you one good question for today
+- **bored now**: Gives you something good to do right now
+- **reward ideas**: Gives rewards for finished work that cost little
+- **write like me**: Writes something new in your own style from samples
+- **my style guide**: Describes how you write, from samples
+- **reply like me**: Answers a message the way you would
+- **interview me**: Interviews you about a topic to pull out what you know
+- **debate me**: Takes the other side in a debate with you
+- **quiz me on life**: Makes a playful quiz about yourself to share with friends
+- **three futures of me**: Sketches three honest futures from what you do now
+- **website plan**: Plans a website: pages, words, order of work
+- **app idea to spec**: Turns an app idea into a short specification
+- **api error explained**: Explains an error from an API and what to change
+- **git mess help**: Gets you out of a git mess safely
+- **environment setup guide**: Writes a setup guide for a project on a fresh PC
+- **code to blog**: Turns a piece of code or project into a blog post
+- **open source first issue**: Prepares a first contribution to a project
+- **code quiz**: Makes a quiz from a piece of code
+- **sql practice**: Makes SQL practice on a small story
+- **linux windows translate**: Translates commands between Linux and Windows
+- **network problem coach**: Finds a network problem step by step
+- **pc buying advice**: Picks computer parts or a laptop for your use
+- **app permission explained**: Explains whether an app needs the permissions it asks for
+- **password plan family**: Plans safe passwords and recovery for a family
+- **iot idea check**: Checks a smart-home idea for safety and sense
+- **tech glossary for**: Explains the tech words of a field to a newcomer
+
+## Skills written for Jan (1,218)
+
+
+### Cooking: Indian
+
+- **cook-dal-tadka**: How to cook dal tadka at home, with the points that make or spoil it.
+- **cook-rajma**: How to cook rajma at home, with the points that make or spoil it.
+- **cook-chole**: How to cook chole at home, with the points that make or spoil it.
+- **cook-aloo-gobi**: How to cook aloo gobi at home, with the points that make or spoil it.
+- **cook-palak-paneer**: How to cook palak paneer at home, with the points that make or spoil it.
+- **cook-paneer-butter-masala**: How to cook paneer butter masala at home, with the points that make or spoil it.
+- **cook-kadhi**: How to cook kadhi pakora at home, with the points that make or spoil it.
+- **cook-sambar**: How to cook sambar at home, with the points that make or spoil it.
+- **cook-rasam**: How to cook rasam at home, with the points that make or spoil it.
+- **cook-idli**: How to cook soft idli at home, with the points that make or spoil it.
+- **cook-dosa**: How to cook crisp dosa at home, with the points that make or spoil it.
+- **cook-upma**: How to cook upma at home, with the points that make or spoil it.
+- **cook-poha**: How to cook poha at home, with the points that make or spoil it.
+- **cook-khichdi**: How to cook khichdi at home, with the points that make or spoil it.
+- **cook-jeera-rice**: How to cook fluffy rice and jeera rice at home, with the points that make or spoil it.
+- **cook-veg-biryani**: How to cook vegetable biryani at home, with the points that make or spoil it.
+- **cook-chicken-curry**: How to cook chicken curry at home, with the points that make or spoil it.
+- **cook-egg-curry**: How to cook egg curry at home, with the points that make or spoil it.
+- **cook-chapati**: How to cook soft chapati at home, with the points that make or spoil it.
+- **cook-paratha**: How to cook stuffed paratha at home, with the points that make or spoil it.
+- **cook-puri**: How to cook puri at home, with the points that make or spoil it.
+- **cook-samosa**: How to cook samosa at home, with the points that make or spoil it.
+- **cook-pakora**: How to cook pakora at home, with the points that make or spoil it.
+- **cook-dhokla**: How to cook dhokla at home, with the points that make or spoil it.
+- **cook-pav-bhaji**: How to cook pav bhaji at home, with the points that make or spoil it.
+- **cook-vada-pav**: How to cook vada pav at home, with the points that make or spoil it.
+- **cook-chaat**: How to cook bhel and chaat at home, with the points that make or spoil it.
+- **cook-raita**: How to cook raita at home, with the points that make or spoil it.
+- **cook-chutney-green**: How to cook green chutney at home, with the points that make or spoil it.
+- **cook-kheer**: How to cook kheer at home, with the points that make or spoil it.
+- **cook-gulab-jamun**: How to cook gulab jamun at home, with the points that make or spoil it.
+- **cook-halwa**: How to cook sooji halwa at home, with the points that make or spoil it.
+- **cook-ladoo**: How to cook besan ladoo at home, with the points that make or spoil it.
+- **cook-lassi-chaas**: How to cook lassi and chaas at home, with the points that make or spoil it.
+- **cook-masala-chai**: How to cook masala chai at home, with the points that make or spoil it.
+- **cook-pickle-quick**: How to cook quick pickle at home, with the points that make or spoil it.
+
+### Cooking: world
+
+- **cook-pasta-tomato**: How to cook pasta with tomato sauce with simple things, and what goes wrong most.
+- **cook-white-sauce-pasta**: How to cook white sauce pasta with simple things, and what goes wrong most.
+- **cook-pizza-home**: How to cook pizza at home with simple things, and what goes wrong most.
+- **cook-fried-rice**: How to cook fried rice with simple things, and what goes wrong most.
+- **cook-noodles-veg**: How to cook vegetable noodles with simple things, and what goes wrong most.
+- **cook-manchurian**: How to cook vegetable manchurian with simple things, and what goes wrong most.
+- **cook-pancakes**: How to cook pancakes with simple things, and what goes wrong most.
+- **cook-french-toast**: How to cook french toast with simple things, and what goes wrong most.
+- **cook-omelette**: How to cook omelette with simple things, and what goes wrong most.
+- **cook-boiled-eggs**: How to cook boiled eggs with simple things, and what goes wrong most.
+- **cook-sandwich-grilled**: How to cook grilled sandwich with simple things, and what goes wrong most.
+- **cook-burger-veg**: How to cook veg burger with simple things, and what goes wrong most.
+- **cook-soup-tomato**: How to cook tomato soup with simple things, and what goes wrong most.
+- **cook-sweet-corn-soup**: How to cook sweet corn soup with simple things, and what goes wrong most.
+- **cook-salad-that-fills**: How to cook a salad that fills you with simple things, and what goes wrong most.
+- **cook-wraps-tacos**: How to cook wraps and tacos with simple things, and what goes wrong most.
+- **cook-hummus**: How to cook hummus with simple things, and what goes wrong most.
+- **cook-chocolate-cake**: How to cook chocolate cake with simple things, and what goes wrong most.
+- **cook-mug-cake**: How to cook mug cake with simple things, and what goes wrong most.
+- **cook-cookies**: How to cook cookies with simple things, and what goes wrong most.
+- **cook-brownies**: How to cook brownies with simple things, and what goes wrong most.
+- **cook-bread-basic**: How to cook basic bread with simple things, and what goes wrong most.
+- **cook-ice-cream-no-machine**: How to cook ice cream without a machine with simple things, and what goes wrong most.
+- **cook-smoothie**: How to cook smoothies with simple things, and what goes wrong most.
+- **cook-popcorn**: How to cook popcorn in a pot with simple things, and what goes wrong most.
+- **cook-roast-potatoes**: How to cook crisp potatoes with simple things, and what goes wrong most.
+- **cook-tofu-crisp**: How to cook crisp tofu with simple things, and what goes wrong most.
+- **cook-mashed-potato**: How to cook mashed potato with simple things, and what goes wrong most.
+- **cook-knife-skills**: How to cook cutting vegetables safely with simple things, and what goes wrong most.
+- **cook-spice-order**: How to cook when each spice goes in with simple things, and what goes wrong most.
+- **cook-fix-too-salty**: How to cook a dish that is too salty, sour or hot with simple things, and what goes wrong most.
+- **cook-pressure-cooker**: How to cook using a pressure cooker safely with simple things, and what goes wrong most.
+- **cook-microwave**: How to cook using a microwave well with simple things, and what goes wrong most.
+- **cook-air-fryer**: How to cook air fryer cooking with simple things, and what goes wrong most.
+- **cook-freeze-food**: How to cook freezing food well with simple things, and what goes wrong most.
+- **cook-for-ten**: How to cook cooking for ten or more people with simple things, and what goes wrong most.
+
+### Class 11 and 12: Physics
+
+- **p12-units-errors**: Understand and solve questions on errors and significant figures.
+- **p12-vectors**: Understand and solve questions on vectors in physics.
+- **p12-projectile**: Understand and solve questions on projectile motion.
+- **p12-friction**: Understand and solve questions on friction.
+- **p12-circular**: Understand and solve questions on circular motion with banking and loops.
+- **p12-energy-collisions**: Understand and solve questions on work, energy and collisions.
+- **p12-rotation-inertia**: Understand and solve questions on moment of inertia and rolling.
+- **p12-gravitation**: Understand and solve questions on gravitation and satellites.
+- **p12-elasticity**: Understand and solve questions on elasticity and Young's modulus.
+- **p12-fluids**: Understand and solve questions on fluids and Bernoulli.
+- **p12-surface-tension**: Understand and solve questions on surface tension and capillarity.
+- **p12-viscosity**: Understand and solve questions on viscosity and terminal velocity.
+- **p12-thermal**: Understand and solve questions on thermal expansion and heat transfer.
+- **p12-thermodynamics**: Understand and solve questions on thermodynamics and PV diagrams.
+- **p12-kinetic-theory**: Understand and solve questions on kinetic theory of gases.
+- **p12-shm**: Understand and solve questions on simple harmonic motion.
+- **p12-waves-strings**: Understand and solve questions on waves, strings and pipes.
+- **p12-doppler-beats**: Understand and solve questions on beats and the Doppler effect.
+- **p12-electrostatics-field**: Understand and solve questions on electric field and Gauss's law.
+- **p12-potential-capacitor**: Understand and solve questions on potential and capacitors.
+- **p12-current-kirchhoff**: Understand and solve questions on current electricity and Kirchhoff.
+- **p12-magnetism-moving**: Understand and solve questions on moving charges in magnetic fields.
+- **p12-magnetic-materials**: Understand and solve questions on magnets and magnetic materials.
+- **p12-emi**: Understand and solve questions on electromagnetic induction.
+- **p12-ac-circuits**: Understand and solve questions on AC circuits and resonance.
+- **p12-em-waves**: Understand and solve questions on electromagnetic waves.
+- **p12-ray-optics**: Understand and solve questions on lenses, prisms and instruments.
+- **p12-wave-optics**: Understand and solve questions on interference and diffraction.
+- **p12-photoelectric**: Understand and solve questions on photoelectric effect.
+- **p12-atoms-nuclei**: Understand and solve questions on atoms and nuclei.
+- **p12-semiconductors**: Understand and solve questions on semiconductors and logic gates.
+- **p12-experiments**: Understand and solve questions on physics practicals with graphs.
+
+### Class 11 and 12: Chemistry
+
+- **c12-mole-stoich**: Understand and solve questions on stoichiometry and limiting reagent.
+- **c12-atomic-structure**: Understand and solve questions on atomic structure and quantum numbers.
+- **c12-periodicity**: Understand and solve questions on periodic trends and their exceptions.
+- **c12-bonding-vsepr**: Understand and solve questions on shapes and hybridisation.
+- **c12-thermochem**: Understand and solve questions on thermochemistry.
+- **c12-equilibrium**: Understand and solve questions on chemical equilibrium.
+- **c12-ionic-eq**: Understand and solve questions on acids, buffers and solubility.
+- **c12-redox**: Understand and solve questions on balancing redox reactions.
+- **c12-electrochem**: Understand and solve questions on electrochemistry.
+- **c12-kinetics**: Understand and solve questions on chemical kinetics.
+- **c12-solutions**: Understand and solve questions on solutions and colligative properties.
+- **c12-solid-surface**: Understand and solve questions on surface chemistry and colloids.
+- **c12-s-block**: Understand and solve questions on s-block elements.
+- **c12-p-block**: Understand and solve questions on p-block elements.
+- **c12-d-block**: Understand and solve questions on d and f-block elements.
+- **c12-coordination**: Understand and solve questions on coordination compounds.
+- **c12-goc**: Understand and solve questions on organic basics: acidity, stability, effects.
+- **c12-isomerism**: Understand and solve questions on isomerism.
+- **c12-hydrocarbons**: Understand and solve questions on hydrocarbons and their reactions.
+- **c12-aromatic-directing**: Understand and solve questions on directing effects on benzene.
+- **c12-haloalkanes**: Understand and solve questions on haloalkanes SN1 SN2.
+- **c12-alcohols-phenols**: Understand and solve questions on alcohols, phenols and ethers.
+- **c12-carbonyls**: Understand and solve questions on aldehydes and ketones.
+- **c12-acids-derivatives**: Understand and solve questions on carboxylic acids and derivatives.
+- **c12-amines**: Understand and solve questions on amines and diazonium salts.
+- **c12-biomolecules**: Understand and solve questions on biomolecules for chemistry.
+- **c12-conversions**: Understand and solve questions on organic conversions.
+- **c12-inorganic-memory**: Understand and solve questions on learning inorganic chemistry.
+- **c12-practical-titration**: Understand and solve questions on titration and salt analysis practicals.
+
+### Class 11 and 12: Biology
+
+- **b12-classification**: Learn and answer questions on biological classification.
+- **b12-plant-kingdom**: Learn and answer questions on plant kingdom and life cycles.
+- **b12-animal-kingdom**: Learn and answer questions on animal phyla.
+- **b12-morphology-anatomy**: Learn and answer questions on plant morphology and anatomy.
+- **b12-cell-organelles**: Learn and answer questions on cell structure and organelles.
+- **b12-cell-cycle**: Learn and answer questions on cell cycle and meiosis.
+- **b12-photosynthesis-deep**: Learn and answer questions on photosynthesis light and dark reactions.
+- **b12-respiration**: Learn and answer questions on respiration pathway.
+- **b12-plant-hormones**: Learn and answer questions on plant hormones and growth.
+- **b12-digestion**: Learn and answer questions on digestion and absorption.
+- **b12-breathing**: Learn and answer questions on breathing and gas exchange.
+- **b12-circulation-ecg**: Learn and answer questions on circulation, cardiac cycle and ECG.
+- **b12-kidney**: Learn and answer questions on kidney and urine formation.
+- **b12-muscle-skeleton**: Learn and answer questions on muscles and joints.
+- **b12-neural**: Learn and answer questions on nerve impulse and brain.
+- **b12-hormones-human**: Learn and answer questions on human hormones.
+- **b12-reproduction-plants**: Learn and answer questions on reproduction in flowering plants.
+- **b12-reproduction-human**: Learn and answer questions on human reproduction for exams.
+- **b12-genetics-ratios**: Learn and answer questions on genetics problems.
+- **b12-molecular**: Learn and answer questions on DNA, transcription and translation.
+- **b12-evolution**: Learn and answer questions on evolution.
+- **b12-health-immunity**: Learn and answer questions on human health and immunity.
+- **b12-biotech**: Learn and answer questions on biotechnology tools and uses.
+- **b12-ecology-population**: Learn and answer questions on ecology and populations.
+- **b12-biodiversity**: Learn and answer questions on biodiversity and conservation.
+- **b12-diagrams-score**: Learn and answer questions on biology diagrams that score.
+
+### Class 11 and 12: Maths
+
+- **m12-sets-relations**: Solve sets and relations questions with the right method first.
+- **m12-functions-types**: Solve functions one-one and onto questions with the right method first.
+- **m12-inverse-trig**: Solve inverse trigonometry questions with the right method first.
+- **m12-trig-equations**: Solve trigonometric equations questions with the right method first.
+- **m12-complex-geometry**: Solve complex numbers as points questions with the right method first.
+- **m12-quadratic-roots**: Solve location of roots questions with the right method first.
+- **m12-sequences**: Solve sequences and series questions with the right method first.
+- **m12-permutations**: Solve permutations and combinations questions with the right method first.
+- **m12-binomial**: Solve binomial theorem questions with the right method first.
+- **m12-straight-lines**: Solve straight lines questions with the right method first.
+- **m12-circles-coordinate**: Solve circles in coordinate geometry questions with the right method first.
+- **m12-parabola-ellipse**: Solve parabola, ellipse and hyperbola questions with the right method first.
+- **m12-limits**: Solve limits questions with the right method first.
+- **m12-continuity**: Solve continuity and differentiability questions with the right method first.
+- **m12-derivatives**: Solve differentiation techniques questions with the right method first.
+- **m12-aod**: Solve maxima, minima and tangents questions with the right method first.
+- **m12-integration**: Solve integration methods questions with the right method first.
+- **m12-definite-integrals**: Solve definite integrals questions with the right method first.
+- **m12-area-curves**: Solve area under curves questions with the right method first.
+- **m12-diff-equations**: Solve differential equations questions with the right method first.
+- **m12-vectors**: Solve vectors questions with the right method first.
+- **m12-3d-geometry**: Solve three dimensional geometry questions with the right method first.
+- **m12-matrices**: Solve matrices and determinants questions with the right method first.
+- **m12-probability**: Solve probability and Bayes questions with the right method first.
+- **m12-lpp**: Solve linear programming questions with the right method first.
+- **m12-statistics**: Solve mean deviation and variance questions with the right method first.
+- **m12-induction-logic**: Solve proof methods questions with the right method first.
+- **m12-calc-speed**: Solve fast accurate calculation in exams questions with the right method first.
+
+### Class 9 to 12: Commerce and computer
+
+- **co-accounting-equation**: Learn the accounting equation and journal rules for class and exams.
+- **co-ledger-trial**: Learn ledger and trial balance for class and exams.
+- **co-bank-reconciliation**: Learn bank reconciliation for class and exams.
+- **co-depreciation**: Learn depreciation for class and exams.
+- **co-final-accounts**: Learn final accounts with adjustments for class and exams.
+- **co-partnership**: Learn partnership accounts for class and exams.
+- **co-ratio-analysis**: Learn ratio analysis for class and exams.
+- **co-cash-flow**: Learn cash flow statement for class and exams.
+- **co-demand-supply**: Learn demand, supply and elasticity for class and exams.
+- **co-cost-revenue**: Learn cost and revenue curves for class and exams.
+- **co-national-income**: Learn national income sums for class and exams.
+- **co-money-banking**: Learn money, banks and the RBI for class and exams.
+- **co-business-forms**: Learn forms of business for class and exams.
+- **co-marketing-mgmt**: Learn management principles and marketing for class and exams.
+- **co-python-class**: Learn class 11 and 12 Python for class and exams.
+- **co-python-files-csv**: Learn Python file handling for boards for class and exams.
+- **co-sql-boards**: Learn SQL for board exams for class and exams.
+- **co-networks-boards**: Learn computer networks for boards for class and exams.
+- **co-stack-boards**: Learn stacks in Python for boards for class and exams.
+- **co-boolean**: Learn boolean algebra and K-maps for class and exams.
+- **co-java-boards-strings**: Learn Java string programs for boards for class and exams.
+- **co-java-recursion**: Learn recursion in Java for class and exams.
+- **co-java-linked-list**: Learn linked lists and trees for ISC for class and exams.
+- **co-psychology**: Learn psychology class 11 and 12 for class and exams.
+- **co-political-science**: Learn political science answers for class and exams.
+- **co-sociology-history**: Learn long history and sociology answers for class and exams.
+- **co-geography-12**: Learn class 12 geography maps and graphs for class and exams.
+- **co-english-12**: Learn class 12 literature answers for class and exams.
+
+### Python in practice
+
+- **py-list-comprehension**: Use list comprehensions in Python correctly.
+- **py-dict-patterns**: Use dictionaries in Python correctly.
+- **py-sets**: Use sets in Python correctly.
+- **py-strings-format**: Use string formatting in Python correctly.
+- **py-file-reading**: Use reading and writing files in Python correctly.
+- **py-csv-module**: Use the csv module in Python correctly.
+- **py-json-module**: Use JSON files in Python correctly.
+- **py-datetime**: Use dates and times in Python correctly.
+- **py-pathlib**: Use pathlib in Python correctly.
+- **py-exceptions**: Use exceptions in Python correctly.
+- **py-logging**: Use logging in Python correctly.
+- **py-argparse**: Use command-line arguments in Python correctly.
+- **py-dataclasses**: Use dataclasses in Python correctly.
+- **py-type-hints**: Use type hints in Python correctly.
+- **py-classes-when**: Use classes and when to use them in Python correctly.
+- **py-decorators**: Use decorators in Python correctly.
+- **py-generators**: Use generators in Python correctly.
+- **py-context-managers**: Use context managers in Python correctly.
+- **py-functools-itertools**: Use itertools and functools in Python correctly.
+- **py-regex**: Use regular expressions in Python correctly.
+- **py-asyncio**: Use asyncio in Python correctly.
+- **py-threading-processes**: Use threads and processes in Python correctly.
+- **py-subprocess**: Use running other programs in Python correctly.
+- **py-requests**: Use web requests in Python correctly.
+- **py-beautifulsoup**: Use reading web pages with BeautifulSoup in Python correctly.
+- **py-playwright**: Use browser automation with Playwright in Python correctly.
+- **py-pandas-start**: Use pandas first steps in Python correctly.
+- **py-pandas-groupby**: Use pandas groupby in Python correctly.
+- **py-pandas-merge**: Use joining tables in pandas in Python correctly.
+- **py-pandas-dates**: Use time series in pandas in Python correctly.
+- **py-pandas-slow**: Use slow pandas code in Python correctly.
+- **py-numpy**: Use NumPy arrays in Python correctly.
+- **py-matplotlib**: Use charts with matplotlib in Python correctly.
+- **py-openpyxl**: Use Excel files with openpyxl in Python correctly.
+- **py-docx-python**: Use Word files from Python in Python correctly.
+- **py-pdf-python**: Use PDFs in Python in Python correctly.
+- **py-pillow**: Use pictures with Pillow in Python correctly.
+- **py-sqlite3**: Use SQLite from Python in Python correctly.
+- **py-sqlalchemy**: Use SQLAlchemy in Python correctly.
+- **py-pytest**: Use pytest in Python correctly.
+- **py-mocking**: Use mocking in tests in Python correctly.
+- **py-venv-uv**: Use virtual environments and uv in Python correctly.
+- **py-packaging-cli**: Use making an installable tool in Python correctly.
+- **py-pyinstaller**: Use turning Python into an exe in Python correctly.
+- **py-tkinter**: Use small windows with tkinter in Python correctly.
+- **py-streamlit**: Use quick apps with Streamlit in Python correctly.
+- **py-turtle**: Use drawing with turtle in Python correctly.
+- **py-pygame**: Use games with pygame in Python correctly.
+- **py-random-seeded**: Use random numbers in Python correctly.
+- **py-floating-money**: Use money and decimals in Python correctly.
+- **py-recursion**: Use recursion in Python correctly.
+- **py-sorting**: Use sorting in Python correctly.
+- **py-debugging**: Use debugging in Python correctly.
+- **py-profile**: Use finding slow code in Python correctly.
+- **py-mutable-default**: Use surprising mutable behaviour in Python correctly.
+- **py-import-structure**: Use project structure and imports in Python correctly.
+- **py-env-secrets**: Use secrets in Python projects in Python correctly.
+- **py-schedule-jobs**: Use scheduled Python jobs in Python correctly.
+- **py-email-send**: Use sending mail from Python in Python correctly.
+- **py-telegram-bot-python**: Use Telegram bots in Python in Python correctly.
+- **py-discord-bot**: Use Discord bots in Python in Python correctly.
+- **py-ocr**: Use reading text from pictures in Python in Python correctly.
+- **py-opencv**: Use OpenCV first steps in Python correctly.
+- **py-face-safe**: Use face features in photos done responsibly in Python correctly.
+
+### JavaScript and the web
+
+- **js-arrays-map-filter**: Handle array methods map, filter and reduce the right way.
+- **js-objects-spread**: Handle objects and spread the right way.
+- **js-promises**: Handle promises and async await the right way.
+- **js-dom-events**: Handle DOM events and delegation the right way.
+- **js-forms**: Handle forms in the browser the right way.
+- **js-fetch-errors**: Handle fetch and its errors the right way.
+- **js-localstorage**: Handle local storage the right way.
+- **js-indexeddb**: Handle IndexedDB the right way.
+- **js-modules**: Handle JavaScript modules the right way.
+- **js-this-closures**: Handle this and closures the right way.
+- **js-dates**: Handle dates in JavaScript the right way.
+- **js-numbers-format**: Handle showing numbers and money the right way.
+- **js-debounce-throttle**: Handle debounce and throttle the right way.
+- **js-timers**: Handle timers and animation loops the right way.
+- **js-clipboard-share**: Handle copy and share buttons the right way.
+- **js-drag-drop**: Handle drag and drop the right way.
+- **js-file-upload**: Handle file upload in the page the right way.
+- **js-canvas**: Handle drawing on canvas the right way.
+- **js-svg**: Handle SVG in pages the right way.
+- **js-websocket**: Handle live updates with WebSocket the right way.
+- **js-service-worker**: Handle service workers the right way.
+- **js-web-workers**: Handle web workers the right way.
+- **js-typescript-start**: Handle TypeScript from JavaScript the right way.
+- **js-ts-generics**: Handle TypeScript generics the right way.
+- **js-zod**: Handle checking data with Zod the right way.
+- **js-react-hooks**: Handle React hooks the right way.
+- **js-react-forms**: Handle forms in React the right way.
+- **js-react-context**: Handle sharing state in React the right way.
+- **js-react-router**: Handle routes in React the right way.
+- **js-next-data**: Handle loading data in Next.js the right way.
+- **js-next-deploy**: Handle deploying a Next.js site the right way.
+- **js-express-errors**: Handle errors and safety in Express the right way.
+- **js-node-files**: Handle files in Node the right way.
+- **js-node-env**: Handle Node versions and scripts the right way.
+- **js-vitest-testing**: Handle unit tests with Vitest the right way.
+- **js-playwright-e2e**: Handle end-to-end tests with Playwright the right way.
+- **js-chrome-extension-mv3**: Handle Chrome extension Manifest V3 the right way.
+- **js-chart-js**: Handle charts with Chart.js the right way.
+- **js-leaflet-map**: Handle maps with Leaflet the right way.
+- **js-threejs-basics**: Handle first 3D scene the right way.
+
+### CSS in practice
+
+- **css-flexbox**: Build flexbox rows and columns with CSS that holds on every screen.
+- **css-grid-cards**: Build a card grid with CSS that holds on every screen.
+- **css-sticky-header**: Build a sticky header with CSS that holds on every screen.
+- **css-modal**: Build a dialog with CSS that holds on every screen.
+- **css-dropdown-menu**: Build a menu with CSS that holds on every screen.
+- **css-forms-style**: Build good-looking forms with CSS that holds on every screen.
+- **css-buttons**: Build buttons with all states with CSS that holds on every screen.
+- **css-typography**: Build readable text with CSS that holds on every screen.
+- **css-colour-system**: Build colours with variables with CSS that holds on every screen.
+- **css-container-queries**: Build container queries with CSS that holds on every screen.
+- **css-animations-kind**: Build animations that feel right with CSS that holds on every screen.
+- **css-scroll-snap**: Build carousels with scroll snap with CSS that holds on every screen.
+- **css-images-fit**: Build images that never jump with CSS that holds on every screen.
+- **css-tables-mobile**: Build tables on phones with CSS that holds on every screen.
+- **css-print**: Build print styles with CSS that holds on every screen.
+- **css-layers-z-index**: Build z-index problems with CSS that holds on every screen.
+- **css-has-selector**: Build the :has selector with CSS that holds on every screen.
+- **css-masonry-gallery**: Build a photo gallery with CSS that holds on every screen.
+- **css-text-overflow**: Build cutting long text with CSS that holds on every screen.
+- **css-loader-skeleton**: Build loading skeletons with CSS that holds on every screen.
+
+### Git, databases and servers
+
+- **gd-git-branching**: Handle git branches safely, step by step.
+- **gd-git-rebase**: Handle git rebase safely, step by step.
+- **gd-git-stash**: Handle git stash safely, step by step.
+- **gd-git-reflog**: Handle finding lost git work safely, step by step.
+- **gd-git-large-files**: Handle large files in git safely, step by step.
+- **gd-git-commit-messages**: Handle commit messages safely, step by step.
+- **gd-github-actions**: Handle GitHub Actions safely, step by step.
+- **gd-github-pages**: Handle GitHub Pages safely, step by step.
+- **gd-github-issues-project**: Handle issues and boards safely, step by step.
+- **gd-postgres-indexes**: Handle database indexes safely, step by step.
+- **gd-postgres-transactions**: Handle database transactions safely, step by step.
+- **gd-sql-joins**: Handle SQL joins safely, step by step.
+- **gd-sql-window**: Handle SQL window functions safely, step by step.
+- **gd-sql-dates**: Handle dates in SQL safely, step by step.
+- **gd-sql-null**: Handle null in SQL safely, step by step.
+- **gd-sql-duplicates**: Handle removing duplicates in SQL safely, step by step.
+- **gd-db-design-many**: Handle many-to-many tables safely, step by step.
+- **gd-db-backup-restore**: Handle database backup and restore safely, step by step.
+- **gd-mongodb-model**: Handle MongoDB documents safely, step by step.
+- **gd-redis-use**: Handle Redis safely, step by step.
+- **gd-supabase-rls**: Handle row level security in Supabase safely, step by step.
+- **gd-firebase-rules**: Handle Firebase rules safely, step by step.
+- **gd-docker-compose**: Handle Docker Compose safely, step by step.
+- **gd-dockerfile-small**: Handle small Docker images safely, step by step.
+- **gd-nginx-proxy**: Handle Nginx as a proxy safely, step by step.
+- **gd-https-letsencrypt**: Handle HTTPS certificates safely, step by step.
+- **gd-ssh-keys**: Handle SSH keys safely, step by step.
+- **gd-linux-server-start**: Handle the first hour on a Linux server safely, step by step.
+- **gd-linux-disk-full**: Handle a full disk on Linux safely, step by step.
+- **gd-linux-permissions**: Handle Linux permissions safely, step by step.
+- **gd-systemd-service**: Handle a systemd service safely, step by step.
+- **gd-cron-jobs**: Handle cron jobs safely, step by step.
+- **gd-termux-android**: Handle Termux on Android safely, step by step.
+- **gd-api-rest-status**: Handle right HTTP status codes safely, step by step.
+- **gd-api-pagination**: Handle paging an API safely, step by step.
+- **gd-api-keys-safe**: Handle API keys safely, step by step.
+- **gd-jwt-sessions**: Handle sessions and tokens safely, step by step.
+- **gd-password-hashing**: Handle storing passwords safely, step by step.
+- **gd-rate-limiting**: Handle rate limiting safely, step by step.
+- **gd-queue-worker**: Handle work queues safely, step by step.
+- **gd-feature-flags**: Handle feature flags safely, step by step.
+- **gd-regression-first**: Handle fixing a bug with a test first safely, step by step.
+- **gd-monolith-first**: Handle a simple architecture first safely, step by step.
+- **gd-load-basics**: Handle how much traffic a small server takes safely, step by step.
+- **gd-cdn-cache-headers**: Handle cache headers safely, step by step.
+- **gd-dns-records**: Handle DNS records safely, step by step.
+- **gd-cloudflare-setup**: Handle a site behind Cloudflare safely, step by step.
+
+### Other languages and tools
+
+- **ol-c-pointers**: Start with pointers in C and avoid the first traps.
+- **ol-c-strings**: Start with strings in C and avoid the first traps.
+- **ol-cpp-stl**: Start with the C++ standard library and avoid the first traps.
+- **ol-cpp-smart-pointers**: Start with memory in modern C++ and avoid the first traps.
+- **ol-java-collections**: Start with Java collections and avoid the first traps.
+- **ol-java-streams**: Start with Java streams and avoid the first traps.
+- **ol-java-exceptions**: Start with exceptions in Java and avoid the first traps.
+- **ol-kotlin-basics**: Start with Kotlin and avoid the first traps.
+- **ol-dart-flutter**: Start with Flutter and avoid the first traps.
+- **ol-swift-basics**: Start with Swift and avoid the first traps.
+- **ol-go-basics**: Start with Go and avoid the first traps.
+- **ol-rust-ownership**: Start with Rust ownership and avoid the first traps.
+- **ol-php-basics**: Start with PHP and avoid the first traps.
+- **ol-csharp-basics**: Start with C# and avoid the first traps.
+- **ol-r-basics**: Start with R for statistics and avoid the first traps.
+- **ol-matlab-octave**: Start with MATLAB and Octave and avoid the first traps.
+- **ol-scratch-games**: Start with Scratch games for beginners and avoid the first traps.
+- **ol-arduino-code**: Start with Arduino code and avoid the first traps.
+- **ol-micropython**: Start with MicroPython on ESP32 and avoid the first traps.
+- **ol-verilog-basics**: Start with digital logic in Verilog and avoid the first traps.
+- **ol-latex**: Start with LaTeX documents and avoid the first traps.
+- **ol-markdown**: Start with Markdown and avoid the first traps.
+- **ol-mermaid**: Start with diagrams with Mermaid and avoid the first traps.
+- **ol-vscode-setup**: Start with VS Code and avoid the first traps.
+- **ol-vim-survive**: Start with Vim enough to survive and avoid the first traps.
+- **ol-postman-test**: Start with testing an API by hand and avoid the first traps.
+- **ol-figma-start**: Start with Figma and avoid the first traps.
+- **ol-canva-good**: Start with designs in Canva that look good and avoid the first traps.
+- **ol-blender-donut**: Start with first week in Blender and avoid the first traps.
+- **ol-obs-recording**: Start with recording and streaming with OBS and avoid the first traps.
+- **ol-davinci**: Start with editing in DaVinci Resolve and avoid the first traps.
+- **ol-capcut**: Start with short videos in CapCut and avoid the first traps.
+- **ol-audacity**: Start with cleaning sound in Audacity and avoid the first traps.
+- **ol-photoshop-basics**: Start with photo editing with layers and avoid the first traps.
+- **ol-inkscape-vector**: Start with vector drawing in Inkscape and avoid the first traps.
+- **ol-obsidian-use**: Start with Obsidian and avoid the first traps.
+- **ol-notion-use**: Start with Notion and avoid the first traps.
+- **ol-anki-use**: Start with Anki and avoid the first traps.
+- **ol-discord-server**: Start with a Discord server and avoid the first traps.
+- **ol-whatsapp-groups**: Start with WhatsApp groups that work and avoid the first traps.
+
+### Windows and everyday software
+
+- **wn-screenshot-ways**: Get take screenshots done on a Windows PC.
+- **wn-shortcut-keys**: Get use the best Windows shortcuts done on a Windows PC.
+- **wn-virtual-desktops**: Get use virtual desktops done on a Windows PC.
+- **wn-split-screen**: Get split the screen done on a Windows PC.
+- **wn-clipboard-history**: Get turn on clipboard history done on a Windows PC.
+- **wn-find-files-fast**: Get find files fast done on a Windows PC.
+- **wn-uninstall-clean**: Get uninstall programs cleanly done on a Windows PC.
+- **wn-startup-clean**: Get speed up the start of Windows done on a Windows PC.
+- **wn-task-manager**: Get read Task Manager done on a Windows PC.
+- **wn-safe-mode**: Get start in safe mode done on a Windows PC.
+- **wn-restore-point**: Get make and use restore points done on a Windows PC.
+- **wn-reset-pc**: Get reset a PC without losing work done on a Windows PC.
+- **wn-bitlocker-key**: Get find the BitLocker recovery key done on a Windows PC.
+- **wn-user-accounts**: Get set up accounts for a family done on a Windows PC.
+- **wn-parental-controls**: Get set limits for a child's PC done on a Windows PC.
+- **wn-default-browser**: Get change default apps done on a Windows PC.
+- **wn-printer-add**: Get add a network printer done on a Windows PC.
+- **wn-scan-document**: Get scan papers with a phone or printer done on a Windows PC.
+- **wn-external-monitor**: Get set up a second screen done on a Windows PC.
+- **wn-refresh-rate**: Get set the refresh rate done on a Windows PC.
+- **wn-hdr-colours**: Get fix washed-out colours done on a Windows PC.
+- **wn-touchpad-gestures**: Get use touchpad gestures done on a Windows PC.
+- **wn-battery-report**: Get read a battery report done on a Windows PC.
+- **wn-sleep-hibernate**: Get choose sleep or hibernate done on a Windows PC.
+- **wn-airplane-bluetooth**: Get pair Bluetooth things done on a Windows PC.
+- **wn-usb-boot**: Get make a bootable USB done on a Windows PC.
+- **wn-dual-boot**: Get run Linux beside Windows done on a Windows PC.
+- **wn-partition**: Get resize disk partitions done on a Windows PC.
+- **wn-external-drive**: Get look after external drives done on a Windows PC.
+- **wn-onedrive-tame**: Get tame OneDrive done on a Windows PC.
+- **wn-downloads-safe**: Get check a downloaded file done on a Windows PC.
+- **wn-windows-sandbox**: Get use Windows Sandbox done on a Windows PC.
+- **wn-hosts-block**: Get block sites on a PC done on a Windows PC.
+- **wn-remote-desktop**: Get use a PC from afar done on a Windows PC.
+- **wn-wifi-share**: Get share internet from a PC done on a Windows PC.
+- **wn-metered**: Get save data on Windows done on a Windows PC.
+- **wn-mic-quality**: Get make a microphone sound good done on a Windows PC.
+- **wn-webcam-look**: Get look good on a webcam done on a Windows PC.
+- **wn-video-call-ready**: Get get ready for a video call done on a Windows PC.
+- **wn-screen-share-safe**: Get share a screen safely done on a Windows PC.
+- **wn-gaming-fps-win**: Get get smoother games done on a Windows PC.
+- **wn-steam-library**: Get manage a game library done on a Windows PC.
+- **wn-emoji-symbols**: Get type symbols and emoji done on a Windows PC.
+- **wn-hindi-typing**: Get type in Hindi done on a Windows PC.
+- **wn-text-expander**: Get expand short text into long done on a Windows PC.
+- **wn-pdf-sign**: Get sign a PDF done on a Windows PC.
+- **wn-zip-password**: Get lock files in an archive done on a Windows PC.
+- **wn-old-software**: Get run old programs done on a Windows PC.
+- **wn-fonts-install**: Get install fonts done on a Windows PC.
+- **wn-dark-mode-schedule**: Get switch dark mode by time done on a Windows PC.
+- **wn-event-viewer**: Get read Event Viewer done on a Windows PC.
+- **wn-blue-light-eyes**: Get set screens for tired eyes done on a Windows PC.
+- **wn-keyboard-stuck**: Get fix keyboard trouble done on a Windows PC.
+- **wn-mouse-double**: Get fix a mouse that double-clicks done on a Windows PC.
+- **wn-touch-screen-fix**: Get fix a touch screen done on a Windows PC.
+- **wn-date-time-wrong**: Get fix a wrong clock done on a Windows PC.
+- **wn-certificate-error**: Get understand certificate warnings done on a Windows PC.
+- **wn-store-app-stuck**: Get fix the Microsoft Store done on a Windows PC.
+- **wn-winget**: Get install programs with winget done on a Windows PC.
+- **wn-powertoys**: Get get good use of PowerToys done on a Windows PC.
+
+### Excel and Sheets
+
+- **xl-xlookup**: Use XLOOKUP in Excel or Google Sheets.
+- **xl-index-match**: Use INDEX and MATCH in Excel or Google Sheets.
+- **xl-sumifs-countifs**: Use SUMIFS and COUNTIFS in Excel or Google Sheets.
+- **xl-if-nested**: Use IF, IFS and nested logic in Excel or Google Sheets.
+- **xl-filter-sort-unique**: Use FILTER, SORT and UNIQUE in Excel or Google Sheets.
+- **xl-text-split**: Use splitting text in Excel or Google Sheets.
+- **xl-text-join**: Use joining text and dates in Excel or Google Sheets.
+- **xl-date-functions**: Use date functions in Excel or Google Sheets.
+- **xl-pivot-tables**: Use pivot tables in Excel or Google Sheets.
+- **xl-pivot-group**: Use grouping in pivot tables in Excel or Google Sheets.
+- **xl-conditional-format**: Use conditional formatting in Excel or Google Sheets.
+- **xl-data-validation**: Use dropdowns and input checks in Excel or Google Sheets.
+- **xl-dependent-dropdown**: Use dependent dropdowns in Excel or Google Sheets.
+- **xl-tables**: Use tables (Ctrl+T) in Excel or Google Sheets.
+- **xl-named-ranges**: Use named ranges in Excel or Google Sheets.
+- **xl-absolute-refs**: Use dollar signs in references in Excel or Google Sheets.
+- **xl-errors-meaning**: Use Excel errors and what they mean in Excel or Google Sheets.
+- **xl-charts-good**: Use charts that say something in Excel or Google Sheets.
+- **xl-chart-combo**: Use two-axis charts in Excel or Google Sheets.
+- **xl-gantt**: Use a Gantt chart in Excel or Google Sheets.
+- **xl-attendance-sheet**: Use an attendance sheet in Excel or Google Sheets.
+- **xl-marksheet**: Use a mark sheet in Excel or Google Sheets.
+- **xl-budget-sheet**: Use a budget sheet in Excel or Google Sheets.
+- **xl-invoice-sheet**: Use an invoice sheet in Excel or Google Sheets.
+- **xl-stock-sheet**: Use a stock sheet in Excel or Google Sheets.
+- **xl-loan-sheet**: Use a loan table in Excel or Google Sheets.
+- **xl-goal-seek**: Use goal seek and what-if in Excel or Google Sheets.
+- **xl-solver**: Use Solver in Excel or Google Sheets.
+- **xl-power-query**: Use Power Query in Excel or Google Sheets.
+- **xl-remove-duplicates**: Use removing duplicates in Excel or Google Sheets.
+- **xl-compare-two-lists**: Use comparing two lists in Excel or Google Sheets.
+- **xl-large-sheets**: Use big slow workbooks in Excel or Google Sheets.
+- **xl-protect**: Use protecting sheets in Excel or Google Sheets.
+- **xl-print-setup**: Use printing a sheet well in Excel or Google Sheets.
+- **xl-csv-import**: Use importing CSV without damage in Excel or Google Sheets.
+- **xl-lambda-let**: Use LET and LAMBDA in Excel or Google Sheets.
+- **xl-google-query**: Use the QUERY function in Sheets in Excel or Google Sheets.
+- **xl-importrange**: Use linking sheets with IMPORTRANGE in Excel or Google Sheets.
+- **xl-apps-script**: Use small scripts in Google Sheets in Excel or Google Sheets.
+- **xl-macros-vba**: Use first macros in Excel in Excel or Google Sheets.
+- **xl-dashboard-one**: Use a one-page dashboard in Excel or Google Sheets.
+- **xl-forecast-sheet**: Use forecasts in Excel in Excel or Google Sheets.
+
+### Word and slides
+
+- **wd-styles-headings**: Do headings with styles in Word, Docs or PowerPoint.
+- **wd-table-of-contents**: Do a table of contents in Word, Docs or PowerPoint.
+- **wd-page-numbers**: Do page numbers from a later page in Word, Docs or PowerPoint.
+- **wd-references-citations**: Do citations and bibliography in Word, Docs or PowerPoint.
+- **wd-track-changes**: Do tracked changes in Word, Docs or PowerPoint.
+- **wd-tables-neat**: Do neat tables in documents in Word, Docs or PowerPoint.
+- **wd-images-stay**: Do pictures that stay in place in Word, Docs or PowerPoint.
+- **wd-equations**: Do equations in documents in Word, Docs or PowerPoint.
+- **wd-mail-merge-letters**: Do mail merge in Word, Docs or PowerPoint.
+- **wd-long-documents**: Do documents over 50 pages in Word, Docs or PowerPoint.
+- **wd-resume-layout**: Do a resume layout in Word, Docs or PowerPoint.
+- **wd-slides-master**: Do slide masters in Word, Docs or PowerPoint.
+- **wd-slides-animation**: Do animation on slides in Word, Docs or PowerPoint.
+- **wd-slides-charts**: Do charts on slides in Word, Docs or PowerPoint.
+- **wd-slides-speaker-notes**: Do speaker notes in Word, Docs or PowerPoint.
+- **wd-slides-pictures**: Do pictures on slides in Word, Docs or PowerPoint.
+- **wd-poster-in-slides**: Do a poster in PowerPoint in Word, Docs or PowerPoint.
+- **wd-docs-collab**: Do writing together in Google Docs in Word, Docs or PowerPoint.
+- **wd-find-replace-smart**: Do smart find and replace in Word, Docs or PowerPoint.
+- **wd-template-own**: Do own templates in Word, Docs or PowerPoint.
+
+### Games and play
+
+- **gm-chess-openings**: Know the rules and play chess openings well.
+- **gm-chess-tactics**: Know the rules and play chess tactics well.
+- **gm-chess-endgames**: Know the rules and play chess endgames well.
+- **gm-ludo**: Know the rules and play ludo well.
+- **gm-carrom**: Know the rules and play carrom well.
+- **gm-rummy-13**: Know the rules and play 13-card rummy well.
+- **gm-teen-patti-safe**: Know the rules and play probability in card games well.
+- **gm-uno**: Know the rules and play UNO well.
+- **gm-bluff-cards**: Know the rules and play bluff (cheat) well.
+- **gm-hearts-spades**: Know the rules and play hearts and spades well.
+- **gm-bridge-start**: Know the rules and play bridge for beginners well.
+- **gm-solitaire**: Know the rules and play solitaire well.
+- **gm-sudoku-techniques**: Know the rules and play sudoku well.
+- **gm-crossword-solve**: Know the rules and play crosswords well.
+- **gm-wordle**: Know the rules and play Wordle well.
+- **gm-scrabble**: Know the rules and play Scrabble well.
+- **gm-monopoly-win**: Know the rules and play Monopoly well.
+- **gm-catan**: Know the rules and play Catan well.
+- **gm-battleship**: Know the rules and play battleship well.
+- **gm-tic-tac-toe**: Know the rules and play noughts and crosses that never loses well.
+- **gm-dots-boxes**: Know the rules and play dots and boxes well.
+- **gm-go-baduk**: Know the rules and play Go well.
+- **gm-checkers**: Know the rules and play draughts well.
+- **gm-snooker-pool**: Know the rules and play pool and snooker well.
+- **gm-darts**: Know the rules and play darts well.
+- **gm-table-football**: Know the rules and play table football well.
+- **gm-charades**: Know the rules and play charades well.
+- **gm-antakshari**: Know the rules and play antakshari well.
+- **gm-dumb-charades-bolly**: Know the rules and play Bollywood dumb charades well.
+- **gm-mafia-werewolf**: Know the rules and play mafia (werewolf) well.
+- **gm-among-us**: Know the rules and play social deduction games well.
+- **gm-minecraft-first-days**: Know the rules and play the first days in Minecraft well.
+- **gm-minecraft-redstone**: Know the rules and play redstone well.
+- **gm-roblox-safe**: Know the rules and play Roblox safely well.
+- **gm-roblox-make**: Know the rules and play a first Roblox game well.
+- **gm-fifa-football-games**: Know the rules and play football video games well.
+- **gm-racing-games**: Know the rules and play racing games well.
+- **gm-battle-royale**: Know the rules and play battle royale games well.
+- **gm-moba**: Know the rules and play MOBA games well.
+- **gm-puzzle-games-stuck**: Know the rules and play puzzle games when stuck well.
+- **gm-speedrun-start**: Know the rules and play speedrunning well.
+- **gm-cricket-gully**: Know the rules and play gully cricket well.
+- **gm-kite-flying**: Know the rules and play kite flying well.
+- **gm-marbles-seven-stones**: Know the rules and play marbles and seven stones well.
+- **gm-kabaddi**: Know the rules and play kabaddi well.
+- **gm-badminton-play**: Know the rules and play badminton well.
+- **gm-table-tennis**: Know the rules and play table tennis well.
+- **gm-football-skills**: Know the rules and play football skills well.
+- **gm-football-positions**: Know the rules and play football positions and formations well.
+- **gm-cricket-batting**: Know the rules and play cricket batting well.
+- **gm-cricket-bowling**: Know the rules and play cricket bowling well.
+- **gm-cricket-spin**: Know the rules and play spin bowling well.
+- **gm-cricket-field**: Know the rules and play cricket fielding and field placing well.
+- **gm-basketball**: Know the rules and play basketball well.
+- **gm-volleyball**: Know the rules and play volleyball well.
+- **gm-hockey**: Know the rules and play hockey well.
+- **gm-swimming-learn**: Know the rules and play learning to swim well.
+- **gm-cycling-skills**: Know the rules and play cycling skills well.
+- **gm-running-5k**: Know the rules and play running the first 5 km well.
+- **gm-sprint-start**: Know the rules and play sprinting well.
+- **gm-long-jump**: Know the rules and play long jump and high jump well.
+- **gm-skipping-rope**: Know the rules and play skipping rope well.
+- **gm-yoga-start**: Know the rules and play yoga for beginners well.
+- **gm-surya-namaskar**: Know the rules and play surya namaskar well.
+- **gm-pushups-pullups**: Know the rules and play push-ups and pull-ups well.
+- **gm-skateboard**: Know the rules and play skateboarding well.
+- **gm-frisbee**: Know the rules and play ultimate and frisbee well.
+- **gm-trekking-fit**: Know the rules and play getting fit for a trek well.
+- **gm-sports-injury**: Know the rules and play small sports injuries well.
+- **gm-match-nerves**: Know the rules and play nerves before a match well.
+- **gm-team-captain**: Know the rules and play being a team captain well.
+- **gm-magic-cards-counting**: Know the rules and play card shuffles and tricks well.
+- **gm-juggling**: Know the rules and play juggling three balls well.
+- **gm-yoyo-tricks**: Know the rules and play yo-yo tricks well.
+- **gm-origami-start**: Know the rules and play first origami well.
+- **gm-rubik-beginner-layers**: Know the rules and play the beginner's cube method well.
+- **gm-escape-puzzle-design**: Know the rules and play puzzle making for friends well.
+- **gm-boredom-list**: Know the rules and play long waits and bus rides well.
+
+### Learn an art
+
+- **ar-pencil-shading**: Get better at pencil shading with short, regular practice.
+- **ar-perspective**: Get better at perspective drawing with short, regular practice.
+- **ar-face-drawing**: Get better at drawing faces with short, regular practice.
+- **ar-figure-gesture**: Get better at drawing people with short, regular practice.
+- **ar-hands-drawing**: Get better at drawing hands with short, regular practice.
+- **ar-anime-style**: Get better at anime style drawing with short, regular practice.
+- **ar-comic-pages**: Get better at comic pages with short, regular practice.
+- **ar-digital-art**: Get better at digital drawing with short, regular practice.
+- **ar-watercolour**: Get better at watercolour with short, regular practice.
+- **ar-acrylic**: Get better at acrylic painting with short, regular practice.
+- **ar-poster-colour**: Get better at poster colours for school with short, regular practice.
+- **ar-rangoli**: Get better at rangoli with short, regular practice.
+- **ar-mehndi**: Get better at mehndi patterns with short, regular practice.
+- **ar-mandala**: Get better at mandalas with short, regular practice.
+- **ar-warli-madhubani**: Get better at Warli and Madhubani art with short, regular practice.
+- **ar-calligraphy**: Get better at calligraphy and lettering with short, regular practice.
+- **ar-clay**: Get better at clay models with short, regular practice.
+- **ar-paper-craft**: Get better at paper craft with short, regular practice.
+- **ar-embroidery**: Get better at embroidery with short, regular practice.
+- **ar-crochet-knit**: Get better at crochet and knitting with short, regular practice.
+- **ar-tie-dye**: Get better at tie and dye with short, regular practice.
+- **ar-photo-composition**: Get better at photo composition with short, regular practice.
+- **ar-photo-light**: Get better at light in photos with short, regular practice.
+- **ar-phone-photography**: Get better at phone photography with short, regular practice.
+- **ar-portrait-photos**: Get better at portraits with short, regular practice.
+- **ar-night-photos**: Get better at photos at night with short, regular practice.
+- **ar-food-photos**: Get better at food photos with short, regular practice.
+- **ar-video-shots**: Get better at filming good shots with short, regular practice.
+- **ar-stop-motion**: Get better at stop motion with short, regular practice.
+- **ar-animation-2d**: Get better at 2D animation with short, regular practice.
+- **ar-guitar-chords**: Get better at guitar chords with short, regular practice.
+- **ar-guitar-strum**: Get better at strumming with short, regular practice.
+- **ar-ukulele**: Get better at the ukulele with short, regular practice.
+- **ar-piano-hands**: Get better at piano with both hands with short, regular practice.
+- **ar-sing-better**: Get better at singing with short, regular practice.
+- **ar-tabla-basics**: Get better at tabla with short, regular practice.
+- **ar-harmonium-sargam**: Get better at sargam and harmonium with short, regular practice.
+- **ar-read-music**: Get better at reading music with short, regular practice.
+- **ar-ear-training**: Get better at ear training with short, regular practice.
+- **ar-beat-making**: Get better at making beats with short, regular practice.
+- **ar-song-writing-start**: Get better at writing a first song with short, regular practice.
+- **ar-dance-start**: Get better at dancing for beginners with short, regular practice.
+- **ar-acting-start**: Get better at acting with short, regular practice.
+- **ar-mimicry-voice**: Get better at voices and mimicry with short, regular practice.
+- **ar-storytelling-aloud**: Get better at telling stories aloud with short, regular practice.
+- **ar-creative-writing-daily**: Get better at a daily writing habit with short, regular practice.
+- **ar-poetry-form**: Get better at poetry forms with short, regular practice.
+
+### History, class 9 and 10
+
+- **hs-harappan**: Learn and write answers on the Harappan civilisation.
+- **hs-vedic**: Learn and write answers on the Vedic period.
+- **hs-jain-buddh**: Learn and write answers on Jainism and Buddhism.
+- **hs-mauryan**: Learn and write answers on the Mauryan empire.
+- **hs-sangam**: Learn and write answers on the Sangam age.
+- **hs-gupta**: Learn and write answers on the Gupta age.
+- **hs-chola**: Learn and write answers on the Cholas.
+- **hs-delhi-sultanate**: Learn and write answers on the Delhi Sultanate.
+- **hs-mughal**: Learn and write answers on the Mughal empire.
+- **hs-composite-culture**: Learn and write answers on the composite culture.
+- **hs-renaissance**: Learn and write answers on the Renaissance.
+- **hs-reformation**: Learn and write answers on the Reformation.
+- **hs-industrial-revolution**: Learn and write answers on the Industrial Revolution.
+- **hs-1857**: Learn and write answers on the revolt of 1857.
+- **hs-nationalism-growth**: Learn and write answers on the growth of nationalism.
+- **hs-congress-moderates**: Learn and write answers on the early Congress and the moderates.
+- **hs-bengal-partition**: Learn and write answers on the partition of Bengal and Swadeshi.
+- **hs-assertive**: Learn and write answers on the assertive nationalists.
+- **hs-gandhi-movements**: Learn and write answers on Gandhi's three movements.
+- **hs-jallianwala**: Learn and write answers on Rowlatt Act and Jallianwala Bagh.
+- **hs-subhas-ina**: Learn and write answers on Subhas Bose and the INA.
+- **hs-partition-independence**: Learn and write answers on independence and partition.
+- **hs-ww1**: Learn and write answers on the First World War.
+- **hs-fascism-nazism**: Learn and write answers on fascism and Nazism.
+- **hs-ww2**: Learn and write answers on the Second World War.
+- **hs-united-nations**: Learn and write answers on the United Nations.
+- **hs-nam-cold-war**: Learn and write answers on the Cold War and non-alignment.
+- **hs-picture-question**: Learn and write answers on picture questions in history.
+
+### Civics
+
+- **cv-parliament**: Understand the Union Parliament and write exact answers.
+- **cv-president**: Understand the President and Vice-President and write exact answers.
+- **cv-prime-minister**: Understand the Prime Minister and Cabinet and write exact answers.
+- **cv-supreme-court**: Understand the Supreme Court and write exact answers.
+- **cv-high-court**: Understand the High Court and write exact answers.
+- **cv-lower-courts**: Understand subordinate courts and Lok Adalats and write exact answers.
+- **cv-constitution**: Understand the Constitution and write exact answers.
+- **cv-fundamental-rights**: Understand fundamental rights and duties and write exact answers.
+- **cv-directive-principles**: Understand directive principles and write exact answers.
+- **cv-elections**: Understand elections in India and write exact answers.
+- **cv-local-government**: Understand local self-government and write exact answers.
+- **cv-federal**: Understand centre and state powers and write exact answers.
+
+### Geography
+
+- **gg-latitude-longitude**: Learn latitude, longitude and time with reasons and a sketch.
+- **gg-earth-motions**: Learn rotation and revolution with reasons and a sketch.
+- **gg-earth-structure**: Learn the earth's structure with reasons and a sketch.
+- **gg-landforms**: Learn mountains, plateaus and plains with reasons and a sketch.
+- **gg-rocks**: Learn rocks and the rock cycle with reasons and a sketch.
+- **gg-volcanoes**: Learn volcanoes with reasons and a sketch.
+- **gg-earthquakes**: Learn earthquakes with reasons and a sketch.
+- **gg-weathering**: Learn weathering and denudation with reasons and a sketch.
+- **gg-river-work**: Learn the work of rivers with reasons and a sketch.
+- **gg-wind-work**: Learn the work of wind with reasons and a sketch.
+- **gg-atmosphere**: Learn the atmosphere's layers with reasons and a sketch.
+- **gg-insolation**: Learn insolation and temperature with reasons and a sketch.
+- **gg-pressure-winds**: Learn pressure belts and winds with reasons and a sketch.
+- **gg-humidity-rain**: Learn humidity and rainfall with reasons and a sketch.
+- **gg-pollution-geo**: Learn air and water pollution with reasons and a sketch.
+- **gg-natural-regions**: Learn natural regions of the world with reasons and a sketch.
+- **gg-topo-map**: Learn topographical maps with reasons and a sketch.
+- **gg-grid-area**: Learn area and distance on toposheets with reasons and a sketch.
+- **gg-soils-india**: Learn soils of India with reasons and a sketch.
+- **gg-forests-india**: Learn forests of India with reasons and a sketch.
+- **gg-water-irrigation**: Learn water and irrigation with reasons and a sketch.
+- **gg-minerals**: Learn minerals in India with reasons and a sketch.
+- **gg-energy**: Learn power in India with reasons and a sketch.
+- **gg-rice-wheat**: Learn rice and wheat with reasons and a sketch.
+- **gg-cash-crops**: Learn sugarcane, cotton, jute, tea and coffee with reasons and a sketch.
+- **gg-iron-steel**: Learn iron and steel plants with reasons and a sketch.
+- **gg-textiles**: Learn cotton and silk industry with reasons and a sketch.
+- **gg-petro-electronics**: Learn petrochemicals and electronics with reasons and a sketch.
+- **gg-transport**: Learn transport in India with reasons and a sketch.
+- **gg-waste**: Learn waste management with reasons and a sketch.
+- **gg-india-map-daily**: Learn India map practice with reasons and a sketch.
+
+### Biology and science, class 9 and 10
+
+- **bs-cell**: Understand the cell and draw it with labels.
+- **bs-tissues**: Understand tissues and draw it with labels.
+- **bs-flower**: Understand flower and pollination and draw it with labels.
+- **bs-seeds**: Understand seeds and germination and draw it with labels.
+- **bs-respiration-plants**: Understand respiration in plants and draw it with labels.
+- **bs-five-kingdoms**: Understand five kingdoms and draw it with labels.
+- **bs-bacteria-fungi**: Understand bacteria and fungi and draw it with labels.
+- **bs-nutrition-digest**: Understand nutrition and digestion and draw it with labels.
+- **bs-skeleton-joints**: Understand bones and joints and draw it with labels.
+- **bs-skin**: Understand the skin and draw it with labels.
+- **bs-breathing**: Understand the breathing system and draw it with labels.
+- **bs-hygiene-disease**: Understand health and disease and draw it with labels.
+- **bs-human-evolution**: Understand human evolution and draw it with labels.
+- **bs-population**: Understand population and draw it with labels.
+- **bs-biology-reasons**: Understand give-reason questions in biology and draw it with labels.
+- **bs-exp-setups**: Understand experiment questions and draw it with labels.
+- **ph-measurement**: Understand measurement and vernier and draw it with labels.
+- **ph-motion-graphs**: Understand motion graphs and draw it with labels.
+- **ph-newton-laws**: Understand laws of motion in class 9 and draw it with labels.
+- **ph-pressure-fluids**: Understand pressure in fluids and draw it with labels.
+- **ph-upthrust**: Understand Archimedes and floating and draw it with labels.
+- **ph-heat-energy-9**: Understand heat and energy flow and draw it with labels.
+- **ph-light-mirrors**: Understand mirrors and draw it with labels.
+- **ph-sound-9**: Understand sound waves and draw it with labels.
+- **ph-electricity-9**: Understand current and charge and draw it with labels.
+- **ph-magnet-9**: Understand magnetism in class 9 and draw it with labels.
+- **ch-language**: Understand the language of chemistry and draw it with labels.
+- **ch-physical-chemical**: Understand changes and reactions and draw it with labels.
+- **ch-water**: Understand water in chemistry and draw it with labels.
+- **ch-atomic-structure**: Understand atomic structure and draw it with labels.
+- **ch-hydrogen**: Understand hydrogen and draw it with labels.
+- **ch-gas-laws**: Understand gas laws and draw it with labels.
+- **ch-atmospheric**: Understand atmospheric pollution in chemistry and draw it with labels.
+
+### Electronics projects
+
+- **el-led-blink**: Build a blinking LED step by step, safely on low voltage.
+- **el-traffic-light**: Build a traffic light step by step, safely on low voltage.
+- **el-night-lamp**: Build an automatic night lamp step by step, safely on low voltage.
+- **el-temp-display**: Build a temperature display step by step, safely on low voltage.
+- **el-distance-alarm**: Build a distance alarm step by step, safely on low voltage.
+- **el-line-follower**: Build a line-following robot step by step, safely on low voltage.
+- **el-obstacle-robot**: Build an obstacle robot step by step, safely on low voltage.
+- **el-bluetooth-car**: Build a phone-controlled car step by step, safely on low voltage.
+- **el-soil-watering**: Build a plant watering system step by step, safely on low voltage.
+- **el-door-alarm**: Build a door alarm step by step, safely on low voltage.
+- **el-smart-bell**: Build a Wi-Fi doorbell step by step, safely on low voltage.
+- **el-weather-station**: Build a weather station step by step, safely on low voltage.
+- **el-clock-rtc**: Build a digital clock step by step, safely on low voltage.
+- **el-pir-light**: Build a motion light step by step, safely on low voltage.
+- **el-rfid-lock**: Build an RFID lock step by step, safely on low voltage.
+- **el-keypad-safe**: Build a keypad safe step by step, safely on low voltage.
+- **el-servo-arm**: Build a small robot arm step by step, safely on low voltage.
+- **el-piano-arduino**: Build a small piano step by step, safely on low voltage.
+- **el-games-oled**: Build a game on an OLED step by step, safely on low voltage.
+- **el-voice-home**: Build voice control of lamps step by step, safely on low voltage.
+- **el-solar-charger**: Build a solar phone charger step by step, safely on low voltage.
+- **el-power-supply**: Build choosing a power supply step by step, safely on low voltage.
+- **el-battery-choose**: Build choosing batteries step by step, safely on low voltage.
+- **el-multimeter**: Build using a multimeter step by step, safely on low voltage.
+- **el-breadboard**: Build breadboards step by step, safely on low voltage.
+- **el-resistor-code**: Build resistors and Ohm's law step by step, safely on low voltage.
+- **el-transistor-switch**: Build transistors as switches step by step, safely on low voltage.
+- **el-555-timer**: Build the 555 timer step by step, safely on low voltage.
+- **el-logic-gates**: Build logic gates step by step, safely on low voltage.
+- **el-pcb-design**: Build a first circuit board step by step, safely on low voltage.
+- **el-i2c-spi-uart**: Build I2C, SPI and UART step by step, safely on low voltage.
+- **el-mqtt**: Build MQTT for home gadgets step by step, safely on low voltage.
+- **el-esp-camera**: Build an ESP32 camera step by step, safely on low voltage.
+- **el-ota-sleep**: Build battery life for boards step by step, safely on low voltage.
+- **el-debug-circuit**: Build a circuit that does not work step by step, safely on low voltage.
+- **el-science-fair-circuit**: Build a circuit for a science fair step by step, safely on low voltage.
+
+### Travel in India
+
+- **tr-delhi**: Plan a trip to Delhi: when, how long, what and what to watch for.
+- **tr-agra**: Plan a trip to Agra: when, how long, what and what to watch for.
+- **tr-jaipur**: Plan a trip to Jaipur: when, how long, what and what to watch for.
+- **tr-udaipur-jodhpur**: Plan a trip to Udaipur and Jodhpur: when, how long, what and what to watch for.
+- **tr-jaisalmer**: Plan a trip to Jaisalmer: when, how long, what and what to watch for.
+- **tr-varanasi**: Plan a trip to Varanasi: when, how long, what and what to watch for.
+- **tr-bihar**: Plan a trip to Bihar's heritage places: when, how long, what and what to watch for.
+- **tr-kolkata**: Plan a trip to Kolkata: when, how long, what and what to watch for.
+- **tr-darjeeling-sikkim**: Plan a trip to Darjeeling and Sikkim: when, how long, what and what to watch for.
+- **tr-meghalaya**: Plan a trip to Meghalaya: when, how long, what and what to watch for.
+- **tr-assam-kaziranga**: Plan a trip to Assam and Kaziranga: when, how long, what and what to watch for.
+- **tr-himachal**: Plan a trip to Himachal: when, how long, what and what to watch for.
+- **tr-kashmir**: Plan a trip to Kashmir: when, how long, what and what to watch for.
+- **tr-ladakh**: Plan a trip to Ladakh: when, how long, what and what to watch for.
+- **tr-uttarakhand**: Plan a trip to Uttarakhand: when, how long, what and what to watch for.
+- **tr-amritsar**: Plan a trip to Amritsar: when, how long, what and what to watch for.
+- **tr-mumbai**: Plan a trip to Mumbai: when, how long, what and what to watch for.
+- **tr-ajanta-ellora**: Plan a trip to Ajanta and Ellora: when, how long, what and what to watch for.
+- **tr-goa**: Plan a trip to Goa: when, how long, what and what to watch for.
+- **tr-gujarat**: Plan a trip to Gujarat: when, how long, what and what to watch for.
+- **tr-kerala**: Plan a trip to Kerala: when, how long, what and what to watch for.
+- **tr-tamil-nadu**: Plan a trip to Tamil Nadu temples: when, how long, what and what to watch for.
+- **tr-karnataka-hampi**: Plan a trip to Hampi and Karnataka: when, how long, what and what to watch for.
+- **tr-hyderabad**: Plan a trip to Hyderabad: when, how long, what and what to watch for.
+- **tr-odisha**: Plan a trip to Odisha: when, how long, what and what to watch for.
+- **tr-andaman**: Plan a trip to Andaman: when, how long, what and what to watch for.
+- **tr-mp-khajuraho**: Plan a trip to Madhya Pradesh: when, how long, what and what to watch for.
+- **tr-school-tour**: Plan a trip to a school tour: when, how long, what and what to watch for.
+- **tr-budget-india**: Plan a trip to cheap travel in India: when, how long, what and what to watch for.
+- **tr-solo-first**: Plan a trip to a first solo trip: when, how long, what and what to watch for.
+
+### Survive in a language
+
+- **lg-tamil**: The words and rules that get you through in Tamil.
+- **lg-telugu**: The words and rules that get you through in Telugu.
+- **lg-kannada**: The words and rules that get you through in Kannada.
+- **lg-malayalam**: The words and rules that get you through in Malayalam.
+- **lg-bengali**: The words and rules that get you through in Bengali.
+- **lg-marathi**: The words and rules that get you through in Marathi.
+- **lg-gujarati**: The words and rules that get you through in Gujarati.
+- **lg-punjabi**: The words and rules that get you through in Punjabi.
+- **lg-odia-assamese**: The words and rules that get you through in Odia and Assamese.
+- **lg-urdu**: The words and rules that get you through in Urdu.
+- **lg-sanskrit-speak**: The words and rules that get you through in spoken Sanskrit.
+- **lg-spanish**: The words and rules that get you through in Spanish.
+- **lg-german**: The words and rules that get you through in German.
+- **lg-french-speak**: The words and rules that get you through in spoken French.
+- **lg-japanese**: The words and rules that get you through in Japanese.
+- **lg-korean**: The words and rules that get you through in Korean.
+- **lg-mandarin**: The words and rules that get you through in Mandarin.
+- **lg-arabic**: The words and rules that get you through in Arabic.
+- **lg-russian**: The words and rules that get you through in Russian.
+- **lg-italian-portuguese**: The words and rules that get you through in Italian and Portuguese.
+- **lg-sign-language**: The words and rules that get you through in Indian Sign Language.
+- **lg-braille**: The words and rules that get you through in Braille.
+- **lg-morse**: The words and rules that get you through in Morse code.
+- **lg-accent-english**: The words and rules that get you through in clear spoken English.
+
+### Careers
+
+- **cr-doctor**: What a doctor is really like in India, how to get there from school and how to test it cheaply first.
+- **cr-dentist**: What a dentist is really like in India, how to get there from school and how to test it cheaply first.
+- **cr-nurse**: What a nurse is really like in India, how to get there from school and how to test it cheaply first.
+- **cr-pharmacist**: What a pharmacist is really like in India, how to get there from school and how to test it cheaply first.
+- **cr-physio**: What a physiotherapist is really like in India, how to get there from school and how to test it cheaply first.
+- **cr-psychologist**: What a psychologist is really like in India, how to get there from school and how to test it cheaply first.
+- **cr-vet**: What a vet is really like in India, how to get there from school and how to test it cheaply first.
+- **cr-software-engineer**: What a software engineer is really like in India, how to get there from school and how to test it cheaply first.
+- **cr-ai-engineer**: What an AI engineer is really like in India, how to get there from school and how to test it cheaply first.
+- **cr-data-analyst**: What a data analyst is really like in India, how to get there from school and how to test it cheaply first.
+- **cr-cyber-security**: What a security specialist is really like in India, how to get there from school and how to test it cheaply first.
+- **cr-game-developer**: What a game developer is really like in India, how to get there from school and how to test it cheaply first.
+- **cr-ux-designer**: What a UX designer is really like in India, how to get there from school and how to test it cheaply first.
+- **cr-mechanical-engineer**: What a mechanical engineer is really like in India, how to get there from school and how to test it cheaply first.
+- **cr-electronics-engineer**: What an electronics engineer is really like in India, how to get there from school and how to test it cheaply first.
+- **cr-civil-engineer**: What a civil engineer is really like in India, how to get there from school and how to test it cheaply first.
+- **cr-aerospace-engineer**: What an aerospace engineer is really like in India, how to get there from school and how to test it cheaply first.
+- **cr-robotics-engineer**: What a robotics engineer is really like in India, how to get there from school and how to test it cheaply first.
+- **cr-architect**: What an architect is really like in India, how to get there from school and how to test it cheaply first.
+- **cr-lawyer**: What a lawyer is really like in India, how to get there from school and how to test it cheaply first.
+- **cr-chartered-accountant**: What a chartered accountant is really like in India, how to get there from school and how to test it cheaply first.
+- **cr-company-secretary**: What a company secretary or cost accountant is really like in India, how to get there from school and how to test it cheaply first.
+- **cr-banker**: What a banker is really like in India, how to get there from school and how to test it cheaply first.
+- **cr-investment**: What an investment analyst is really like in India, how to get there from school and how to test it cheaply first.
+- **cr-economist**: What an economist is really like in India, how to get there from school and how to test it cheaply first.
+- **cr-ias-ips**: What an IAS or IPS officer is really like in India, how to get there from school and how to test it cheaply first.
+- **cr-army-officer**: What an armed forces officer is really like in India, how to get there from school and how to test it cheaply first.
+- **cr-pilot**: What a commercial pilot is really like in India, how to get there from school and how to test it cheaply first.
+- **cr-cabin-crew**: What cabin crew is really like in India, how to get there from school and how to test it cheaply first.
+- **cr-merchant-navy**: What a merchant navy officer is really like in India, how to get there from school and how to test it cheaply first.
+- **cr-teacher**: What a teacher is really like in India, how to get there from school and how to test it cheaply first.
+- **cr-professor**: What a professor is really like in India, how to get there from school and how to test it cheaply first.
+- **cr-scientist**: What a scientist is really like in India, how to get there from school and how to test it cheaply first.
+- **cr-astronomer**: What an astronomer is really like in India, how to get there from school and how to test it cheaply first.
+- **cr-mathematician**: What a mathematician is really like in India, how to get there from school and how to test it cheaply first.
+- **cr-statistician**: What a statistician or actuary is really like in India, how to get there from school and how to test it cheaply first.
+- **cr-journalist**: What a journalist is really like in India, how to get there from school and how to test it cheaply first.
+- **cr-writer**: What a writer is really like in India, how to get there from school and how to test it cheaply first.
+- **cr-film-maker**: What a film-maker is really like in India, how to get there from school and how to test it cheaply first.
+- **cr-video-editor**: What a video editor is really like in India, how to get there from school and how to test it cheaply first.
+- **cr-animator**: What an animator or VFX artist is really like in India, how to get there from school and how to test it cheaply first.
+- **cr-photographer**: What a photographer is really like in India, how to get there from school and how to test it cheaply first.
+- **cr-musician**: What a musician is really like in India, how to get there from school and how to test it cheaply first.
+- **cr-graphic-designer**: What a graphic designer is really like in India, how to get there from school and how to test it cheaply first.
+- **cr-fashion-designer**: What a fashion designer is really like in India, how to get there from school and how to test it cheaply first.
+- **cr-interior-designer**: What an interior designer is really like in India, how to get there from school and how to test it cheaply first.
+- **cr-chef**: What a chef is really like in India, how to get there from school and how to test it cheaply first.
+- **cr-hotel-manager**: What a hotel manager is really like in India, how to get there from school and how to test it cheaply first.
+- **cr-event-manager**: What an event manager is really like in India, how to get there from school and how to test it cheaply first.
+- **cr-sports-person**: What a professional sportsperson is really like in India, how to get there from school and how to test it cheaply first.
+- **cr-sports-coach**: What a coach or trainer is really like in India, how to get there from school and how to test it cheaply first.
+- **cr-farmer-modern**: What a modern farmer is really like in India, how to get there from school and how to test it cheaply first.
+- **cr-forest-officer**: What a forest officer is really like in India, how to get there from school and how to test it cheaply first.
+- **cr-environmentalist**: What an environment specialist is really like in India, how to get there from school and how to test it cheaply first.
+- **cr-geologist**: What a geologist is really like in India, how to get there from school and how to test it cheaply first.
+- **cr-social-worker**: What a social worker is really like in India, how to get there from school and how to test it cheaply first.
+- **cr-policy**: What a policy or public affairs worker is really like in India, how to get there from school and how to test it cheaply first.
+- **cr-diplomat**: What a diplomat is really like in India, how to get there from school and how to test it cheaply first.
+- **cr-translator**: What a translator or interpreter is really like in India, how to get there from school and how to test it cheaply first.
+- **cr-librarian-archivist**: What a librarian or archivist is really like in India, how to get there from school and how to test it cheaply first.
+- **cr-hr**: What an HR manager is really like in India, how to get there from school and how to test it cheaply first.
+- **cr-marketing**: What a marketer is really like in India, how to get there from school and how to test it cheaply first.
+- **cr-sales**: What a salesperson is really like in India, how to get there from school and how to test it cheaply first.
+- **cr-product-manager**: What a product manager is really like in India, how to get there from school and how to test it cheaply first.
+- **cr-founder**: What a start-up founder is really like in India, how to get there from school and how to test it cheaply first.
+- **cr-freelancer**: What a freelancer is really like in India, how to get there from school and how to test it cheaply first.
+- **cr-content-creator**: What a content creator is really like in India, how to get there from school and how to test it cheaply first.
+- **cr-electrician-trades**: What an electrician or skilled trade is really like in India, how to get there from school and how to test it cheaply first.
+- **cr-automobile**: What an automobile or EV technician is really like in India, how to get there from school and how to test it cheaply first.
+- **cr-railway-metro**: What railway jobs is really like in India, how to get there from school and how to test it cheaply first.
+- **cr-lab-technician**: What a lab or radiology technician is really like in India, how to get there from school and how to test it cheaply first.
+- **cr-nutritionist**: What a dietitian is really like in India, how to get there from school and how to test it cheaply first.
+- **cr-forensic**: What a forensic scientist is really like in India, how to get there from school and how to test it cheaply first.
+- **cr-actor**: What an actor is really like in India, how to get there from school and how to test it cheaply first.
+- **cr-choose-between**: What two careers you cannot choose between is really like in India, how to get there from school and how to test it cheaply first.
+- **cr-backup**: What a plan B is really like in India, how to get there from school and how to test it cheaply first.
+- **cr-gap-year**: What a gap year is really like in India, how to get there from school and how to test it cheaply first.
+
+### Startup and selling
+
+- **bz-first-sale**: Do the first sale properly for a small start.
+- **bz-problem-interviews**: Do problem interviews properly for a small start.
+- **bz-landing-test**: Do testing demand with a page properly for a small start.
+- **bz-preorder**: Do pre-orders properly for a small start.
+- **bz-pricing-tiers**: Do three price levels properly for a small start.
+- **bz-raise-prices**: Do raising prices properly for a small start.
+- **bz-discount-policy**: Do discounts properly for a small start.
+- **bz-refund-angry**: Do an angry customer properly for a small start.
+- **bz-churn-talk**: Do customers who leave properly for a small start.
+- **bz-north-star**: Do one main number properly for a small start.
+- **bz-weekly-review**: Do a founder's weekly review properly for a small start.
+- **bz-runway**: Do money left properly for a small start.
+- **bz-cap-split**: Do dividing shares between founders properly for a small start.
+- **bz-advisor**: Do advisers properly for a small start.
+- **bz-school-pilot**: Do a pilot in a school properly for a small start.
+- **bz-case-study-one**: Do the first case study properly for a small start.
+- **bz-directory-launch**: Do launching in directories properly for a small start.
+- **bz-reddit-launch**: Do showing your work on Reddit properly for a small start.
+- **bz-influencer-small**: Do small creators properly for a small start.
+- **bz-whatsapp-sell**: Do selling on WhatsApp properly for a small start.
+- **bz-instagram-shop**: Do a shop on Instagram properly for a small start.
+- **bz-google-business**: Do a Google Business Profile properly for a small start.
+- **bz-email-first**: Do the first mail to a list properly for a small start.
+- **bz-cold-call**: Do a cold call properly for a small start.
+- **bz-demo-call**: Do a demo call properly for a small start.
+- **bz-objection-price**: Do "too expensive" properly for a small start.
+- **bz-proposal-one-page**: Do a one-page offer properly for a small start.
+- **bz-contract-small**: Do a small contract properly for a small start.
+- **bz-invoice-gst**: Do bills with and without GST properly for a small start.
+- **bz-bookkeeping**: Do keeping the books properly for a small start.
+- **bz-msme**: Do Udyam registration properly for a small start.
+- **bz-supplier-talk**: Do bargaining with suppliers properly for a small start.
+- **bz-stock-small**: Do stock for a small seller properly for a small start.
+- **bz-packaging**: Do packaging properly for a small start.
+- **bz-delivery-choose**: Do courier companies properly for a small start.
+- **bz-cod-returns**: Do returns on cash on delivery properly for a small start.
+- **bz-hire-first**: Do the first helper properly for a small start.
+- **bz-intern-good**: Do working with interns properly for a small start.
+- **bz-cofounder-fight**: Do a quarrel with a co-founder properly for a small start.
+- **bz-pivot**: Do changing direction properly for a small start.
+- **bz-shutdown-kind**: Do closing a project kindly properly for a small start.
+- **bz-competitor-copy**: Do being copied properly for a small start.
+- **bz-press-local**: Do local press properly for a small start.
+- **bz-grants-small**: Do small grants and contests properly for a small start.
+- **bz-pitch-questions**: Do hard questions from judges properly for a small start.
+- **bz-app-launch-list**: Do the last list before launch properly for a small start.
+- **bz-feedback-sort**: Do sorting feedback properly for a small start.
+- **bz-roadmap-say-no**: Do saying no to features properly for a small start.
+
+### Health and first aid
+
+- **hl-cut-bleeding**: What to do about a bleeding cut right now, and when a doctor is needed.
+- **hl-burn**: What to do about a burn right now, and when a doctor is needed.
+- **hl-nosebleed**: What to do about a nosebleed right now, and when a doctor is needed.
+- **hl-choking**: What to do about choking right now, and when a doctor is needed.
+- **hl-cpr**: What to do about CPR right now, and when a doctor is needed.
+- **hl-fainting**: What to do about fainting right now, and when a doctor is needed.
+- **hl-seizure**: What to do about a fit (seizure) right now, and when a doctor is needed.
+- **hl-snake-bite**: What to do about a snake bite right now, and when a doctor is needed.
+- **hl-dog-bite**: What to do about a dog, cat or monkey bite right now, and when a doctor is needed.
+- **hl-bee-sting**: What to do about bee and wasp stings right now, and when a doctor is needed.
+- **hl-poison**: What to do about swallowed poison right now, and when a doctor is needed.
+- **hl-electric-shock**: What to do about an electric shock right now, and when a doctor is needed.
+- **hl-drowning**: What to do about someone drowning right now, and when a doctor is needed.
+- **hl-head-injury**: What to do about a hit on the head right now, and when a doctor is needed.
+- **hl-fracture**: What to do about a possible broken bone right now, and when a doctor is needed.
+- **hl-sprain**: What to do about a sprain right now, and when a doctor is needed.
+- **hl-eye-injury**: What to do about something in the eye right now, and when a doctor is needed.
+- **hl-tooth-knocked**: What to do about a knocked-out tooth right now, and when a doctor is needed.
+- **hl-toothache**: What to do about toothache right now, and when a doctor is needed.
+- **hl-stomach-pain**: What to do about stomach ache right now, and when a doctor is needed.
+- **hl-diarrhoea**: What to do about loose motions and dehydration right now, and when a doctor is needed.
+- **hl-vomiting**: What to do about vomiting right now, and when a doctor is needed.
+- **hl-headache**: What to do about a headache right now, and when a doctor is needed.
+- **hl-migraine**: What to do about migraine right now, and when a doctor is needed.
+- **hl-fever-dengue**: What to do about dengue and malaria fevers right now, and when a doctor is needed.
+- **hl-asthma**: What to do about an asthma attack right now, and when a doctor is needed.
+- **hl-allergic-reaction**: What to do about an allergic reaction right now, and when a doctor is needed.
+- **hl-low-sugar**: What to do about low blood sugar right now, and when a doctor is needed.
+- **hl-stroke-heart**: What to do about signs of a stroke or heart attack right now, and when a doctor is needed.
+- **hl-back-posture**: What to do about sitting well right now, and when a doctor is needed.
+- **hl-acne-basic**: What to do about acne at school age right now, and when a doctor is needed.
+- **hl-dandruff**: What to do about dandruff and hair fall right now, and when a doctor is needed.
+- **hl-periods**: What to do about periods right now, and when a doctor is needed.
+- **hl-puberty**: What to do about changes at puberty right now, and when a doctor is needed.
+- **hl-vaccines**: What to do about vaccines at school age right now, and when a doctor is needed.
+- **hl-blood-report**: What to do about reading a blood report right now, and when a doctor is needed.
+- **hl-blood-donate**: What to do about giving blood right now, and when a doctor is needed.
+- **hl-medicine-label**: What to do about reading a medicine label right now, and when a doctor is needed.
+- **hl-exam-fatigue**: What to do about being tired all the time right now, and when a doctor is needed.
+- **hl-panic**: What to do about a panic attack right now, and when a doctor is needed.
+- **hl-self-harm-help**: What to do about thoughts of hurting yourself right now, and when a doctor is needed.
+
+### Home and repairs
+
+- **hm-tap-drip**: Fix or do a dripping tap at home safely.
+- **hm-drain-blocked**: Fix or do a blocked drain at home safely.
+- **hm-toilet-flush**: Fix or do a toilet that keeps running at home safely.
+- **hm-low-water**: Fix or do low water pressure at home safely.
+- **hm-mcb-trips**: Fix or do a breaker that trips at home safely.
+- **hm-bulb-tube**: Fix or do bulbs and tubes at home safely.
+- **hm-fan-slow**: Fix or do a slow or noisy fan at home safely.
+- **hm-ac-care**: Fix or do an air conditioner at home safely.
+- **hm-fridge-care**: Fix or do a fridge at home safely.
+- **hm-washing-machine**: Fix or do a washing machine at home safely.
+- **hm-gas-smell**: Fix or do a smell of gas at home safely.
+- **hm-fire-small**: Fix or do a small kitchen fire at home safely.
+- **hm-inverter**: Fix or do an inverter battery at home safely.
+- **hm-drill-wall**: Fix or do drilling and hanging at home safely.
+- **hm-paint-room**: Fix or do painting a room at home safely.
+- **hm-damp-wall**: Fix or do damp and mould at home safely.
+- **hm-mosquito**: Fix or do mosquitoes at home safely.
+- **hm-ants-roaches**: Fix or do ants and cockroaches at home safely.
+- **hm-rats**: Fix or do rats and mice at home safely.
+- **hm-lizards-pigeons**: Fix or do lizards and pigeons at home safely.
+- **hm-door-squeak**: Fix or do doors that squeak or stick at home safely.
+- **hm-lock-stuck**: Fix or do a stiff lock at home safely.
+- **hm-furniture-wobble**: Fix or do wobbly furniture at home safely.
+- **hm-zip-button**: Fix or do buttons and zips at home safely.
+- **hm-iron-clothes**: Fix or do ironing at home safely.
+- **hm-shoes-clean**: Fix or do cleaning shoes at home safely.
+- **hm-bathroom-clean**: Fix or do a clean bathroom at home safely.
+- **hm-mattress-clean**: Fix or do mattress and pillows at home safely.
+- **hm-water-tank**: Fix or do the water tank at home safely.
+- **hm-water-purifier**: Fix or do water purifiers at home safely.
+- **hm-bike-service**: Fix or do a bicycle at home at home safely.
+- **hm-scooter-care**: Fix or do a scooter at home safely.
+- **hm-moving-room**: Fix or do arranging a room at home safely.
+- **hm-energy-check**: Fix or do what uses power at home at home safely.
+
+### Think better
+
+- **th-pre-commit**: Use deciding in advance on a real question.
+- **th-base-rates**: Use base rates on a real question.
+- **th-expected-value**: Use expected value on a real question.
+- **th-regret**: Use the regret test on a real question.
+- **th-reversible**: Use two-way and one-way doors on a real question.
+- **th-inversion**: Use inversion on a real question.
+- **th-occam**: Use the simplest explanation on a real question.
+- **th-hanlon**: Use assuming mistakes before malice on a real question.
+- **th-steelman**: Use steelmanning on a real question.
+- **th-confirmation-bias**: Use seeing only what fits on a real question.
+- **th-sunk-cost**: Use sunk cost on a real question.
+- **th-survivor**: Use survivorship bias on a real question.
+- **th-correlation**: Use correlation or cause on a real question.
+- **th-anchoring**: Use anchoring on a real question.
+- **th-map-territory**: Use models and reality on a real question.
+- **th-fermi**: Use rough estimates on a real question.
+- **th-five-whys**: Use five whys on a real question.
+- **th-eisenhower**: Use urgent and important on a real question.
+- **th-pareto**: Use the 80/20 look on a real question.
+- **th-swot**: Use a SWOT that helps on a real question.
+- **th-six-hats**: Use six hats on a real question.
+- **th-decision-matrix**: Use a weighted choice on a real question.
+- **th-second-brain**: Use thinking on paper on a real question.
+- **th-explain-simple**: Use finding holes in what you know on a real question.
+- **th-ask-better**: Use better questions on a real question.
+- **th-news-read**: Use reading a news story on a real question.
+- **th-numbers-headline**: Use numbers in headlines on a real question.
+- **th-experiment-life**: Use small tests on yourself on a real question.
+- **th-year-look**: Use looking back at a year on a real question.
+- **th-focus-one**: Use choosing one thing on a real question.
+
+### Letters and forms
+
+- **lt-leave-school**: Write a leave letter to school that gets what it asks for.
+- **lt-bonafide**: Write a request for a bonafide certificate that gets what it asks for.
+- **lt-tc**: Write a transfer certificate request that gets what it asks for.
+- **lt-fee-help**: Write a request for fee help that gets what it asks for.
+- **lt-recheck**: Write a rechecking request that gets what it asks for.
+- **lt-bank-letter**: Write a letter to a bank that gets what it asks for.
+- **lt-police-complaint**: Write a complaint to the police that gets what it asks for.
+- **lt-municipal**: Write a complaint to the municipality that gets what it asks for.
+- **lt-electricity**: Write a wrong electricity bill that gets what it asks for.
+- **lt-landlord**: Write a letter to a landlord that gets what it asks for.
+- **lt-noise**: Write a note to a noisy neighbour that gets what it asks for.
+- **lt-lost-document**: Write a lost document report that gets what it asks for.
+- **lt-name-correction**: Write a name correction that gets what it asks for.
+- **lt-refund-company**: Write a refund letter to a company that gets what it asks for.
+- **lt-sponsor**: Write a sponsorship letter that gets what it asks for.
+- **lt-permission-event**: Write a permission letter for an event that gets what it asks for.
+- **lt-invitation-guest**: Write an invitation to a chief guest that gets what it asks for.
+- **lt-vote-of-thanks**: Write a vote of thanks that gets what it asks for.
+- **lt-anchoring-script**: Write an anchoring script that gets what it asks for.
+- **lt-farewell-speech**: Write a farewell speech that gets what it asks for.
+- **lt-morning-assembly**: Write a morning assembly talk that gets what it asks for.
+- **lt-eulogy**: Write words at a funeral that gets what it asks for.
+- **lt-wedding-toast**: Write a toast at a wedding that gets what it asks for.
+- **lt-apology-school**: Write an apology to school that gets what it asks for.
+- **lt-thank-teacher**: Write thanks to a teacher that gets what it asks for.
+- **lt-resign**: Write leaving a job or club that gets what it asks for.
+- **lt-reference-ask**: Write asking for a reference that gets what it asks for.
+- **lt-sop-college**: Write a statement of purpose that gets what it asks for.
+- **lt-cv-first-job**: Write a CV with no experience that gets what it asks for.
+- **lt-meeting-minutes**: Write minutes of a meeting that gets what it asks for.
+- **lt-notice-society**: Write a notice for a building that gets what it asks for.
+- **lt-will-simple-info**: Write what a will needs that gets what it asks for.
+
+### People and family
+
+- **pp-angry-parent**: Handle an angry parent with care and plain words.
+- **pp-phone-rules-home**: Handle phone rules at home with care and plain words.
+- **pp-more-freedom**: Handle asking for more freedom with care and plain words.
+- **pp-parents-fight**: Handle parents who quarrel with care and plain words.
+- **pp-new-baby**: Handle a new brother or sister with care and plain words.
+- **pp-grandparents-time**: Handle time with grandparents with care and plain words.
+- **pp-aging-memory**: Handle a grandparent who forgets with care and plain words.
+- **pp-toddler-tantrum**: Handle a small child's tantrum with care and plain words.
+- **pp-babysit**: Handle looking after children with care and plain words.
+- **pp-kid-homework**: Handle helping a child with homework with care and plain words.
+- **pp-kid-lies**: Handle a child who lies with care and plain words.
+- **pp-bully-self**: Handle being bullied with care and plain words.
+- **pp-bully-other**: Handle seeing someone bullied with care and plain words.
+- **pp-friend-sad**: Handle a friend who is low with care and plain words.
+- **pp-friend-drugs**: Handle a friend who smokes or uses drugs with care and plain words.
+- **pp-left-out**: Handle being left out with care and plain words.
+- **pp-group-chat**: Handle group chats that go wrong with care and plain words.
+- **pp-rumour**: Handle a rumour about you with care and plain words.
+- **pp-first-date**: Handle a first date with care and plain words.
+- **pp-rejection**: Handle being turned down with care and plain words.
+- **pp-online-friend**: Handle friends you know only online with care and plain words.
+- **pp-money-friends**: Handle money among friends with care and plain words.
+- **pp-thank-properly**: Handle thanking and praising people with care and plain words.
+- **pp-disagree-elder**: Handle disagreeing with an elder with care and plain words.
+- **pp-host-guest**: Handle having guests with care and plain words.
+- **pp-be-guest**: Handle being a guest with care and plain words.
+- **pp-meeting-new-class**: Handle a new class or school with care and plain words.
+- **pp-teacher-favour**: Handle feeling unfairly treated by a teacher with care and plain words.
+- **pp-listening-hard**: Handle listening when it is hard with care and plain words.
+- **pp-boundary**: Handle setting a limit with care and plain words.
+
+### Plants and animals
+
+- **an-tulsi**: Look after tulsi well.
+- **an-money-plant**: Look after a money plant well.
+- **an-aloe-snake**: Look after aloe and snake plants well.
+- **an-roses**: Look after roses well.
+- **an-tomato-chilli**: Look after tomatoes and chillies in pots well.
+- **an-coriander-mint**: Look after coriander and mint well.
+- **an-microgreens**: Look after microgreens well.
+- **an-compost-home**: Look after compost at home well.
+- **an-plant-sick**: Look after a sick plant well.
+- **an-bonsai**: Look after a first bonsai well.
+- **an-terrace-garden**: Look after a terrace garden well.
+- **an-puppy**: Look after a puppy well.
+- **an-dog-train**: Look after training a dog well.
+- **an-cat**: Look after a cat well.
+- **an-fish-tank**: Look after a fish tank well.
+- **an-birds-budgie**: Look after budgies well.
+- **an-rabbit-hamster**: Look after rabbits and hamsters well.
+- **an-street-dogs**: Look after street dogs well.
+- **an-injured-bird**: Look after an injured bird well.
+- **an-snake-house**: Look after a snake in the house well.
+- **an-bird-watch**: Look after bird watching well.
+- **an-tree-plant**: Look after planting a tree well.
+
+### Phone skills
+
+- **fn-block-spam-calls**: Do blocking spam calls on an Android phone.
+- **fn-hidden-photos**: Do a locked photo folder on an Android phone.
+- **fn-app-lock**: Do locking single apps on an Android phone.
+- **fn-guest-mode**: Do lending your phone on an Android phone.
+- **fn-emergency-sos**: Do the emergency SOS on an Android phone.
+- **fn-two-sims**: Do two SIMs on an Android phone.
+- **fn-data-saving**: Do saving mobile data on an Android phone.
+- **fn-hotspot**: Do a phone hotspot on an Android phone.
+- **fn-screen-broken**: Do a broken phone screen on an Android phone.
+- **fn-water-phone**: Do a wet phone on an Android phone.
+- **fn-move-new-phone**: Do moving to a new phone on an Android phone.
+- **fn-font-elder**: Do a phone made easy for an elder on an Android phone.
+- **fn-scan-docs**: Do scanning papers by phone on an Android phone.
+- **fn-voice-typing**: Do typing by voice on an Android phone.
+- **fn-modes-routines**: Do modes for school and sleep on an Android phone.
+
+### Study craft
+
+- **st-blurting**: Use blurting so that it sticks.
+- **st-interleaving**: Use mixing topics so that it sticks.
+- **st-memory-palace**: Use a memory palace so that it sticks.
+- **st-mnemonics**: Use making mnemonics so that it sticks.
+- **st-dual-coding**: Use words with pictures so that it sticks.
+- **st-teach-wall**: Use teaching the wall so that it sticks.
+- **st-two-minute-start**: Use starting in two minutes so that it sticks.
+- **st-weekend-plan**: Use a weekend of study so that it sticks.
+- **st-group-doubt**: Use a doubt list so that it sticks.
+- **st-exam-morning**: Use the morning of an exam so that it sticks.
+- **st-after-exam**: Use after an exam so that it sticks.
+- **st-prelim-boards**: Use from prelims to boards so that it sticks.
+- **st-long-answer-speed**: Use writing faster in exams so that it sticks.
+- **st-chapter-map-one**: Use one page for a chapter so that it sticks.
+
+### Sky and space
+
+- **sk-moon-phases**: Learn or watch the moon's phases.
+- **sk-find-planets**: Learn or watch finding planets.
+- **sk-orion-pole-star**: Learn or watch Orion and the Pole Star.
+- **sk-iss-see**: Learn or watch seeing the space station.
+- **sk-meteor-shower**: Learn or watch meteor showers.
+- **sk-eclipse-safe**: Learn or watch watching an eclipse safely.
+- **sk-black-holes**: Learn or watch black holes.
+- **sk-rocket-basics**: Learn or watch how rockets work.
+
+## Skills from GitHub (285)
+
+From sickn33/agentic-awesome-skills under its open licences; each folder keeps its licence and source.
+
+advanced-evaluation, ai-prompt-regression-testing, android-jetpack-compose-expert, api-contract-testing, api-patterns, api-rate-limit-handler, app-lifecycle, app-store-changelog, architect-review, architecture, audit-logging, bevy-ecs-expert, blender-analog-found-footage-horror, blender-anime-style, blender-apocalypse-worlds, blender-archviz, blender-body-horror-style, blender-brutalist-mood, blender-cartoon-style, blender-character-archetypes, blender-chibi-style, blender-cloth-sim, blender-collision-proxy, blender-comic-book-style, blender-compositing, blender-cosmic-eldritch-horror, blender-cozy-wholesome-mood, blender-creature-artist, blender-dark-gritty-mood, blender-director, blender-dream-surreal-mood, blender-dream-weirdcore-style, blender-environment-artist, blender-fantasy-worlds, blender-folk-horror-style, blender-frutiger-aero-style, blender-genre-action-combat, blender-genre-card-party-idle, blender-genre-metroidvania-roguelike, blender-genre-narrative-vn, blender-genre-open-world-sandbox, blender-genre-puzzle-platformer, blender-genre-racing-sports, blender-genre-rpg, blender-genre-shooter, blender-genre-soulslike, blender-genre-stealth, blender-genre-strategy-sim, blender-genre-survival, blender-hair-groom, blender-hand-painted-style, blender-hard-surface, blender-hd-2d-style, blender-historical-worlds, blender-indie-horror-aesthetics, blender-isometric-style, blender-liminal-space-style, blender-lod-pipeline, blender-lookdev, blender-manga-style, blender-mascot-puppet-horror, blender-minimalist-style, blender-neon-retrofuturism, blender-noir-style, blender-painterly-style, blender-physics-sim, blender-pixel-art-style, blender-procedural-modeling, blender-prop-artist, blender-psx-horror-style, blender-qa-review, blender-realistic-style, blender-retopology, blender-retro-16bit-style, blender-rigging, blender-scene-assembly, blender-sci-fi-punk-worlds, blender-sculpting, blender-set-dressing, blender-stop-motion-craft-style, blender-stylized-style, blender-texture-workflow, blender-vegetation-artist, blender-vehicle-artist, blender-vfx-fx, blender-visual-console-eras, blender-voxel-style, blitz-copy, blitz-seo, blog-refresher, boring-marketing-audience-research, boring-marketing-direct-response-copy, boring-marketing-find-local-clients, boring-marketing-long-form-article, boring-marketing-site-audit, brand-guidelines, brand-kit-print-collateral, brand-motion-guidelines, brooks-audit, brooks-debt, brooks-review, brooks-test, browser-dst-fold-check, bug-hunt-swarm, business-continuity, c4-code, c4-component, c4-container, c4-context, changelog-entry, cinematic-ui-ux, code-of-conduct, codebase-audit-pre-push, constraint-driven-development, copywriting-psychologist, creative-psychology-hooks, customer-psychographic-profiler, database, ddd-strategic-design, ddd-tactical-patterns, dependency-scanning, design-md, design-token-contrast, deterministic-design, directory-listing-liveness-audit, docs-architect, domain-driven-design, dora-metrics, editorial-academic-slides, email-deliverability-gate, epub-accessibility-audit, error-detective, evidence-hygiene, exploded-view, five-axis-code-review, fps-shooter, free-tier-strategy, game-dev-engine-selection, game-dev-pc-games, game-dev-vr-ar, geo-content, geospatial-python, gifenc, gmail-privacy-shield, go-in-depth, graceful-shutdown, graphql, grilling, handover, http-range-response-testing, icalendar-recurrence-audit, idea-evaluator-idea-evaluator-con, idea-evaluator-idea-evaluator-pro, idea-os, ikea-style-manual, ime-composition-form-testing, indexing-issue-auditor, infinite-gratitude, inventory-demand-planning, k6-load-testing, kotler-macro-analyzer, latex-paper-conversion, libreoffice-base, libreoffice-calc, libreoffice-draw, libreoffice-impress, libreoffice-writer, logic-explain, logic-lens, logo-to-stickers, loop-library, loss-aversion-designer, love2d-core, magic-animator, marketing-mindset, marketing-psychology, minecraft-bukkit-pro, nosql-expert, npm-supply-chain-check, opentimelineio-edit-range-audit, os-scripting, performance-audit-static, petty-cash-management, plc-program-design, poka-yoke, popup-cro, pre-release-review, pricing, privacy-by-design, product-design, product-engineering-competitor-analysis, quant-analyst, radix-ui-design-system, react-nextjs-development, remotion-markup, research-dataset-discovery, review-animations, risk-manager, roblox-characters, roblox-networking, roblox-physics, runbook-creation, saas-authorization, scarcity-urgency-psychologist, sequence-psychologist, server-management, show-the-change, social-post-writer-seo, spline-3d-integration, sql-running-totals-tied-order, sse-reconnect-replay-testing, style-3d-ui, style-ai-native-ui, style-aurora-ui, style-brutalism, style-brutalist-typography, style-card-based-design, style-claymorphism, style-color-blocking, style-command-center-ui, style-cyber-y2k, style-cyberpunk-ui, style-data-dense-design, style-duotone-design, style-flat-design, style-floating-ui, style-frutiger-aero, style-gradient-design, style-high-contrast, style-holographic-ui, style-isometric-design, style-layered-design, style-material-design, style-maximalism, style-monochromatic-ui, style-neumorphism, style-retro-design, style-sci-fi-interface, style-skeuomorphism, style-soft-pastel, style-spatial-design, style-synthwave, style-tile-design, style-vibrant-maximalism, style-widget-based-design, style-y2k-design, super-code-bash, super-code-c, super-code-cpp, super-code-dart, super-code-go, super-code-java, super-code-python, super-code-ruby, super-code-typescript, tanstack-query-expert, tdd, tdd-workflows, team-composition-analysis, tech-writing-proofread, telegram-channel-ads, threat-modeling-expert, tiktok-slideshows, tmux, trpc-fullstack, tweenjs, two-js, ui-design, ui-lint, unicode-grapheme-limit-testing, unslop, unsplash-integration, ux-persuasion-engineer, vendor-management, video-content-extractor, visual-emotion-engineer, weather-observation-fetching, web-project-brainstorming, web-review, wiki-qa, wiki-researcher, write-design-md, xlsx-formula-cache-verification, youtube-transcript, zip-filename-encoding-audit

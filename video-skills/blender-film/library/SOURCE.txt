@@ -1,0 +1,1 @@
+github.com/digitalkeed/blender-agent-skills, commit 98ce7f7d4d5b9eea79782736cf08e671e0a7e87c, MIT, unchanged (skills and scene_audit.py, no gallery)

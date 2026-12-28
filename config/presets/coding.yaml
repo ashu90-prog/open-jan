@@ -1,0 +1,12 @@
+# Heads-down coding: fewer interruptions, agents pre-approved, no voice.
+identity:
+  persona: "terse, technical, assumes expertise, no hand-holding"
+permissions:
+  write_files: true
+  run_commands: ask
+  launch_agents: true
+voice:
+  enabled: false
+  speak_replies: false
+brain:
+  temperature: 0.1

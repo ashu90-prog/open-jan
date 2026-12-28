@@ -1,0 +1,89 @@
+# Maths and science
+maths_two_methods | Solves a problem in two different ways and compares them | question | chat | Full steps for both; which is faster in an exam and why; check that both answers agree.
+maths_hint_only | Gives hints for a problem without giving it away | question answer? | chat | Three hints from gentle to strong, each on its own line with "stop here and try"; never the final answer.
+maths_find_my_mistake | Finds the first wrong line in your working | question answer | chat | Go line by line; name the first wrong line, the rule broken and why it is tempting; continue correctly from there.
+maths_word_to_equation | Turns a word problem into equations | question | chat | Table of words to symbols with units, the equations, why each; solve only after that; check against the story.
+maths_proof_writer | Writes a clean proof and says what each step uses | question | doc | Given, to prove, construction, proof with reasons in brackets; a plain-word outline first.
+geometry_construction_steps | Writes the steps of a ruler-and-compass construction | question | chat | Numbered steps with exact openings, labels, what stays visible, and the reason it works.
+maths_topic_map | Shows how the topics of maths build on each other for a class | topic level? | doc | What is needed, what it unlocks, which school exams use it; an order to learn for someone with gaps.
+statistics_from_marks | Explains what a set of marks or scores really shows | details | chat | Mean, median, spread computed carefully; what they hide; one fair and one unfair way to present them.
+physics_numerical_coach | Coaches a physics numerical: picture, data, principle, equation, check | question | chat | Always in those five steps; units on every line; end with whether the size of the answer is sensible.
+physics_free_body | Describes the free-body diagram for a situation | question | chat | Each force: name, from what, direction, size if known; forces people wrongly add; the equations along each axis.
+physics_concept_test | Tests understanding of a physics idea with no sums | topic n? | doc | Default 8 situations asking what happens and why; answers with the reasoning, not just the word.
+circuit_explained | Explains a circuit from a picture or description | photo question? | chat | What is in series and parallel, where the current goes, each part's job, what happens if each one fails; low voltage only.
+ray_diagram_steps | Gives the steps to draw a ray diagram for a case | topic | chat | Rays in drawing order, where they meet, nature and size of the image, what changes when the object moves.
+units_and_dimensions_check | Checks a formula or answer by its units | question | chat | Units of each side reduced to base units; verdict; if wrong, which factor is likely missing. Say that units cannot catch a wrong pure number.
+chemistry_reaction_explained | Explains a reaction: what happens to each atom, signs, uses | topic | chat | Balanced equation with states, type, what you would see, why it goes, one use and one danger.
+chemistry_equations_sheet | Collects all equations of a chapter on one sheet | source | table | Columns: reaction, balanced equation, conditions, what is seen, used for. Check atoms on both sides of each before writing it.
+organic_names_practice | Makes naming practice for organic compounds with answers | level? n? | doc | Default 15 in rising difficulty, formula to name and name to structure in line form; answers with the reason for the numbering.
+salt_analysis_path | Guides a salt analysis from the observations | details | chat | What each observation rules in or out, the next test, confirmation; stop when the evidence is enough; lab safety in one line.
+mole_problem_coach | Coaches a mole-concept problem | question | chat | Known, to moles, ratio, to asked; units each time; common slip for this kind.
+biology_process_steps | Lays out a biological process in steps with where and why | topic | doc | Step, place, what goes in and out, what controls it, what if it fails; then in 5 lines for the exam.
+biology_diagram_labels | Lists labels with functions for a biology diagram | topic | table | Columns: label, where, function, often confused with.
+biology_differences | Makes the standard difference tables of a chapter | source | doc | Every pair the chapter invites; at least 4 rows each on the same basis; examples.
+disease_fact_sheet | Makes a school fact sheet about a disease | topic | doc +web | Cause, spread, signs, prevention, treatment in general, India figures with year; no advice on doses; when to see a doctor.
+species_profile | Makes a profile of an animal or plant | topic | doc +web | Names, looks, where, food, life cycle, one adaptation explained, status and threats with source.
+ecosystem_web | Builds a food web for a place and what happens if one part goes | place | chat | 12 to 15 species with who eats whom; two removals with effects in steps; what is estimated.
+space_topic_explained | Explains a space topic with sizes you can feel | topic | chat | Scale with everyday comparisons checked by a sum; what is known, what is only thought; what could be seen from India.
+science_news_explained | Explains a science news item: what is new and how sure | source | chat +quotes | What they did, what they found, how many and on whom, what it does not show, how a headline would exaggerate it.
+earth_science_notes | Makes geography notes with map work for a topic | topic level? | doc | Definitions, process in steps, distribution with places to mark, reasons, effects, one case; map-marking list.
+map_work_list | Lists the places to mark on a map for a chapter with where each is | source | table | Columns: place, what, where it lies, how to remember. Only from the material.
+computer_program_dry_run | Traces a program line by line in a table | source details? | table | Columns: step, line, each variable, output. Use the input given; stop after 40 steps and say so.
+java_program_for_school | Writes a school Java program in board style with explanation | question | doc | Class with Scanner input, sensible names, comments, variable description table, sample input and output traced by hand; only class 10 features.
+algorithm_in_plain_words | Explains an algorithm with a hand-worked example | topic | chat | Idea, steps, a full run on 6 items, how the work grows, when not to use it.
+flowchart_in_mermaid | Makes a flowchart for a problem | question | chat | Mermaid code with start, input, decisions with yes and no, loops, end; then explain the one tricky decision.
+number_system_practice | Makes number-system practice with worked answers | level? n? | doc | Default 20: binary, octal, hex, fractions, two's complement; each answer worked and checked back.
+# Languages and humanities
+poem_explained | Explains a poem line by line and as a whole | source | doc +quotes | Story, meaning by stanza, devices with the exact words, mood, theme, title; two readings where it is open.
+poem_appreciation | Writes a critical appreciation of a poem | source | doc +quotes | Around 300 words: what it says, how it says it, sound and form, effect; every claim tied to words from the poem.
+story_summary_for_exam | Summarises a story or play the way exams need it | source | doc | Plot in order, turning point, characters in one line each, themes with where they show, title, ending.
+character_sketch | Writes a character sketch with proof from the text | source name | doc +quotes | 4 or 5 traits, each with an action and a quotation; how the character changes; how others see them.
+theme_with_evidence | Traces a theme through a text with quotations | source topic | doc +quotes | 5 moments in order; what each adds; whether the text answers or only asks; a thesis sentence.
+extract_questions_set | Makes extract-based questions with answers from a story or play | source n? | doc +quotes | Default 4 extracts of 4 to 8 lines, 5 questions each as boards ask: who, when, meaning, why, what next.
+important_quotations | Picks the quotations worth learning from a text | source n? | table +quotes | Columns: quotation, who says it, when, what it shows, use it for. Copy words exactly.
+play_scene_modern | Rewrites a scene in today's English beside the original | source | doc | Pairs of lines: original, modern; keep jokes and insults working; note words whose meaning has changed.
+compare_two_texts | Compares two poems or stories for an essay | source other | doc +quotes | Same theme, different way; 4 points of comparison, each with words from both; which is stronger and why.
+essay_planner | Plans an essay: position, points, evidence, order | question length? | chat | Three possible positions, the best one argued, paragraph plan with topic sentences and evidence type, the strongest objection and the reply.
+essay_opening_options | Writes five different openings for an essay | topic | chat | A scene, a fact marked "check this", a question, a contrast, a plain claim; say which suits which marker.
+descriptive_essay | Writes a descriptive piece with details for the senses | topic length? | doc | One place or moment, not a list; move the eye in an order; few adjectives, exact nouns; end on a detail. Mark it as a model to learn from.
+narrative_from_picture | Writes a story from a picture as language papers ask | photo length? | doc | Tie it clearly to the picture; one problem, one change, one image repeated; then notes on what earns marks.
+argument_essay | Writes a model argumentative essay for or against | topic tone? length? | doc | Clear position, three reasons with examples, the other side's best point answered, no invented statistics; notes on structure at the end.
+formal_letter_from_points | Writes a formal letter in board format from points | details | doc | Correct layout, one purpose, exact facts, polite close; around 150 words in the body; then a line on format marks.
+informal_letter_from_points | Writes an informal letter in board format from points | details | doc | Natural voice, all points used, layout right, a warm end; around 150 words.
+notice_writer | Writes a school notice inside the word limit | details | chat | Boxed format in words: school, NOTICE, date, heading, body with what, when, where, who, contact; 40 to 50 words in the body.
+email_for_school_exam | Writes the email question of a language paper | details | chat | Subject line, greeting, points in order, close; about 80 words; then the mark points covered.
+school_proposal_writer | Writes a proposal as the language paper asks | details | doc | Title, introduction, objectives, action plan with headings, conclusion; 150 words.
+report_writer_school | Writes a report of an event as for a school magazine or newspaper | details | doc | Headline, place and date line, what happened in falling importance, one quotation only if given, no opinion.
+comprehension_from_article | Makes a comprehension passage with questions and answers | source level? | doc | Shorten to 450 words, word meanings, why and how questions, a 50-word summary task with a model.
+summary_word_limit | Writes a summary that fits an exact word limit | source length | chat | Own words, all main points, one paragraph; count the words and give the count.
+grammar_drill_from_mistakes | Makes grammar practice from mistakes in your writing | source | doc | Find up to 5 kinds of mistake with your own sentence as the example; the rule in one line; 6 practice sentences each; answers.
+sentence_transformation_set | Makes sentence transformation exercises with answers | topic? n? | doc | Default 20 in board style: begin with, using, without changing meaning; answers with the rule.
+vocabulary_in_context | Teaches the ten best words from a text | source n? | doc | Word, sentence from the text, meaning there, family of the word, collocations, one sentence about the reader's life.
+word_origins | Tells the origin of words and how they are related | items | chat | For each: root, language, first sense, relatives still used, the memory hook. Mark doubtful origins.
+hindi_essay | Writes a model Hindi essay on a topic | topic length? | doc | शुद्ध, सरल हिंदी; भूमिका, तीन बिंदु, निष्कर्ष; one muhavara used properly; list of hard words with meanings.
+hindi_letter | Writes a formal or informal Hindi letter in the right format | details | doc | सही प्रारूप, विषय, विनम्र भाषा; about 120 words; then notes on format.
+hindi_grammar_practice | Makes Hindi grammar practice with answers | topic n? | doc | Default 20; sandhi, samas, muhavare, vachan, ling or whatever is asked; answers with the rule in simple words.
+hindi_text_explained | Explains a Hindi lesson or poem with meanings | source | doc +quotes | शब्दार्थ, प्रसंग, सरल व्याख्या, भाव, two likely questions with answers. In Hindi, difficult points also in English.
+sanskrit_passage_help | Explains a Sanskrit passage word by word | source | doc | Break sandhi, give case and number, word meanings, then flowing translation; mark any form that is uncertain.
+translate_with_notes | Translates a text and explains the choices that matter | source language | doc | Natural target language; keep names and numbers; notes only for idioms, double meanings and tone.
+translation_checked_back | Translates, then translates back to show what changed | source language | doc | Three columns in words: original sentence, translation, back-translation; list the meanings that shifted.
+language_lesson | Makes a first or next lesson in a language | language level? topic? | doc | 10 phrases with how to say them, one grammar point, a short talk, 8 exercises with answers; words that are the same in Hindi or English.
+language_dialogue | Writes a real-life dialogue in a language with help | language topic level? | doc | 14 lines, everyday speech; translation beside; how it changes with a stranger; 5 lines to swap in your own words.
+language_sentence_check | Corrects sentences in a language you are learning and says why | source language | chat | Original, corrected, why in one line; one more natural way; the pattern behind the mistakes.
+pronunciation_coach | Explains how to say hard words with sounds you know | items language? | chat | Break into syllables, stressed one in capitals, nearest Hindi letters, mouth position, a practice phrase.
+history_event_explained | Explains a historical event: before, during, after, and why it matters | topic level? | doc | Causes ranked, people with aims, turning point, results, what historians disagree on; no invented quotations.
+history_two_sides | Tells an event as two sides would tell it | topic | chat | Two honest accounts of equal length, then the facts both accept and what the evidence supports. Never defend cruelty.
+historical_figure_profile | Makes a fair profile of a historical person | name | doc +web | Life in dates, what they did, what they are praised and blamed for, evidence for each, what is legend.
+primary_source_reader | Helps read an old document: who, why, bias, meaning | source | doc +quotes | Origin, purpose, audience, what it shows, what it hides, words that show the bias, how to use it in an answer.
+civics_concept_with_case | Explains a civics idea with an Indian case | topic | doc | The idea, the articles or law by name if sure, a real case, limits, how it touches a student's life.
+constitution_article_simple | Explains an article of the Constitution in simple words | topic | chat +web | What it says, who it protects, exceptions, a famous case, what people get wrong.
+geography_case_study | Writes a case study of a place for a geography answer | place topic? | doc +web | Location, physical facts, people and work, problem, response, figures with year and source.
+economics_concept_story | Explains an economics idea through a small shop's story | topic | chat | One story with numbers that add up; then the proper terms; then where the simple story fails.
+current_affairs_brief | Briefs you on a current issue for a debate or interview | topic | doc +web | What happened, background, sides with their best argument, figures with dates, what is still unknown.
+gk_quiz_on | Makes a general-knowledge quiz on a theme | topic n? | doc +web | Default 20, easy to hard; answers with one line of context; only facts found in the pages.
+debate_both_sides | Prepares both sides of a debate with replies | topic | doc | 4 arguments each with a reason and an example, the attack on each and the reply; an opening and a closing of 60 seconds each.
+debate_rebuttals | Writes quick replies to the arguments the other side will use | topic answer? | chat | 8 lines they will say; for each a one-breath reply and a question to throw back; fair, never personal.
+speech_for_assembly | Writes a school assembly speech | topic length? | doc | Spoken sentences, one story, one line people repeat, no list of virtues; timed at 130 words a minute.
+speech_for_election | Writes a school election speech with promises that can be kept | details length? | doc | Who you are in one line, three doable promises with how, one light moment, clear ask; nothing false about rivals.
+anchor_script | Writes an anchor's script for a school event | details | doc | Order of events with links between them, names to check marked, filler lines for delays, thanks list.
+quiz_host_script | Writes a quiz host's script with rounds and rules | topic n? | doc | Rules in 30 seconds, rounds, questions with answers and accepted answers, tie-breakers.

@@ -1,0 +1,24 @@
+# A third set, again written blind, after the general rules went in.
+remind_me add_event | poke me when it's 9 | kal 8 baje bus pakadni hai, bhoolne mat dena | text me a reminder on sunday to water the plants | every day at 7 tell me to stretch | रात दस बजे अलार्म लगा दो
+add_event remind_me | flight to delhi on the 14th at 6 | mera interview hai agle somvar | we're meeting sana at noon tomorrow | school closes from 20 dec to 2 jan | अगले हफ्ते शादी में जाना है
+list_events coming_up_for_me daily_brief | anything important coming up | sunday free hai kya | how many days till my boards | what did i plan for new year | कल क्या करना है
+todo_add remember | add 'print admit card' | ek kaam likh lo, cycle theek karani hai | i should call grandma sometime | things to buy: pens, tape, glue | सूची में अंडे डाल दो
+todo_done todo_list | cycle ho gayi theek | printed the admit card | that's sorted, remove it from my list | finished everything on the list | अंडे ले आया
+desktop_command find_file | bring up the calculator | meri photos wala folder | i need vs code | paint chahiye | फोटो वाला फोल्डर दिखाओ
+where_is find_file thing_where vault_search | have you seen my science notes | headphone kidhar gaye | which folder has the invoices | when did i last talk about the website | मेरा चश्मा कहाँ रखा है
+volume media | 50 percent volume | speaker off kar | it's way too loud | full sound please | थोड़ा तेज करो आवाज़
+see_screen read_screen_text do_on_screen | why is it showing this message | ye error kya hai | what should i click here | read out this paragraph on screen | यहाँ क्या लिखा है
+weather weather_week | is it going to be cold tonight | chhata le jau kya | rain chances on friday | what's it like outside | बाहर ठंड है क्या
+translate | how to write welcome in punjabi | is line ko english me karo | what's the hindi word for patience | translate the message below | इसे अंग्रेजी में लिखो
+log_expense record_debt spend_from_budget | 1200 on a new bag | recharge kiya 299 ka | movie tickets cost me 640 | pocket money mila 500 | किताबों पर 450 लगे
+quiz_me practice_questions quiz_from_text flashcards | throw some hard questions at me on electricity | mere liye mcq banao light chapter pe | let's do a rapid fire on capitals | exam practice for biology | विज्ञान के प्रश्न दो
+what_is_slow memory_hogs cpu_top system_health | my computer is acting weird and slow | laptop bar bar hang | why is ram at 90 percent | games keep stuttering | लैपटॉप गरम हो रहा है
+network_check why_no_internet wifi_networks speed_test | youtube keeps buffering | internet gaya kya | i'm connected but nothing opens | how strong is my signal | नेट धीमा है
+merge_pdfs | attach page2.pdf after page1.pdf | teeno pdf jodni hai | put all my scans in a single pdf | join certificate.pdf with marksheet.pdf | सब पीडीएफ एक करो
+image_under_size resize_image image_fit | upload limit is 100kb, fix my photo | image ko chhota kar | make this jpg lighter | photo should be 200x200 | फोटो 50 केबी की चाहिए
+draft_email email_template leave_application | tell my teacher i'm sick, by mail | boss ko mail karna hai | write a sorry letter to my friend | how do i ask for a refund politely | शिक्षक को पत्र लिखो
+schedule_shutdown | put the pc off once i sleep, say 1 am | laptop 20 minute me band | reboot the pc at 3 | can you turn yourself and the computer off in an hour | एक घंटे बाद लैपटॉप बंद
+record_debt who_owes_whom | karan ko 50 dene hai | i borrowed 1000 from papa | settle up with karan | does anybody owe me anything | पापा से 200 लिए थे
+record_mark marks_report | chem practical 28 out of 30 | how did i do in physics this term | maths me full marks aaye 80/80 | which subject is my weakest | हिंदी में 75 अंक मिले
+bar_chart chart_picture spending_chart | graph my marks over time | inka pie chart | draw this data | compare these with bars | आंकड़ों का ग्राफ
+summarise read_page summarise_document file_summary | what's the point of this long email | chapter 5 short me samjhao | give me five bullet points from this file | too long, just tell me the main bit | संक्षेप में बताओ

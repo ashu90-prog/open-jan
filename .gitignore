@@ -1,0 +1,24 @@
+# Private: keys, memory, logs, settings of the owner
+config/config.yaml
+config/secrets.env
+config/control-token.txt
+config/voiceprint.npy
+*.env
+*token*.json
+*.pem
+*.key
+/state/
+/logs/
+/vault/
+*.db
+*.db-*
+
+# Large or made by the build
+/.venv/
+/build/
+/dist/
+/models/
+/tools/
+/skills/index.json
+__pycache__/
+*.pyc

@@ -1,0 +1,110 @@
+# Startup: ideas and customers
+startup_idea_test | Tests a startup idea against the ways such ideas fail | product audience? | doc | Who has the problem weekly, what they do now, why that is not enough, why now, how the first 10 are reached, what would kill it; a verdict and the cheapest test of the riskiest point.
+competitor_scan | Finds competitors and compares them from their own pages | product | doc +web | Direct, indirect and "do nothing"; price, promise, for whom, weak spot from real complaints; the gap left, if any.
+problem_interviews_script | Writes interview questions that do not lead the person | product audience? n? | doc | Ask about the last time it happened, cost, tries; never "would you use"; order, follow-ups, what a strong signal sounds like.
+interview_insights | Pulls patterns out of customer interviews | source | doc +quotes | Problems by how many people said them, exact words, workarounds, money or time lost, surprises, who does not fit.
+customer_persona_from_data | Builds a customer profile from real messages, not guesses | source | doc +quotes | Situation, job, trigger, worries, words they use; each line with the evidence; what is still unknown.
+jobs_to_be_done | Works out what customers really hire a product for | product details? | doc | When, want, so that; functional, social and emotional; what it replaces; forces for and against switching.
+value_proposition_options | Writes value propositions and shows which claim each needs to prove | product audience? | chat | 6 in the form: for whom, outcome, unlike what; for each the proof missing.
+first_customers_plan | Plans how to get the first ten customers by hand | product audience? place? | doc | Where they are today by name of place, message for each, daily numbers, what to learn, when to stop.
+mvp_cutter | Cuts a feature list down to the smallest thing worth using | product items | table | Columns: feature, in the first version, why, fake it by hand how, days. Keep only what the first promise needs.
+fake_door_test | Designs a test of demand without building the product | product budget? | doc | One promise, page, action that costs the visitor something, traffic source, number that means go, how to tell people honestly that it is not ready.
+pricing_options | Suggests price structures and how to test them | product audience? details? | doc | What the value is worth, 3 structures with example bills, anchor, free limit, test with 20 people, the mistake to avoid.
+pivot_options | Lists ways to turn a struggling product using what works | product details | doc | What evidence is strong, 6 turns: customer, problem, channel, price, tech, part of it; cost and first test of each.
+startup_risks_ranked | Ranks what could kill a startup and what to do first | product details? | table | Columns: risk, chance 1 to 5, damage 1 to 5, sign to watch, test this week.
+business_model_page | Fills a one-page business model with the weak boxes marked | product details? | doc | Nine boxes, each marked known, tested or guess; the three guesses to test first.
+unit_economics_story | Explains the money per customer from your numbers | details | doc | Compute revenue, costs, margin, payback step by step; what must improve and by how much; list numbers that are assumed.
+market_size_bottom_up | Sizes a market by counting buyers | product place? | doc +web | Buyers × purchases × price with each number sourced; low, middle and high; what would double it.
+why_now_argument | Finds what changed that makes an idea possible now | product | chat +web | Technology, law, behaviour, cost; each with a date and source; which is the strongest.
+partner_ideas | Finds partners who gain if you grow | product place? | table | Columns: partner type, what they gain, what you ask, first message, risk.
+churn_reasons | Reads cancellation messages and says why people leave | source | doc +quotes | Groups with counts, exact words, fixable or not, the change that would keep most, what to ask leavers next.
+feature_request_sorter | Sorts feature requests by the problem behind them | source | table +quotes | Columns: request, real problem, how many, who, answer, do now or later or never.
+roadmap_from_goals | Turns goals into a roadmap of bets | goal details? when? | doc | Outcome per quarter, bets with why, what is not done, signs that a bet failed; no dates more exact than a month.
+okr_writer | Writes objectives with results that can be measured | goal when? | doc | 2 or 3 objectives; 3 results each with from and to; no tasks as results; how each is measured weekly.
+founder_week_review | Reviews a founder's week against what matters | source? details? | doc +me | What moved the number, what felt like work, one thing to stop, the one bet for next week.
+investor_update | Writes a monthly investor or mentor update | details | doc | Headline number, good, bad with cause, money and months left, asks that can be answered by a name.
+pitch_in_one_minute | Writes a one-minute pitch and a ten-second one | product details? | chat | Problem as a scene, what it does, proof, ask; spoken words; mark numbers to check.
+pitch_deck_text | Writes the words for a ten-slide pitch deck | product details | doc | Each slide: the title as a claim, 3 lines at most, what to show, what will be asked; missing facts in [brackets].
+pitch_hard_questions | Lists the hardest investor questions with honest answers | product details? | doc | 15 questions, good answers from the facts given, what not to say, numbers to have ready.
+pitch_critic | Criticises a pitch the way a tired investor would | source | doc +quotes | Minute by minute: where interest drops, claims not believed, what is missing; three fixes that matter most.
+grant_application | Answers a grant or accelerator form from your facts | source details | doc | First is the form; answer each question inside its limit, evidence first; [missing] where facts are lacking.
+hackathon_plan | Plans a hackathon project hour by hour | topic n? when? | doc | Problem, demo moment first, smallest build that makes it, roles, hours, what to fake honestly, 2-minute demo script.
+hackathon_submission | Writes the text of a hackathon submission | details product | doc | Inspiration, what it does, how built, hard parts, proud of, learned, next; concrete and short.
+demo_script | Writes a product demo script around one story | product length? | doc | A person with a problem, 3 clicks to the wow, what to say while it loads, backup if it breaks, last line.
+cofounder_questions | Lists what cofounders must settle before starting | details? | doc | Money, time, roles, decisions, leaving, ownership over time, values; each with common ways to settle it; not legal advice.
+advisor_meeting_prep | Prepares a meeting with a mentor so it is not wasted | goal person? details? | chat | One decision to get help with, 5-line context to send before, 4 questions, how to close, thank-you with result later.
+business_name_ideas | Finds business names and says how to check them | product tone? n? | chat | Default 20 in 4 styles, easy to say in Hindi and English; meanings to avoid; check domain, trademark and social handles before falling in love.
+startup_story | Writes the founder's story without exaggeration | details | doc | The moment, the try, what went wrong, what you saw; 300 words, 80 words, one line; only true facts.
+teen_founder_rules_india | Explains what a founder under 18 in India can and cannot do | details? | doc +web | Contracts, bank account, payments, company, tax through a parent, platform age rules; with sources and what to ask a CA.
+business_registration_guide | Compares ways to register a business in India | details? | doc +web | Sole proprietor, LLP, OPC, private limited: cost, time, yearly duties, tax, when it makes sense; official links.
+government_schemes_finder | Finds government schemes for a business or student project | details place? | doc +web | Name, who fits, benefit, papers, last date, official link; drop closed ones.
+standard_operating_procedure | Writes the way a repeated job is done so anyone can do it | details | doc | Trigger, steps with checks, who, tools, exceptions, how long, when to ask.
+hire_or_not | Decides whether to hire, automate or drop a job | details | chat | Hours a week, cost of each option, what breaks, a trial of two weeks.
+job_post_writer | Writes a job or internship post that gets the right people | details | doc | What they will do in the first month, must have versus nice, pay or range, how to apply with a small task, no "rockstar".
+interview_plan_for_hiring | Plans fair interviews for a role | details | doc | Same questions for all, a work sample, scoring table with examples of weak and strong, what may not be asked.
+onboarding_plan_teammate | Plans the first two weeks of a new teammate | details | doc | Day one, first small win by day 3, people to meet, reading list, checks at days 5 and 10.
+postmortem_writer | Writes a blameless review of what went wrong | details | doc | Timeline, impact, causes behind causes, what helped, actions with owner and date; no names as causes.
+crisis_statement | Writes a public statement when something went wrong | details | chat | What happened, who is affected, what you did, what they should do, next update time; no "we take this seriously".
+community_plan | Plans a community around a product or topic | topic audience? | doc | Why they would come weekly, first 20 by name type, rituals, rules, what the host does each day in month one.
+event_plan | Plans an event from idea to clean-up | topic n? budget? when? | doc | Goal, schedule by minute, team, budget table, permissions, risks with plan B, checklist by days before.
+sponsorship_letter | Writes a sponsorship request with what the sponsor gets | details | doc | Audience in numbers given, 3 packages, proof, date, one page; honest about size.
+survey_designer | Designs a survey whose answers can be trusted | goal audience? n? | doc | Default 10 questions; no leading or double ones; order, scale labels, one open question, how many answers are needed.
+survey_results_read | Reads survey answers and says what they do and do not show | source | doc +quotes | Counts first, then open answers by theme, who did not answer, 3 findings, one that surprises, next step.
+# Marketing and content
+content_calendar | Makes a month of content built on a few real themes | product audience? when? | table | Columns: date, theme, idea, format, first line, call. Mix teach, show, prove and ask; no filler days.
+content_from_one_piece | Turns one article or video into posts for different places | source | doc | A thread, a short post, a carousel in slides, a newsletter part, a short script; each made for its place, not cut.
+linkedin_post | Writes a LinkedIn post with one real point | details tone? | chat | First line that is true and stops, short lines, one example, a question worth answering; no humblebrag; 2 versions.
+x_thread | Writes a thread that holds from first to last post | topic source? | chat | 6 to 9 posts under 270 characters; each stands alone; last one gives the one thing to do.
+reddit_post | Writes a post that fits a community's rules and is not an advert | topic details | chat | Useful without clicking, says who you are, asks one thing; a warning to read the sub's rules first.
+youtube_titles_and_hooks | Writes titles, thumbnails in words and first ten seconds for a video | topic | chat | 8 titles under 60 characters, 3 thumbnail ideas with at most 4 words, 3 hooks; nothing the video does not show.
+youtube_description | Writes a video description with chapters and links | source? details? | chat | First 2 lines tell what is gained, chapters only from times given, links as [placeholders], 5 tags.
+channel_plan | Plans a channel: for whom, what shows, how often | topic audience? | doc | One promise, 3 repeatable shows, 12 first episodes, what to measure, a pace that can be kept with school.
+seo_page_brief | Writes a brief for a page that should rank | topic audience? | doc +web | What the top pages answer, what they miss, headings, questions, proof to add, links; intent in one line.
+keyword_ideas | Finds search phrases people really use for a topic | topic | table +web | Columns: phrase, what they want, stage, page to make. From headings and questions on the pages found; no invented volumes.
+website_copy | Writes the copy of a website page by page | product details? | doc | Home, about, pricing, contact: headline, sub, proof, answer to the main doubt, one action each.
+landing_page_review | Reviews a landing page the way a new visitor sees it | source audience? | doc +quotes | After 5 seconds: what, for whom, what next; doubts not answered; words to change with replacements; order of fixes.
+website_first_impression | Looks at a picture of a page and says what a stranger would think | photo | chat | What is seen first, second, third; what is unclear; contrast and crowding; five changes in order.
+ad_copy_variants | Writes ad variants that test different reasons to buy | product audience? | table | Columns: angle, headline, text, picture idea, what we learn if it wins. 10 rows with different angles.
+email_sequence | Writes a welcome or sales email sequence | product goal? n? | doc | Default 5: each has one job, subject, body under 130 words, day; ends when they act; easy to unsubscribe.
+win_back_email | Writes an email to users who stopped coming | product details? | chat | What changed since, one reason to return, one click, a way to say why they left; 2 versions.
+launch_plan | Plans a launch in the weeks before, the day and the week after | product when? | doc | List to warm up, assets, hour plan for the day, who does what, numbers, what happens if nobody comes.
+product_hunt_kit | Writes the texts for a Product Hunt launch | product details? | doc | Tagline under 60 characters, description, maker's first comment, 5 replies to likely questions, gallery captions.
+app_store_listing | Writes an app store listing | product details? | doc | Name, subtitle, short and full description, what's new, 5 screenshot captions, keywords; within store limits, nothing false.
+case_study_from_customer | Turns a customer's story into a case study | source | doc +quotes | Before, why they looked, what they did, result with numbers from the source, their words, who else it fits.
+testimonial_request | Asks for a testimonial with questions that give good answers | details person? | chat | Short ask, 4 questions, permission line, their right to edit.
+social_bio_options | Writes profile bios for each network within its limit | details | table | Columns: network, bio, characters. X 160, Instagram 150, LinkedIn 220, GitHub 160.
+brand_voice_guide | Describes a brand's voice from texts you like | source | doc +quotes | 4 traits with do and do not, words used and avoided, one text rewritten in the voice.
+brand_basics | Makes a simple brand guide: idea, voice, colours, type | product tone? | doc | One idea, 5 colours with codes and use, two typefaces that are free, logo direction in words, 3 example lines.
+influencer_message | Writes to a creator you want to work with | person product | chat | Shows you know one exact video, what is in it for them, money or product stated, short.
+community_reply_bank | Writes replies to common comments, kind and hostile | product source? | doc | 15 comments with replies that sound human; when not to answer; when to move to private.
+trend_to_post | Uses a trend to make a post that fits your product | topic product | chat +web | What the trend is and its tone, 3 fitting ideas, one reason to skip it.
+marketing_with_no_money | Lists ways to be found without spending | product audience? | doc | 12 ways with first step today, hours, when results show; ranked; honest about odds.
+personal_brand_plan | Plans how to become known for one thing under your own name | topic details? | doc | One thing to own, proof to build in public, profile fixes, a weekly habit, people to help first, how search results change; privacy points for a teen.
+google_me_plan | Plans what should appear when someone searches your name | name details? | doc +web | What shows now in the pages found, own site with person schema, profiles to claim, facts consistent everywhere, 90 days of steps; nothing fake.
+wikipedia_ready_check | Says honestly whether something could have a Wikipedia page | topic | doc +web | Independent sources found, what counts and not, conflict of interest rule, what to do instead now.
+# Sales, support and operations
+sales_call_plan | Plans a sales call | product person? | chat | Goal, 5 questions, story, price line, 3 likely objections with replies, next step to agree on.
+objection_answers | Writes honest answers to sales objections | product items? | doc | 10 objections: what is behind it, answer in two sentences, proof, when to walk away.
+proposal_writer | Writes a proposal for a client | details product? | doc | Their problem in their words, result, plan with dates, price options, what is not included, how to say yes.
+quotation_draft | Writes a price quotation from line items | items details? | table | Columns: item, quantity, rate, amount. Compute each amount and a total row; note tax separately; do not invent prices.
+scope_of_work | Writes what is and is not part of a job | details | doc | Deliverables with how each is accepted, rounds of changes, dates, what the client gives, extra work price, end.
+freelance_agreement_draft | Drafts a simple freelance agreement to discuss | details | doc | Parties, work, pay and dates, ownership on payment, changes, ending, disputes; plain words; have a lawyer check; under 18 a parent must sign.
+payment_reminder | Writes payment reminders from gentle to final | details | chat | Four messages at day 1, 7, 21 and 35; facts, link place, same polite voice, consequence only in the last.
+client_update | Writes a client update that builds trust | details | chat | Done, next, waiting on you, risk; before they ask.
+scope_creep_reply | Answers a client who wants more for free | details | chat | Yes with a price, swap for something, or later; 3 versions; thanks without giving in.
+negotiation_plan | Plans a negotiation | details goal? | doc | Your best alternative, theirs, target, limit, what you can trade, first words, answers to pressure, when to stop.
+supplier_comparison | Compares quotes from suppliers on the same basis | source other? | table | Columns: supplier, price, what is included, time, terms, hidden cost, note. Mark what is not stated.
+inventory_policy | Works out when and how much to reorder | details | doc | Use, lead time, safety stock with the sum shown; a simple rule for the wall; what numbers to collect.
+shop_checklists | Makes opening, closing and weekly checklists for a small shop | details | doc | Short lines in walking order, who signs, what to do if a check fails.
+customer_reply | Answers an unhappy customer | source details? | chat | Name the problem, say what happens now and when, no blame, one goodwill offer only if given; under 100 words.
+review_reply | Answers public reviews, good and bad | source product? | chat | For each: short, exact, no copy-paste, moves details to private, never argues.
+support_macros | Writes a set of support answers for a product | product source? | doc | 15 common cases with question, answer, when to escalate; friendly and exact.
+refund_policy_draft | Drafts a clear refund policy | details | doc | Who, how long, what condition, how, when money comes, exceptions; fits Indian consumer rules as far as known; have it checked.
+terms_draft | Drafts simple terms of use for a small site or app | product details? | doc | What it is, accounts and age, what is not allowed, content, liability in plain words, changes, contact; to be checked by a lawyer.
+process_map | Draws a process as steps with who does what | details | doc | Mermaid flowchart plus a table of step, who, input, output, time; mark waiting and rework.
+bottleneck_finder | Finds what slows a process down | details | chat | Times per step, the narrowest one, why, three fixes from free to costly, how to check that it helped.
+automation_ideas | Finds what in your week could run by itself | source? details? | table +me | Columns: task, minutes a week, how to automate it with Jan, effort, risk.
+decision_memo | Writes a one-page memo for a decision | question details? | doc | Decision, options, criteria, recommendation, what would change it, who decides by when.
+meeting_or_email | Says whether a meeting is needed and writes its replacement | details | chat | Verdict with reason; the message that replaces it, or an agenda with decisions if it is needed.
+vendor_risk_check | Checks what depends on one supplier or service | details | table | Columns: service, what breaks without it, other choice, time to switch, do now.
+kpi_picker | Picks the few numbers worth watching | product goal? | table | Columns: number, how counted, why, good value, how often, what it can hide. At most 7.

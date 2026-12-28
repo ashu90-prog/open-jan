@@ -1,0 +1,5 @@
+# Words the assistant should expect to hear. One per line; '#' starts a comment.
+# Anything here beats the speech model's guess, so add names, brands,
+# projects and jargon that it keeps mangling.
+9router
+Termux

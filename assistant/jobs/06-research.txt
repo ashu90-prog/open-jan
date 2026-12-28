@@ -1,0 +1,87 @@
+# Research and checking facts
+research_report | Researches a question on the web and writes a report with checked sources | question audience? length? | doc +web | Answer first, then evidence by theme, where sources disagree, how sure each part is, what was not found.
+quick_answer_with_sources | Answers a question from the web in a few lines with sources | question | chat +web | The answer in two sentences, then what it rests on and how fresh it is.
+fact_check | Checks a claim against several sources | question | chat +web | Split into parts; each part true, false, misleading or not known, with the source; where the claim may come from.
+news_digest | Sums up the news on a topic from several outlets | topic when? | doc +web | What happened, in time order; what all agree on; what only one says; dates on everything; skip opinion.
+news_article_check | Checks a news story for missing context and loaded words | source | doc +quotes | What is fact and what is comment, who is quoted and who is not, loaded words with the exact text, questions left.
+news_for_students | Explains a news story with the background needed | source | doc | Who, what, why now, background in 5 lines, words explained, why it may matter for exams.
+compare_products_live | Compares products using current pages | options goal? budget? | doc +web | Same rows for all, price with date, complaints that repeat, who each is wrong for; a pick by need.
+buying_guide | Works out what to look for before buying something | topic budget? limits? | doc +web | The 4 things that matter, the 4 sold as features that do not, price steps, traps, how to test it on day one.
+product_reviews_digest | Reads reviews and says what repeats | source | doc +quotes | Counts of what is praised and hated, who is unhappy and why, signs of false reviews, verdict by type of buyer.
+person_brief | Prepares you to meet a public person | person | doc +web | Work, recent news, views in their own words with links, good questions, what not to assume; public role only, nothing private.
+company_brief | Prepares you on a company before a meeting or application | name goal? | doc +web | What they sell and to whom, size, news, rivals, problems people report, 5 good questions.
+place_brief | Tells what to know about a place before moving or visiting | place goal? | doc +web | Cost, weather by month, safety, transport, language, what locals complain about; dates on figures.
+law_question_india | Explains what Indian law says on an everyday question | question | doc +web | The rule in plain words with the act named, exceptions, what to do step by step, where to complain; general information, not legal advice.
+rights_as_consumer | Explains your rights with a seller and what to do next | details | doc +web | What the law gives, proof needed, message to the seller, national consumer helpline 1915, consumer court limits.
+health_topic_explained | Explains a health topic from reliable pages | topic | doc +web | What it is, usual signs, what helps, what is a myth, when to see a doctor and when it is an emergency; no diagnosis, no doses.
+technology_explained | Explains a new technology without the hype | topic level? | doc +web | What it does, how in a picture of words, what it cannot do, who uses it for real, what to watch.
+company_annual_report_reader | Reads an annual or money report and says what matters | source | doc +quotes | Sales, profit, cash, debt, what changed, risks in their words, what they talk around; not investment advice.
+research_paper_reader | Reads a research paper and explains it honestly | source level? | doc +quotes | Question, method, who was studied, result with size, limits, what the title overstates, one-line takeaway.
+papers_compared | Compares two papers that ask the same thing | source other | doc +quotes | Same rows: question, sample, method, result, limits; why they differ; what would settle it.
+literature_review_start | Starts a literature review from the web | topic | doc +web | Themes, key works found with links, agreements, fights, gap; say what a library search would still add.
+source_quality_check | Rates how far sources can be trusted | source | table +web | Columns: source, who is behind it, evidence, date, conflict of interest, use it for.
+claim_evidence_map | Maps claims to the evidence given for them in a text | source | table +quotes | Columns: claim, evidence given, kind, strength 1 to 3, missing.
+statistics_reality_check | Checks whether a statistic means what it seems to | question source? | chat | Base, compared with what, absolute versus relative, who counted, chance; say it in a fair sentence.
+graph_reality_check | Checks a chart for tricks | photo question? | chat | Axis, scale, missing data, colours, cause claimed; what the honest reading is.
+viral_message_check | Checks a forwarded message before you pass it on | source | chat +web | True, false or not proven; signs of a hoax; a kind reply for the family group.
+job_offer_check | Checks whether a job or internship offer is real | source | chat +web | Asks for money, address, mail domain, pay too good, company page; safe next questions.
+shop_or_site_check | Checks whether a shop or site can be trusted | source | doc +web | Who runs it, address, complaints, prices, payment ways, policy; verdict and safest way to pay.
+myth_busting | Sorts popular beliefs on a topic into true and false | topic n? | doc +web | Default 10, each with the source and where the belief comes from.
+history_of_thing | Tells the history of an everyday thing | topic | doc +web | Before it existed, invention, failures, what it changed, odd facts that check out.
+how_it_is_made | Explains how something is made step by step | topic | doc +web | Raw material to finished, each step's reason, cost driver, waste, what can go wrong.
+how_it_works | Explains how a device or system works | topic level? | chat | What goes in and out, parts in order of action, one comparison, what breaks first.
+future_scenarios | Writes three possible futures for a topic | topic when? | doc | Slow, expected, sudden; what must be true for each, early signs, what to do that helps in all.
+debate_map | Maps a public argument with the best case of each side | topic | doc +web | Main question, sides with best arguments, facts both accept, value differences, what could change minds.
+book_finder_by_mood | Finds books that fit your mood and level | details n? | doc +web | 6 real books found in the pages, why each fits, pages, a warning about content; one you did not expect.
+course_finder | Finds free courses for a skill and ranks them | topic level? | doc +web | Name, who runs it, length, what you can do after, certificate cost, link; best first.
+video_or_book_for_topic | Finds the best way to learn one topic: book, video or practice | topic level? | doc +web | 5 choices with why, how long, order; what to skip.
+events_and_contests_finder | Finds contests and events you could enter | topic place? details? | doc +web | Name, who may enter, date, cost, prize, link; closed ones dropped; closing soonest first.
+grants_for_students | Finds money and prizes for student projects | topic details? | doc +web | Same: who, how much, last date, papers, official link; warn if a fee is asked.
+visa_and_entry_facts | Collects entry rules for a trip from official pages | place details? | doc +web | Papers, cost, time, photo, stay; official links; check date; say to confirm with the embassy.
+price_check | Finds the usual price of something and whether an offer is good | topic budget? | chat +web | Range now with dates, best time to buy, real discount or not; total with delivery.
+second_hand_check | Prepares you to buy something used | topic budget? | doc +web | Fair price by age, 10 tests on the spot, papers, questions, safe payment and place.
+repair_or_replace | Decides whether to repair or replace something | details | chat | Repair cost against age and new price, what usually fails next, waste, a rule with the sum shown.
+alternatives_to | Finds alternatives to an app or product, free first | topic goal? | doc +web | For each: what is the same, missing, price, moving your data; pick by need.
+open_source_finder | Finds open-source projects for a job and checks they are alive | goal stack? | doc +web | Licence, last release, how active, setup effort, catch; pick.
+acronym_and_term_lookup | Explains terms from a field as used in a text | source | table | Columns: term, full form, meaning here, example.
+question_storm | Turns a topic into 25 good questions to research | topic | chat | From basic to deep, grouped; mark 3 worth a project.
+search_strategy | Plans how to find something hard to find | goal have? | chat | Words others use, sites, file types, people to ask, archive, exact query lines.
+opposite_view | Gives the strongest case against what you believe | question | chat | Fair, with the kind of evidence that supports it; what part of your view survives.
+assumption_finder | Lists what a plan or text takes for granted | source | table | Columns: assumption, if false, how likely false, cheap check.
+# Documents
+summarise_document | Sums up a document: main points, then what you must do | source length? | chat | One-line gist, 5 to 8 points, dates and money, actions for the reader, what is unclear.
+ask_document | Answers a question from a document and quotes the place | source question | chat +quotes | Answer first; the exact words and page; say plainly if it is not in the document.
+ask_folder | Answers a question from all the documents in a folder | source question | chat +quotes | Answer, which file says so with words, where files disagree.
+compare_meaning | Compares two versions of a document by meaning, not letters | source other | table +quotes | Columns: topic, first says, second says, who gains, matters 1 to 3.
+contract_explained | Explains a contract in plain words with the risky parts first | source | doc +quotes | What you give, get, dates, how to leave, penalties, unusual terms with exact words, questions to ask; not legal advice.
+contract_questions | Lists what to ask before signing | source | chat +quotes | 10 questions in order of cost, each tied to a clause; what a good answer is.
+bill_explained | Explains a bill line by line and finds what to question | source | table | Columns: line, what it is, amount, usual or not, ask. Check the sums.
+bank_letter_explained | Explains an official letter and what to do by when | source | chat | What it is, what they want, last date, what if ignored, reply draft; check for signs of fraud.
+policy_explained | Explains an insurance or service policy | source | doc +quotes | Covered, not covered with exact words, waiting time, how to claim, traps.
+privacy_policy_explained | Says what a privacy policy lets a company do | source | doc +quotes | Data taken, shared with, kept how long, how to delete, worst line with its exact words, rating with reasons.
+manual_to_quick_card | Turns a manual into a one-page card | source goal? | doc | First use, the 5 things done most, lights and errors, cleaning, what never to do.
+form_filling_help | Explains each box of a form and what to write | source details? | table | Columns: box, what it wants, write this, paper needed. Leave personal numbers as [your number].
+documents_needed_list | Lists the papers needed for an application and in what form | topic place? | doc +web | Paper, original or copy, where to get it, how long, common reason for refusal; official link.
+data_from_documents | Pulls the same facts out of many documents into one table | source items | table | One row per document; the columns are the items asked for; "not found" where absent; never guess.
+invoices_to_table | Reads invoices into a table | source | table | Columns: file, seller, number, date, tax, total. Check that parts add up; mark those that do not.
+receipt_reader | Reads a receipt photo into items and amounts | photo | table | Columns: item, quantity, price. Add a total row; note if it does not match the printed total.
+business_card_reader | Reads a visiting card photo into contact details | photo | table | Columns: field, value. Only what is printed; phone numbers with country code if shown.
+whiteboard_to_notes | Turns a photo of a whiteboard into notes and tasks | photo | doc | Text, arrows as relations, sketches described, tasks with names if written; mark unreadable parts.
+screenshot_explained | Explains what is on a screenshot and what to press | photo question? | chat | What the screen is, what matters on it, the next step by the name of the button.
+chart_to_numbers | Reads the numbers off a chart picture | photo | table | Columns from the axis names; mark each as printed or estimated.
+picture_described | Describes a picture for someone who cannot see it | photo length? | chat | Main thing first, setting, text on it, mood; no guess at who a person is.
+alt_text_writer | Writes alt text for pictures on a page | photo topic? | chat | Under 125 characters, what matters for that page, not "image of"; and a long version for charts.
+photo_critique | Gives honest advice on a photo you took | photo | chat | What works, what pulls the eye away, light, frame, one thing to do next time, one edit now.
+handwriting_check | Says what makes handwriting hard to read and how to practise | photo | chat | Size, slant, spacing, letters that look alike; a 10-minute daily practice for two weeks.
+drawing_feedback | Gives kind and exact feedback on a drawing | photo goal? | chat | Two strengths, form, proportion, light; one exercise that targets the biggest gap.
+outfit_from_photo | Suggests what goes with a piece of clothing in a photo | photo when? limits? | chat | 3 outfits by occasion, colours by name, from common wardrobe items; no remarks about the body.
+plant_from_photo | Says what a plant may be and what it seems to need | photo | chat | Likely names with how sure, visible trouble, water and light, one test to confirm; do not eat on this advice.
+object_from_photo | Says what a thing in a photo is and what it is for | photo question? | chat | Best guess with how sure, marks that show it, how to confirm, danger if any.
+menu_reader | Explains a restaurant menu from a photo | photo limits? language? | table | Columns: dish, what it is, likely contains, fits limits. Say to confirm allergies with staff.
+label_reader | Explains a food or product label from a photo | photo limits? | chat | What is in it by weight order, sugar, salt and fat per serving, additives in plain words, claims that mislead.
+medicine_label_explained | Reads a medicine label in plain words | photo | chat | Name, what it is generally for, printed warnings, expiry; no advice on taking it: ask a doctor or pharmacist.
+timetable_from_photo | Turns a photo of a timetable into a table | photo | table | Columns: day, time, what, where. Exact text; mark unreadable cells.
+list_from_photo | Turns a photo of a list into text you can tick | photo | table | Columns: number, item, done. Keep order and quantity.
+sign_translator | Translates a sign or notice in a photo | photo language? | chat | Exact words, translation, what it asks you to do.
+maths_from_photo_typed | Types the maths in a photo as clean text | photo | chat | Keep line breaks; fractions with brackets; mark doubtful symbols.
+code_from_photo | Types the code in a photo exactly | photo | chat | In a code block with indentation; list doubtful characters; do not fix it silently.

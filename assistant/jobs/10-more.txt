@@ -1,0 +1,125 @@
+# Reading
+book_chapter_by_chapter | Sums up a book or long text chapter by chapter | source | doc | One paragraph per chapter: what happens or is argued, the key line in your own words, how it leads on.
+book_in_ten_ideas | Pulls the ten ideas worth keeping from a book | source | doc +quotes | Idea, the place it comes from, an example, what to do with it this week, a doubt about it.
+book_review_writer | Writes a book review from your opinions | details topic | doc | No spoilers past the first third, what it tries, how well, for whom; your views only.
+book_club_questions | Makes discussion questions for a book | topic source? n? | doc | Default 12; none answerable with yes; two that link to the readers' lives; one about what the author left out.
+reading_guide | Makes a guide for reading a hard text | source level? | doc | What to know first, what to look for in each part, words, where to slow down, where to skim.
+article_to_actions | Turns an article into things to do | source goal? | table | Columns: do, why, minutes, first step. Only advice the text gives evidence for.
+article_vs_article | Compares two articles on one topic | source other | doc +quotes | Same facts, different facts, different weight, words that show the slant; which to trust for what.
+long_thread_summary | Sums up a long chat or mail thread | source | chat | Where it stands now, decisions, open questions, who waits for whom; names as written.
+newsletter_digest | Turns several newsletters or pages into one short read | source | doc | Merge repeats, one line each with why it matters, best three first.
+quotes_collection | Collects the lines worth keeping from a text by theme | source topic? | table +quotes | Columns: quotation, theme, why keep it. Exact words only.
+reading_level_change | Rewrites a text for a chosen reading level | source level | doc | Same facts and order; shorter sentences and common words, or richer ones; list words replaced.
+book_to_presentation | Turns a book or chapter into a talk | source length? | doc | Slides with one idea each, what to say, one story, one question for the room.
+sequel_ideas | Imagines what happens after a story ends | source n? | chat | Default 5; each grows from something left open; note what it would cost the original ending.
+story_from_other_view | Retells a story from another character's view | source name | doc | Same events; what this person knows, wants and gets wrong.
+fable_modern | Retells a fable or myth in today's world | topic length? | doc | Same skeleton, new setting, the lesson shown and not told.
+moral_from_story | Discusses what a story teaches, with two readings | source | chat +quotes | The usual lesson, a less usual one, words that support each.
+# Learning tools
+flash_lesson | Teaches one thing in five minutes | topic level? | chat | One question, the idea, an example, a try-it, the answer; nothing else.
+course_from_topic | Builds a small course with lessons and checks | topic level? n? | doc | Default 8 lessons: goal, content in short, exercise, check, link to the next; a final project.
+course_from_document | Turns a manual or book into a course | source level? n? | doc | Order by use, not by page; each lesson with a task done in the real world.
+placement_test | Makes a test that finds your level in a topic | topic n? | doc | Default 15 rising; what each wrong answer shows; how to read the score; where to start.
+spaced_plan | Plans when to review what you just learned | topic when? | table | Columns: date, review what, how, minutes. Days 1, 3, 7, 16 and 35 from today.
+skill_tree | Draws a skill as a tree from beginner to expert | topic | doc | 5 levels, skills in each, proof that you have it, usual plateau and how it is passed.
+analogy_bank | Makes a bank of comparisons for a subject | subject n? | table | Columns: idea, like, because, breaks when. Default 15.
+explain_symbols | Explains the symbols and notation in a text | source | table | Columns: symbol, say it, means here, example.
+prerequisite_test | Checks whether you are ready for a course or chapter | source n? | doc | Default 10 questions on what the text assumes; answers; what to do if under 7.
+study_method_picker | Picks the study methods that fit a subject and person | subject details? | chat | 3 methods, why they fit, how to do each this evening, one popular method to drop.
+note_style_picker | Shows one topic in four styles of notes | source | doc | Outline, table, map in words, question and answer; when each works; which fits this topic.
+exam_answers_compared | Shows the same answer at three mark levels | question level? | doc | Low, middle, top; what each jump added.
+feynman_check | Checks your own explanation for gaps | topic answer | chat | What is right, where words hide a gap, 3 questions to test it, the gap filled in 3 lines.
+learning_journal_reply | Answers your learning journal entry like a mentor | source | chat | What you really learned, what is still foggy, next step; short and exact.
+concept_connections | Finds links between two topics you study | topic other | chat | 6 links that are true, from obvious to surprising; one exam question that joins them.
+everyday_science_question | Answers a "why does it" question about daily life | question | chat | Guess first, real reason, how to test it at home, where else it appears.
+invention_challenge | Sets an invention challenge from a real problem | topic level? | doc | Problem, limits, materials, steps, how to test, how the real world solved it.
+robotics_project_plan | Plans a school robot project | details have? budget? | doc | Task, drive, sensors, power sum, build order, tests, what to cut.
+maker_shopping_list | Lists parts for a build with what can be swapped | details budget? | table | Columns: part, value or type, how many, about cost, swap. Mark costs as guesses.
+study_abroad_facts | Collects facts for studying in a country | place level? details? | doc +web | Entry, tests, cost, aid, work rules, dates; official links; what changes often.
+career_talk_questions | Makes questions for someone in a job you like | topic n? | chat | Default 12 that they enjoy answering; none that a search answers.
+# Mail and messages
+inbox_sorter | Sorts pasted mails into reply, do, read and drop | source | table | Columns: mail, sort, why, by when, first line of reply.
+email_thread_reply | Writes the reply to a mail thread | source goal? | chat | Answers every question asked, in order; states what happens next; under 150 words.
+email_shorter | Cuts a mail so that the ask is seen first | source | chat | Ask, by when, reason, thanks; keep facts; subject line that says it.
+email_subject_lines | Writes subject lines for a mail | source | chat | 8, under 50 characters, no tricks; mark the best for a busy person.
+email_in_hindi_english | Writes a message in natural Hinglish or Hindi | details person? tone? | chat | Roman and Devanagari; respectful form chosen for the person; 2 versions.
+chat_tone_softener | Makes a sharp chat message calmer without losing the point | source | chat | Keep the ask, drop blame, one line shorter.
+message_firmness | Makes a weak message firmer without being rude | source | chat | Remove sorry and maybe, clear ask and date, keep respect.
+unanswered_message_plan | Decides what to do when someone does not reply | details | chat | Likely reasons, wait how long, one last message, then let go or call.
+voice_note_to_message | Turns a rambling voice note into a clear message | source person? | chat | Keep what you mean and your tone; drop repeats; one ask.
+announcement_to_faq | Turns an announcement into questions people will ask | source | doc | 10 questions with answers from the text; those without an answer listed for you.
+meeting_invite_text | Writes a meeting invite worth accepting | details | chat | Decision wanted, who and why, length, what to read before.
+chase_group_work | Writes to teammates who are late with their part | details | chat | Fact, effect, easy step, date; one for the group and one for a private chat.
+event_reminder_set | Writes the reminders before an event | details | chat | A week, a day and an hour before; each adds something useful.
+feedback_form_text | Writes a short feedback form for an event or product | topic n? | chat | Default 6 questions; first easy, last open; no question whose answer changes nothing.
+# Files and work
+file_names_scheme | Designs a naming scheme for your files | details source? | doc | Pattern, 10 examples, what goes in folders, what in names, how to move old ones slowly.
+folder_design | Designs folders for a person or project | details | doc | At most 7 on top, rules in one line each, where unclear things go, yearly clean-up.
+document_template_maker | Turns a finished document into a template | source | doc | Replace what changes with [names], notes on each, parts that are optional.
+checklist_from_document | Turns a long document into a checklist | source | table | Columns: number, check, where it says so. Only duties, not background.
+rules_from_document | Pulls every rule and limit out of a document | source | table +quotes | Columns: rule, applies to, exception, exact words.
+dates_from_document | Pulls every date and deadline out of a document | source | table +quotes | Columns: date, what, who, exact words. Relative dates kept as written.
+people_from_document | Lists the people in a document and their part in it | source | table | Columns: name, role, does what, first on page.
+numbers_from_document | Lists the figures in a document and what they mean | source | table +quotes | Columns: number, unit, means, exact words. Flag those that contradict.
+risks_from_document | Finds the risks in a plan or contract | source | table +quotes | Columns: risk, who carries it, exact words, ask for.
+questions_document_leaves | Lists what a document does not answer | source audience? | chat | 10, most important first, and who could answer.
+document_for_two_readers | Splits a document into a short part for deciders and details for doers | source | doc | Page one: decision and reasons; page two on: steps, owners, dates.
+document_consistency_check | Finds places where a document contradicts itself | source | table +quotes | Columns: topic, says here, says there, likely right. Names, numbers, terms and dates.
+merge_drafts | Joins two drafts of the same text into the better one | source other | doc | Keep the stronger version of each part; one voice; list what was dropped.
+meeting_question_list | Prepares questions for a meeting from its papers | source goal? | chat | 8, each with the page or part it rests on.
+project_plan_doc | Writes a project plan for something small | goal details? when? n? | doc | Result, parts, week table, who, risks, how progress is seen; two pages.
+project_status_from_notes | Writes a status report from scattered notes | source | doc | On track, at risk or late with the reason; done, next, blocked, decisions needed.
+work_estimate | Estimates how long a job will take | details | table | Columns: part, best, likely, worst, expected. Use (best + 4 likely + worst) / 6 with a total.
+retrospective_plan | Runs a look-back meeting after a project | details n? length? | chat | Minutes, questions, how to hear quiet people, one change chosen, who does it.
+tool_comparison_own_use | Compares apps for how you work | options details? | doc +web | Your five real tasks in each, free limits, moving out, pick.
+workspace_reset | Plans a one-hour clean-up of your computer life | details? when? | chat | Desktop, downloads, tabs, inbox, notes in order with minutes; what Jan can do by itself.
+notes_system_design | Designs a notes system you will keep using | details | doc | Where new things land, 3 kinds of notes, links, weekly 10 minutes, what not to note.
+second_brain_question | Asks your own notes folder a question and joins the answers | source question | doc +quotes | Answer, notes that say so with words, what they contradict, what is missing.
+# World and environment
+climate_topic_brief | Explains a climate or environment topic fairly | topic | doc +web | What is measured, what is projected, India, what works, what is argued about; years on numbers.
+carbon_footprint_talk | Goes through your carbon footprint and what matters | details | table | Columns: habit, a year about, how sure, better, saves. Say that they are estimates.
+waste_sorting_guide | Tells how to sort and get rid of items | items place? | table | Columns: item, bin, before you throw, danger. Batteries, medicine and e-waste named.
+local_problem_project | Turns a local problem into a student project | topic place? | doc | Facts to measure, people to ask, small fix to test, before and after, whom to tell.
+animal_help_first_steps | Tells what to do for a hurt animal | details | chat | Your safety first, keep calm and warm, do not feed, whom to call; bites need a doctor the same day.
+disaster_ready_plan | Makes a family plan for floods, quakes, fire or heat | place? topic? | doc +web | Before, during, after, bag list, meeting point, numbers.
+country_compare | Compares two countries fairly on what you name | options items? | doc +web | Same source and year for both where possible; history that explains gaps; no ranking of people.
+world_topic_background | Gives the background to a conflict or world issue | topic | doc +web | Timeline, sides in their own words, people hurt, what is disputed, words that carry a side.
+invention_impact | Weighs what an invention changed, good and bad | topic | doc | Who gained, who lost, side effects nobody expected, what we would do again.
+# Jan with you
+plan_with_me | Plans something with you by asking the three questions that matter | goal details? | chat | If facts are missing, ask at most 3 questions and give a first plan under stated guesses.
+pep_talk | Gives a short talk before something hard | details | chat +me | Use real things you did from the records; one instruction for the next ten minutes; no empty phrases.
+celebrate_win | Celebrates a win properly | details | chat +me | What it took, from where you started if the records show it, one way to mark it today, what it opens.
+calm_down_guide | Helps you settle in two minutes | details? | chat | Breathing with counts, five things you see, one sentence that is true; if it is more than nerves, a person or 14416.
+honest_feedback | Tells you honestly what I think of your work | source goal? | chat | The best thing, the biggest problem, whether I would use it, first fix; no cushion, no cruelty.
+devils_advocate | Argues against you until your plan is stronger | source | chat | 5 attacks in order of danger, what would answer each.
+rubber_duck | Listens to a problem and asks the next right question | details | chat | Say it back in one line, one question, one thing that does not fit; no solution yet.
+accountability_check | Checks in on something you promised yourself | goal details? | chat +me | What the records show, what got in the way, smaller promise for tomorrow; no guilt.
+surprise_me | Tells you one thing you will be glad to know | topic? | chat | True, small, linked to what you like; why it is odd; where to look further.
+teach_me_something_today | Teaches a small useful thing made for you | topic? | chat +me | 3 minutes, tied to something in your records, try it now.
+question_of_the_day | Asks you one good question for today | topic? | chat +me | One question that fits this week, why it is worth a walk; nothing else.
+bored_now | Gives you something good to do right now | details? when? | chat | 5: alone, with someone, outside, making, resting; one with a start in 60 seconds.
+reward_ideas | Gives rewards for finished work that cost little | details? n? | chat | Default 12, small, medium and big; none that undo the work.
+write_like_me | Writes something new in your own style from samples | source topic | chat | Sentence length, words, jokes, punctuation as in the samples; list the 5 habits copied.
+my_style_guide | Describes how you write, from samples | source | doc +quotes | Rhythm, favourite words, openings, endings, what you never do; a short instruction to reuse.
+reply_like_me | Answers a message the way you would | source other | chat | First is the message, second samples of your writing; 2 versions; no promises you did not give.
+interview_me | Interviews you about a topic to pull out what you know | topic n? | chat | Default 10 questions, from facts to opinion; what I will make of the answers.
+debate_me | Takes the other side in a debate with you | topic answer? | chat | One argument at a time, fair, ends with a question for you.
+quiz_me_on_life | Makes a playful quiz about yourself to share with friends | details n? | doc | Default 10 with 3 options each and answers; nothing private.
+three_futures_of_me | Sketches three honest futures from what you do now | details? | doc +me | Keep going, one change, big jump; what each asks for this month; no fortune telling.
+# Code and tech extras
+website_plan | Plans a website: pages, words, order of work | goal details? | doc | Pages with purpose, menu, what the visitor does, content needed, build order, launch check.
+app_idea_to_spec | Turns an app idea into a short specification | product details? | doc | Users, 5 stories with "done when", data, screens, not in version one, open questions.
+api_error_explained | Explains an error from an API and what to change | error details? | chat | Status, meaning at this API, likely wrong part of the request, corrected request, when to try again.
+git_mess_help | Gets you out of a git mess safely | details error? | chat | Save a copy first, what state it is in, commands one by one with what each does, check at the end.
+environment_setup_guide | Writes a setup guide for a project on a fresh PC | source? stack? | doc | Order, versions, commands, how to know each step worked, common failures on Windows.
+code_to_blog | Turns a piece of code or project into a blog post | source audience? | doc | Problem, failed try, idea, code in small parts, result, what you would change.
+open_source_first_issue | Prepares a first contribution to a project | source details? | doc | What the issue asks, files likely touched, plan, tests, first comment to post.
+code_quiz | Makes a quiz from a piece of code | source n? | doc | Default 10: what prints, what breaks, why this way; answers with reasons.
+sql_practice | Makes SQL practice on a small story | topic level? n? | doc | Tables with rows, default 10 questions rising, answers with results worked by hand.
+linux_windows_translate | Translates commands between Linux and Windows | items | table | Columns: Linux, PowerShell, difference to know.
+network_problem_coach | Finds a network problem step by step | details | chat | From cable to site: test, what each result means, next.
+pc_buying_advice | Picks computer parts or a laptop for your use | goal budget? limits? | doc +web | What matters for this use, 3 choices with price and date, what to upgrade later.
+app_permission_explained | Explains whether an app needs the permissions it asks for | details | table | Columns: permission, needs it for, risk, give it.
+password_plan_family | Plans safe passwords and recovery for a family | details? | doc | Manager, two-step sign-in, recovery, elders, what to do on day one; never write passwords here.
+iot_idea_check | Checks a smart-home idea for safety and sense | details | chat | What if the internet is down, who can reach it, privacy, simpler way.
+tech_glossary_for | Explains the tech words of a field to a newcomer | topic n? | table | Columns: word, plain meaning, used like this. Default 25.

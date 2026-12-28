@@ -1,0 +1,51 @@
+# tool names that would do the job | five or more ways a person asks for it
+remind_me | remind me to call mom at 6pm | ping me in 10 minutes | 6 baje mummy ko call karna yaad dilana | mujhe kal subah 7 baje utha dena | don't let me forget to submit the form tomorrow | शाम को 5 बजे याद दिलाना कि दवा लेनी है
+reminders list_events coming_up_for_me | what reminders do i have | show my reminders | mere reminders dikhao | anything i set for today | कौन से रिमाइंडर लगे हैं
+add_event | put dentist on friday 4pm in my calendar | schedule a meeting with rahul on 5 jan | calendar me exam daal do 12 march ko | add my birthday to the calendar | कल दस बजे मीटिंग जोड़ दो
+list_events coming_up_for_me daily_brief | what's on tomorrow | am i free on friday | kal kya kya hai | what does my week look like | मेरा आज का शेड्यूल बताओ
+todo_add | add buy milk to my list | put finish physics chapter 4 on my to do | todo me likh do assignment karna hai | i need to do my laundry, note it down | काम की सूची में दूध लाना जोड़ो
+todo_list my_priorities_now | what's left on my list | show my todos | aaj kya kya karna hai | what do i still have to do | मेरे बचे हुए काम दिखाओ
+todo_done | mark buy milk as done | i finished the physics chapter | milk wala kaam ho gaya | tick off laundry | दूध वाला काम हो गया
+remember | remember that my wifi router is in the hall | yaad rakhna mera roll number 23 hai | keep in mind i am vegetarian | note that my exam centre is dps | याद रखना मुझे चाय पसंद है
+recall_conversation vault_search jan_remembers | what did i tell you about my router | mera roll number kya hai | do you remember what i like | what do you know about me | मैंने अपने बारे में क्या बताया था
+find_file search_documents | where is my chemistry project file | find the pdf about light | meri resume kaha hai | search my computer for budget sheet | मेरी फिजिक्स वाली फाइल ढूंढो
+desktop_command | open my downloads folder | downloads kholo | open the report i made yesterday | show me the documents folder | डाउनलोड फोल्डर खोलो
+desktop_command | open notepad | calculator chalu karo | start spotify | launch vs code | नोटपैड खोलो
+open_url open_website go_to_site open_site web_open | open youtube | myntra kholo | go to github.com | take me to amazon | मिंत्रा खोलो
+close_window close_app | close notepad | chrome band karo | shut this window | get rid of the calculator window | नोटपैड बंद करो
+volume | make it louder | awaaz kam karo | mute my pc | set the volume to 30 percent | आवाज़ बढ़ाओ
+screen_brightness | screen is too bright | brightness kam karo | dim the display | set brightness to 40 | स्क्रीन की रोशनी कम करो
+media | pause the music | gaana band karo | skip this song | play the previous track | अगला गाना लगाओ
+see_screen read_screen_text screenshot_explained | what's on my screen | read this error for me | screen pe kya likha hai | what am i looking at | मेरी स्क्रीन पर क्या है
+click_name click_on click do_on_screen | click on submit | press the login button | send wale button pe click karo | hit ok on that box | सबमिट पर क्लिक करो
+type_text do_on_screen | type hello world here | write my name in this box | yaha pe thank you type karo | enter my address in the field | यहाँ नमस्ते लिखो
+web_search search_web | search the web for best laptops under 50000 | google who won the match yesterday | net pe dhundo neet ka date | look up latest iphone price | इंटरनेट पर आज की खबर खोजो
+news headlines hacker_news top_news feeds_new web_search | what's in the news today | aaj ki taza khabar | any tech news | tell me the headlines | आज की बड़ी खबरें क्या हैं
+weather weather_week | will it rain today | aaj mausam kaisa hai | do i need an umbrella | how hot is it outside | कल मौसम कैसा रहेगा
+translate | how do you say thank you in french | isko hindi me batao: i am late | translate this to english: मुझे भूख लगी है | what's water in spanish | इसका अंग्रेजी में मतलब बताओ
+calculate percent_of percentage | what's 18 percent of 2500 | 45 guna 12 kitna hota hai | 250 divided by 8 | square root of 1764 | 2500 का 18 प्रतिशत कितना है
+convert_units unit_convert convert_text | how many feet in 2 metres | 5 kg kitne pound hote hai | 100 f in celsius | change 3 miles to km | 2 मीटर में कितने फीट
+log_expense spend_from_budget | i spent 250 on lunch | 250 rupaye khane pe kharch hue | log 1200 for shoes | add expense auto 80 | मैंने 100 रुपये किताब पर खर्च किए
+spending_chart log_expense expense_report budgets_left month_spending | how much did i spend this month | is mahine kitna kharcha hua | where is my money going | show my expenses | इस महीने कितना खर्च हुआ
+quiz_me practice_questions quiz_from_text practice_problem flashcards | quiz me on photosynthesis | mujhse chemistry ke sawal pucho | test me on chapter 3 | give me some practice sums on quadratics | मुझसे इतिहास के सवाल पूछो
+summarise summarise_page summarize_file read_pdf pdf_text summarise_file read_page | summarise this page | is article ka short me batao | give me the gist of notes.pdf | tldr this | इस पेज का सार बताओ
+solve_equation linear_equation solve_quadratic simultaneous_equations | solve 2x + 5 = 17 | x^2 - 5x + 6 = 0 solve karo | find x if 3x = 27 | what's x when 4x-8=0 | 2x + 3 = 11 हल करो
+memory_hogs what_is_slow cpu_top system_health memory_report memory_by_program | why is my laptop so slow | laptop hang ho raha hai | what is eating my ram | pc bahut slow chal raha | मेरा लैपटॉप धीमा क्यों है
+disk_space disk_report storage_hogs home_space | how much space is left | c drive full ho gayi | is my disk nearly full | what's taking up storage | कितनी जगह बची है
+battery_health power_status battery_now | how much battery do i have | battery kitni hai | is it charging | will my laptop last an hour | बैटरी कितनी बची है
+network_check wifi_networks why_no_internet speed_test | internet nahi chal raha | why is my wifi not working | am i online | check my connection | मेरा इंटरनेट क्यों नहीं चल रहा
+merge_pdfs pdf_merge | join these pdfs into one | dono pdf ko jod do | combine a.pdf and b.pdf | make one pdf out of these | इन पीडीएफ को जोड़ दो
+image_under_size compress_image resize_image | make this photo under 100 kb | photo ka size kam karo | shrink my picture for the form | passport photo less than 50kb | फोटो का साइज छोटा करो
+video_trim | cut the first 10 seconds of the clip | video ko chota karke 1 minute se 2 minute tak rakho | trim lecture.mp4 | keep only 0:30 to 1:00 of the video | वीडियो काट दो शुरू के दस सेकंड
+study_timer start_study focus_timer pomodoro start_pomodoro | start a 25 minute study session | padhai ka timer lagao | begin a pomodoro | let's study for an hour | पढ़ाई का टाइमर लगाओ
+draft_email email_template | write an email to my teacher asking for extension | sir ko chutti ke liye mail likho | draft a mail to the bank | help me email a client about delay | प्रिंसिपल को ईमेल लिखो
+save_screenshot screenshot | take a screenshot | screenshot le lo | capture my screen | grab a picture of this window | स्क्रीनशॉट लो
+lock_pc lock_screen | lock my laptop | laptop lock kar do | lock the screen | i am leaving, lock it | कंप्यूटर लॉक करो
+schedule_shutdown shutdown power_action | shut down in 30 minutes | raat ko 11 baje pc band kar dena | turn off the computer after an hour | switch off my laptop in 10 min | आधे घंटे में कंप्यूटर बंद कर दो
+undo_last undo file_moves_undo | undo that | wapas kar do jo kiya | revert the last change | put the files back where they were | पिछला काम वापस करो
+who_owes_whom record_debt | rahul owes me 500 | maine asha ko 200 udhaar diye | who do i owe money | how much does rahul owe | राहुल पर मेरे 500 रुपये बाकी हैं
+add_bill bills_due | electricity bill 1800 due on 5th | bijli ka bill kab bharna hai | which bills are due | add wifi bill 700 monthly | बिजली का बिल जोड़ो
+record_mark marks_report | i got 72 out of 80 in maths | mere physics me 65 aaye | log my marks for the unit test | how are my marks looking | मुझे गणित में 90 मिले
+class_now class_timetable make_timetable | which class is next | abhi kaunsi class hai | save my school timetable | what books do i pack for tomorrow | अगली क्लास कौन सी है
+clipboard_history | what did i copy earlier | pehle kya copy kiya tha | get back the thing i copied before | show my copied stuff | मैंने पहले क्या कॉपी किया था
+chart make_chart bar_chart line_chart pie_chart | draw a pie chart of my spending | in numbers ka graph bana do | plot these marks | make a bar graph: a 5, b 9 | इन अंकों का चार्ट बनाओ
